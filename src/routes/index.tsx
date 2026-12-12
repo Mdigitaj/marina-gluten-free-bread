@@ -888,14 +888,14 @@ function Index() {
                     {"R$ 14,90"}
                   </p>
                   <div className="flex justify-center mt-2 md:mt-4 flex-col items-center">
-                    <button
+                    <a
                       className="inline-flex items-center justify-center whitespace-nowrap max-w-full rounded-xl font-extrabold text-white uppercase tracking-tight bg-[var(--reference-6)] hover:bg-[var(--reference-7)] transition-all hover:-translate-y-1 hover:shadow-2xl text-[15px] sm:text-lg md:text-xl px-5 sm:px-7 md:px-12 py-4 sm:py-[18px] md:py-[22px]"
-                      disabled
-                      title="Pagamento será configurado em breve"
+                      href="https://pay.kiwify.com.br/UhB5U0Q"
+                      aria-label="Comprar Agora por R$ 14,90"
                     >
                       {"Comprar Agora"}
-                    </button>
-                    <p className="checkout-note">{"Pagamento em breve"}</p>
+                    </a>
+                    <p className="checkout-note">{"Pagamento pela Kiwify"}</p>
                   </div>
                 </div>
               </div>
@@ -1020,14 +1020,14 @@ function Index() {
                     id="super-cta"
                     className="flex justify-center mt-2 md:mt-4 scroll-mt-24 flex-col items-center"
                   >
-                    <button
+                    <a
                       className="inline-flex items-center justify-center whitespace-nowrap max-w-full rounded-xl font-extrabold text-white uppercase tracking-tight bg-[var(--reference-6)] hover:bg-[var(--reference-7)] transition-all hover:-translate-y-1 hover:shadow-2xl text-[15px] sm:text-lg md:text-xl px-5 sm:px-7 md:px-12 py-4 sm:py-[18px] md:py-[22px]"
-                      disabled
-                      title="Pagamento será configurado em breve"
+                      href="https://pay.kiwify.com.br/zL3PC95"
+                      aria-label="Comprar Agora por R$ 21,90"
                     >
                       {"Comprar Agora"}
-                    </button>
-                    <p className="checkout-note">{"Pagamento em breve"}</p>
+                    </a>
+                    <p className="checkout-note">{"Pagamento pela Kiwify"}</p>
                   </div>
                 </div>
               </div>
@@ -1504,7 +1504,7 @@ function Index() {
             {" Todos os direitos reservados."}
           </p>
           <p className="text-xs mt-3 text-white/60">
-            {"Checkout será configurado posteriormente."}
+            {"Pagamento pela Kiwify."}
           </p>
         </footer>
       </div>

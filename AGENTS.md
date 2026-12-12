@@ -32,6 +32,6 @@ use the editor.
 ## Project architecture
 - Keep the recipe landing page in src/routes/index.tsx; preserve the reference's single-page offer navigation.
 - Serve recipe and chef media through imported asset pointers to avoid dependencies on the original site.
-- Checkout buttons remain disabled until owner-provided URLs are configured; never carry over another brand's payment or tracking identifiers.
+- Offer checkout anchors use only owner-provided URLs associated with each offer; never carry over another brand's payment or tracking identifiers.
 - Use native details for FAQ and manual galleries so content stays accessible without autoplay.
 - Keep the single Meta Pixel implementation in src/lib/meta-pixel.ts; gate SDK loading and PageView with the shared advertising permission, and never add an unconditional noscript beacon.

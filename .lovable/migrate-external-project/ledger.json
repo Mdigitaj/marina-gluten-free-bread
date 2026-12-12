@@ -9,16 +9,16 @@
   {
     "capability": "Pagamento",
     "source": "Links públicos da página original",
-    "outcome": "Botões desativados sem links antigos",
-    "status": "pending",
-    "next_action": "Proprietária enviará os dois novos links posteriormente"
+    "outcome": "Links Kiwify da proprietária configurados para R$ 14,90 e R$ 21,90",
+    "status": "verified",
+    "next_action": "Nenhuma; navegação dos dois botões testada sem efetuar compra"
   },
   {
     "capability": "Rastreamento externo",
     "source": "Utmify e cheflutrack no site de origem",
-    "outcome": "Sem pixel antigo; proprietária configurará posteriormente",
+    "outcome": "Meta Pixel 1014925584460629 exclusivo, com consentimento regional e PageView testado no navegador",
     "status": "pending",
-    "next_action": "Aguardar dados do pixel da proprietária"
+    "next_action": "Publicar e conferir recebimento no Gerenciador de Eventos da Meta"
   },
   {
     "capability": "Banco, usuários e conteúdo privado",
