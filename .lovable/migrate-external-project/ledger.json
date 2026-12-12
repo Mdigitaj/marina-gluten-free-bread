@@ -1,0 +1,30 @@
+[
+  {
+    "capability": "Página pública e seções",
+    "source": "https://paesemglutenchefluana.lovable.app/",
+    "outcome": "Reproduzir e personalizar para Chef Marina",
+    "status": "verified",
+    "next_action": "Nenhuma; página conferida em computador e celular"
+  },
+  {
+    "capability": "Pagamento",
+    "source": "Links públicos da página original",
+    "outcome": "Botões desativados sem links antigos",
+    "status": "pending",
+    "next_action": "Proprietária enviará os dois novos links posteriormente"
+  },
+  {
+    "capability": "Rastreamento externo",
+    "source": "Utmify e cheflutrack no site de origem",
+    "outcome": "Sem pixel antigo; proprietária configurará posteriormente",
+    "status": "pending",
+    "next_action": "Aguardar dados do pixel da proprietária"
+  },
+  {
+    "capability": "Banco, usuários e conteúdo privado",
+    "source": "Nenhum fluxo detectado na página pública; código de origem indisponível",
+    "outcome": "Página estática; nenhuma transferência de contas",
+    "status": "not_applicable",
+    "next_action": "Nenhuma"
+  }
+]
