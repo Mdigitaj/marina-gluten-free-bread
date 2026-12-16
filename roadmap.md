@@ -10,4 +10,5 @@
 - [x] Escrever 101 receitas propostas nas nove categorias e os guias extras.
 - [x] Gerar e conferir as imagens ilustrativas e diagramar o PDF navegável.
 - [x] Conferir todas as páginas, quantidades, categorias e links e entregar o arquivo.
-- [ ] Validar as receitas na cozinha antes da venda — aguarda testes da proprietária.
+- [ ] Pesquisar referências, revisar as 101 fichas e entregar uma edição corrigida com fontes.
+- [ ] Validar as receitas na cozinha antes da venda — pesquisa não substitui os testes; aguarda testes da proprietária.
