@@ -2073,6 +2073,271 @@
 
 ---
 
+
+## 81. Pão de batata com páprica defumada
+
+**Ingredientes**
+- 1 xícara (chá) de batata cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de água morna, aproximadamente
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de páprica defumada
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o fermento, o açúcar, o sal e a páprica.
+2. Acrescente a batata, os ovos e o azeite.
+3. Adicione a água aos poucos até formar uma massa úmida.
+4. Transfira para forma untada e nivele a superfície.
+5. Cubra e deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** use páprica defumada pura e ajuste a quantidade conforme a intensidade desejada.
+
+---
+
+## 82. Pão de abobrinha com cenoura
+
+**Ingredientes**
+- ½ xícara (chá) de abobrinha ralada e espremida
+- ½ xícara (chá) de cenoura ralada fina
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de leite
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento químico
+- ½ colher (chá) de sal
+- Pimenta-do-reino a gosto
+
+**Preparo**
+1. Rale a abobrinha e esprema bem para retirar o excesso de líquido.
+2. Misture a farinha, o polvilho, a cenoura, o sal e a pimenta.
+3. Bata os ovos com o leite e o azeite e incorpore aos secos.
+4. Junte a abobrinha e finalize com o fermento.
+5. Despeje em forma untada.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** esprema a abobrinha antes de medir. O excesso de água pode deixar o centro do pão pesado.
+
+---
+
+## 83. Pão de arroz com batata e cebola roxa
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de batata cozida em cubinhos pequenos
+- ¼ de xícara (chá) de cebola roxa picada e refogada
+- 2 ovos
+- ¾ de xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Refogue a cebola roxa em um fio de azeite e deixe esfriar.
+2. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+3. Junte os ovos, a água e o azeite.
+4. Incorpore a batata e a cebola fria.
+5. Coloque em forma untada e deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** corte a batata em cubinhos pequenos e cozinhe até ficar macia, mas sem desmanchar.
+
+---
+
+## 84. Pão de amêndoas com baunilha
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de amêndoas
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de leite
+- 3 colheres (sopa) de óleo
+- ¼ de xícara (chá) de açúcar
+- 1 colher (chá) de extrato de baunilha
+- 1 colher (sopa) de fermento químico
+- 1 pitada de sal
+
+**Preparo**
+1. Misture as farinhas, o polvilho, o açúcar e o sal.
+2. Bata os ovos com o leite, o óleo e a baunilha.
+3. Incorpore os líquidos aos ingredientes secos.
+4. Acrescente o fermento delicadamente.
+5. Despeje em forma pequena untada.
+6. Asse a 180 °C por 30 a 35 minutos. Deixe esfriar antes de cortar.
+
+**Dica da Chef:** a farinha de amêndoas deixa o miolo mais úmido. Atenção: contém amêndoas e não é indicada para pessoas alérgicas a oleaginosas.
+
+---
+
+## 85. Pão de mandioca com queijo coalho
+
+**Ingredientes**
+- 1 xícara (chá) de mandioca cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de queijo coalho em cubinhos
+- 1 ovo
+- ½ xícara (chá) de água morna, aproximadamente
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- ½ colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o fermento, o açúcar e o sal.
+2. Adicione a mandioca, o ovo e o azeite.
+3. Acrescente a água aos poucos até formar uma massa úmida.
+4. Incorpore os cubinhos de queijo coalho.
+5. Coloque em forma untada e deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** retire os fios centrais da mandioca e corte o queijo em cubos pequenos para facilitar o corte do pão.
+
+---
+
+## 86. Pão de iogurte com aveia certificada
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de farinha de aveia certificada sem glúten
+- ½ xícara (chá) de polvilho doce
+- ¾ de xícara (chá) de iogurte natural
+- 2 ovos
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento químico
+- ½ colher (chá) de sal
+- 1 colher (chá) de açúcar
+
+**Preparo**
+1. Misture a farinha de arroz, a farinha de aveia, o polvilho, o psyllium, o sal e o açúcar.
+2. Bata os ovos com o iogurte e o azeite.
+3. Incorpore os líquidos aos ingredientes secos.
+4. Acrescente o fermento e mexa apenas até misturar.
+5. Coloque em forma untada.
+6. Asse a 180 °C por 30 a 35 minutos. Espere esfriar antes de fatiar.
+
+**Dica da Chef:** para pessoas com doença celíaca, utilize somente aveia com certificação sem glúten e observe a orientação individual do profissional de saúde.
+
+---
+
+## 87. Pão de cacau com laranja
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ¼ de xícara (chá) de cacau em pó 100%
+- ½ xícara (chá) de suco de laranja
+- Raspas finas de meia laranja
+- 2 ovos
+- ¼ de xícara (chá) de leite
+- 3 colheres (sopa) de óleo
+- ¼ de xícara (chá) de açúcar
+- 1 colher (sopa) de fermento químico
+- 1 colher (chá) de psyllium
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o cacau, o açúcar, o psyllium e o sal.
+2. Bata os ovos com o suco, o leite e o óleo.
+3. Junte as duas misturas e incorpore as raspas.
+4. Acrescente o fermento delicadamente.
+5. Coloque em forma pequena untada.
+6. Asse a 180 °C por 30 a 35 minutos e deixe esfriar.
+
+**Dica da Chef:** o sabor cítrico realça o cacau. Use raspas finas e evite a parte branca da casca.
+
+---
+
+## 88. Pão de ervas com azeitonas verdes
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ⅓ de xícara (chá) de azeitonas verdes sem caroço picadas
+- 2 ovos
+- ¾ de xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de orégano
+- 1 colher (sopa) de salsinha picada
+- ½ colher (chá) de sal
+- 1 colher (chá) de açúcar
+
+**Preparo**
+1. Misture a farinha, o polvilho, o psyllium, o fermento, o orégano, o açúcar e o sal.
+2. Acrescente os ovos, a água e o azeite.
+3. Mexa até formar massa uniforme e incorpore as azeitonas e a salsinha.
+4. Coloque em forma untada.
+5. Deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** prove a azeitona antes de usar e ajuste o sal da receita, pois algumas marcas são bastante salgadas.
+
+---
+
+## 89. Pão de batata-doce com cacau e canela
+
+**Ingredientes**
+- 1 xícara (chá) de batata-doce cozida e amassada
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ¼ de xícara (chá) de cacau em pó 100%
+- 2 ovos
+- ½ xícara (chá) de leite
+- 3 colheres (sopa) de óleo
+- ¼ de xícara (chá) de açúcar mascavo
+- 1 colher (chá) de canela
+- 1 colher (sopa) de fermento químico
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o cacau, o açúcar, a canela e o sal.
+2. Bata os ovos com o leite e o óleo.
+3. Acrescente a batata-doce amassada e misture aos ingredientes secos.
+4. Incorpore o fermento delicadamente.
+5. Despeje em forma untada.
+6. Asse a 180 °C por 35 a 40 minutos e deixe esfriar.
+
+**Dica da Chef:** use purê frio e sem excesso de umidade. O cacau deve ser 100%, sem mistura com farinha ou malte.
+
+---
+
+## 90. Pão de queijo minas com orégano
+
+**Ingredientes**
+- 1 xícara (chá) de polvilho doce
+- ½ xícara (chá) de polvilho azedo
+- 1 xícara (chá) de queijo minas padrão ralado
+- 1 ovo
+- ⅓ de xícara (chá) de leite
+- ¼ de xícara (chá) de óleo
+- 1 colher (chá) de orégano
+- ½ colher (chá) de sal, ou a gosto
+
+**Preparo**
+1. Misture os dois tipos de polvilho, o queijo, o orégano e o sal.
+2. Aqueça o leite com o óleo até começar a levantar fervura.
+3. Despeje sobre os ingredientes secos e mexa com uma colher.
+4. Espere amornar, acrescente o ovo e misture até obter uma massa moldável.
+5. Faça bolinhas e distribua em assadeira, deixando espaço entre elas.
+6. Asse em forno preaquecido a 190 °C por 20 a 25 minutos, até crescer e dourar levemente.
+
+**Dica da Chef:** se a massa ficar muito mole, deixe descansar alguns minutos antes de modelar. O tamanho das bolinhas influencia o tempo de forno.
+
+---
+
 ## Conservação e congelamento
 Espere o pão esfriar completamente antes de guardar. Em geral, pães caseiros sem conservantes ficam melhores quando consumidos em até 2 dias, mantidos bem fechados e conforme a temperatura do ambiente. Para guardar por mais tempo, fatie, embale em porções e congele. Descongele apenas a quantidade que for consumir e aqueça para recuperar a maciez.
 
