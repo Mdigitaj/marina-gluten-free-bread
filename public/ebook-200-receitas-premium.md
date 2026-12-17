@@ -264,7 +264,7 @@
 
 ---
 
-# 10. Pão de mandioca com gergelim
+# 10. Pão de mandioca tostada com páprica
 **Categoria:** Pães de raízes e tubérculos  
 **Rendimento:** 1 pão médio · **Tempo aproximado:** 50 a 75 minutos
 
@@ -437,7 +437,7 @@
 
 ---
 
-# 16. Pão de tomate seco
+# 16. Pão mediterrâneo de tomate confitado
 **Categoria:** Pães com legumes  
 **Rendimento:** 1 pão médio · **Tempo aproximado:** 50 a 75 minutos
 
@@ -2532,7 +2532,7 @@
 
 ---
 
-# 91. Pão de alho assado
+# 91. Pão de alho negro e ervas
 **Categoria:** Pães de ervas e temperos  
 **Rendimento:** 1 pão médio · **Tempo aproximado:** 50 a 75 minutos
 
@@ -2559,7 +2559,7 @@
 
 ---
 
-# 92. Pão de cebola dourada
+# 92. Pão de cebola roxa e tomilho
 **Categoria:** Pães de ervas e temperos  
 **Rendimento:** 1 pão médio · **Tempo aproximado:** 50 a 75 minutos
 
@@ -2667,7 +2667,7 @@
 
 ---
 
-# 96. Pão de tomate e manjericão
+# 96. Pão caprese de forno
 **Categoria:** Pães de ervas e temperos  
 **Rendimento:** 1 pão médio · **Tempo aproximado:** 50 a 75 minutos
 
@@ -2914,7 +2914,7 @@
 
 ---
 
-# 105. Pão de castanha de caju
+# 105. Pão de caju e melaço
 **Categoria:** Pães de farinhas alternativas  
 **Rendimento:** 1 pão médio · **Tempo aproximado:** 50 a 75 minutos
 
@@ -3306,7 +3306,7 @@
 
 ---
 
-# 119. Pão de forma com chia
+# 119. Pão de forma rústico de psyllium
 **Categoria:** Pães de café da manhã  
 **Rendimento:** 1 pão médio · **Tempo aproximado:** 50 a 75 minutos
 
@@ -3334,7 +3334,7 @@
 
 ---
 
-# 120. Pão de leite de coco
+# 120. Pão tropical de coco e limão
 **Categoria:** Pães de café da manhã  
 **Rendimento:** 1 pão médio · **Tempo aproximado:** 50 a 75 minutos
 
@@ -3777,7 +3777,7 @@
 
 ---
 
-# 136. Pão de fubá com erva-doce
+# 136. Broa macia de fubá e anis
 **Categoria:** Pães regionais brasileiros  
 **Rendimento:** 1 pão médio · **Tempo aproximado:** 50 a 75 minutos
 
@@ -3831,7 +3831,7 @@
 
 ---
 
-# 138. Pão de mandioca com queijo coalho
+# 138. Pão nordestino de macaxeira e pimenta doce
 **Categoria:** Pães regionais brasileiros  
 **Rendimento:** 1 pão médio · **Tempo aproximado:** 50 a 75 minutos
 
@@ -5309,7 +5309,7 @@
 
 ---
 
-# 192. Pão de castanha-do-pará
+# 192. Pão amazônico de castanha e cupuaçu
 **Categoria:** Pães de castanhas e frutas secas  
 **Rendimento:** 2 unidades médias · **Tempo aproximado:** 20 a 30 minutos
 
@@ -5444,7 +5444,7 @@
 
 ---
 
-# 197. Pão de castanha de caju e coco
+# 197. Pão de caju e melaço e coco
 **Categoria:** Pães de castanhas e frutas secas  
 **Rendimento:** 2 unidades médias · **Tempo aproximado:** 20 a 30 minutos
 
