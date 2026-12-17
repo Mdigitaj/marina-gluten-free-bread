@@ -2635,4 +2635,4 @@
 ## Conservação e congelamento
 Espere o pão esfriar completamente antes de guardar. Em geral, pães caseiros sem conservantes ficam melhores quando consumidos em até 2 dias, mantidos bem fechados e conforme a temperatura do ambiente. Para guardar por mais tempo, fatie, embale em porções e congele. Descongele apenas a quantidade que for consumir e aqueça para recuperar a maciez.
 
-**Observação editorial:** este é o primeiro lote de receitas do caderno. As próximas partes serão acrescentadas até completar as 101 receitas e receberão fotografias próprias, sem reutilização entre receitas.
+**Nota editorial:** as 101 receitas deste caderno estão reunidas nesta edição. O rendimento e o tempo total podem variar conforme o tamanho da forma, o forno e a marca dos ingredientes. Faça o teste do palito quando indicado e deixe os pães esfriarem antes de fatiar.
