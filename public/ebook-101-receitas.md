@@ -754,6 +754,267 @@
 
 ---
 
+
+## 31. Pão de inhame macio
+
+**Ingredientes**
+- 1 xícara (chá) de inhame cozido e amassado
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ¼ de xícara (chá) de azeite
+- ½ xícara (chá) de água morna, aproximadamente
+- 1 colher (sopa) de açúcar
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de sal
+- 1 colher (chá) de psyllium
+
+**Preparo**
+1. Misture a farinha de arroz, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Junte o inhame, os ovos e o azeite.
+3. Acrescente a água aos poucos, até obter uma massa cremosa e pesada.
+4. Transfira para uma forma de pão untada e nivele com uma colher molhada.
+5. Deixe crescer por 30 a 40 minutos em local protegido.
+6. Asse em forno preaquecido a 180 °C por 35 a 40 minutos. Espere esfriar antes de cortar.
+
+**Dica da Chef:** o inhame deve estar bem escorrido e sem excesso de água para a massa não ficar pesada.
+
+---
+
+## 32. Pão de fubá com erva-doce
+
+**Ingredientes**
+- 1 xícara (chá) de fubá fino certificado sem glúten
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ¾ de xícara (chá) de leite morno
+- 3 colheres (sopa) de óleo
+- 1 colher (sopa) de açúcar
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de sal
+- 1 colher (chá) de sementes de erva-doce
+
+**Preparo**
+1. Em uma tigela, misture o fubá, a farinha de arroz, o polvilho, o fermento, o açúcar, o sal e a erva-doce.
+2. Acrescente os ovos, o óleo e o leite morno.
+3. Mexa até formar uma massa uniforme, úmida e espessa.
+4. Coloque em forma untada, cubra e deixe crescer por cerca de 30 minutos.
+5. Asse a 180 °C por 35 a 40 minutos, até dourar e firmar.
+6. Aguarde amornar antes de desenformar.
+
+**Dica da Chef:** use fubá fino para uma textura mais delicada. Confira no rótulo a ausência de contaminação por glúten.
+
+---
+
+## 33. Pão de grão-de-bico com alecrim
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de grão-de-bico
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ¾ de xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de sal
+- 1 colher (chá) de alecrim picado
+
+**Preparo**
+1. Misture as farinhas, o polvilho, o psyllium, o fermento e o sal.
+2. Adicione os ovos, o azeite e a água aos poucos.
+3. Incorpore o alecrim e mexa até a massa ficar homogênea.
+4. Distribua em forma pequena untada e alise a superfície.
+5. Deixe descansar por 30 minutos.
+6. Asse em forno preaquecido a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** o sabor do grão-de-bico combina com pastas salgadas. Para suavizar o aroma, sirva o pão tostado.
+
+---
+
+## 34. Pão de beterraba
+
+**Ingredientes**
+- ¾ de xícara (chá) de beterraba cozida e batida em purê
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ¼ de xícara (chá) de azeite
+- ½ xícara (chá) de água morna, aproximadamente
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha de arroz, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Acrescente o purê de beterraba, os ovos e o azeite.
+3. Adicione a água gradualmente, observando a consistência da massa.
+4. Coloque em forma untada, cubra e deixe crescer por 30 minutos.
+5. Asse a 180 °C por aproximadamente 40 minutos.
+6. Deixe esfriar completamente antes de fatiar.
+
+**Dica da Chef:** cozinhe a beterraba até ficar macia e escorra bem. O tom rosado pode ficar mais suave depois de assado.
+
+---
+
+## 35. Pão de arroz integral com linhaça
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz integral
+- ½ xícara (chá) de polvilho doce
+- 2 colheres (sopa) de linhaça dourada moída
+- 1 colher (sopa) de psyllium
+- 2 ovos
+- 1¼ xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha integral, o polvilho, a linhaça, o psyllium, o fermento, o açúcar e o sal.
+2. Junte os ovos e o azeite.
+3. Acrescente a água aos poucos, mexendo até obter uma massa espessa e uniforme.
+4. Passe para uma forma untada e alise com uma espátula.
+5. Deixe crescer por 30 a 40 minutos.
+6. Asse a 180 °C por 40 a 45 minutos. Espere esfriar para cortar.
+
+**Dica da Chef:** a farinha integral absorve água de maneiras diferentes conforme a marca. Se necessário, ajuste com pequenas quantidades de água.
+
+---
+
+## 36. Pão de batata-baroa (mandioquinha)
+
+**Ingredientes**
+- 1 xícara (chá) de batata-baroa cozida e amassada
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho azedo
+- 1 ovo
+- ¼ de xícara (chá) de azeite
+- ½ xícara (chá) de água morna, aproximadamente
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+- 1 colher (chá) de psyllium
+
+**Preparo**
+1. Misture a farinha de arroz, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Adicione a mandioquinha amassada, o ovo e o azeite.
+3. Coloque a água aos poucos até formar uma massa macia e pegajosa.
+4. Transfira para uma forma untada e nivele.
+5. Cubra e deixe crescer por cerca de 30 minutos.
+6. Asse em forno preaquecido a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** amasse a mandioquinha ainda morna e deixe esfriar antes de misturar aos demais ingredientes.
+
+---
+
+## 37. Pão de ervas com parmesão
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de queijo parmesão ralado
+- 2 ovos
+- ¾ de xícara (chá) de leite
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento químico
+- 1 colher (chá) de sal
+- 1 colher (sopa) de salsinha picada
+- 1 colher (chá) de orégano
+
+**Preparo**
+1. Misture a farinha de arroz, o polvilho, o parmesão, o sal e as ervas.
+2. Em outro recipiente, bata os ovos com o leite e o azeite.
+3. Una os líquidos aos secos e mexa até a massa ficar homogênea.
+4. Incorpore o fermento delicadamente.
+5. Despeje em forma pequena untada.
+6. Asse a 180 °C por 30 a 35 minutos, até dourar.
+
+**Dica da Chef:** como o parmesão já é salgado, prove a mistura antes de acrescentar mais sal. Use queijo e fermento com rótulo adequado para dieta sem glúten.
+
+---
+
+## 38. Pão de milho verde
+
+**Ingredientes**
+- 1 xícara (chá) de milho-verde cozido e escorrido
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de leite
+- 3 colheres (sopa) de óleo
+- 1 colher (sopa) de fermento químico
+- 1 colher (chá) de sal
+- 1 colher (chá) de açúcar
+
+**Preparo**
+1. Bata o milho, os ovos, o leite e o óleo até obter uma mistura cremosa.
+2. Em uma tigela, misture a farinha de arroz, o polvilho, o sal e o açúcar.
+3. Despeje a mistura batida sobre os ingredientes secos e mexa bem.
+4. Acrescente o fermento por último.
+5. Coloque em forma untada e asse a 180 °C por 35 a 40 minutos.
+6. Faça o teste do palito: ele deve sair sem massa crua.
+
+**Dica da Chef:** reserve algumas colheres de milho inteiro para misturar à massa se gostar de pedacinhos no pão.
+
+---
+
+## 39. Pão de sementes de abóbora e girassol
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 colheres (sopa) de sementes de abóbora sem casca
+- 2 colheres (sopa) de sementes de girassol
+- 1 colher (sopa) de psyllium
+- 2 ovos
+- 1 xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Adicione os ovos, a água e o azeite.
+3. Mexa até formar uma massa espessa e incorpore metade das sementes.
+4. Coloque em forma untada e distribua o restante das sementes por cima.
+5. Deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos e espere esfriar antes de fatiar.
+
+**Dica da Chef:** torre levemente as sementes em frigideira seca antes de usar para realçar o sabor. Verifique se são próprias para consumo sem glúten.
+
+---
+
+## 40. Pão de kefir
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ¾ de xícara (chá) de kefir de leite natural
+- 2 ovos
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+- ¼ de xícara (chá) de água morna, se necessário
+
+**Preparo**
+1. Misture a farinha de arroz, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Acrescente os ovos, o kefir e o azeite.
+3. Misture e adicione água morna aos poucos, somente se a massa estiver muito firme.
+4. Coloque em forma untada e nivele a superfície.
+5. Cubra e deixe crescer por 30 a 40 minutos.
+6. Asse em forno preaquecido a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** use kefir natural, sem açúcar e em temperatura ambiente. O resultado fica levemente aromático e combina com acompanhamentos doces ou salgados.
+
+---
+
 ## Conservação e congelamento
 Espere o pão esfriar completamente antes de guardar. Em geral, pães caseiros sem conservantes ficam melhores quando consumidos em até 2 dias, mantidos bem fechados e conforme a temperatura do ambiente. Para guardar por mais tempo, fatie, embale em porções e congele. Descongele apenas a quantidade que for consumir e aqueça para recuperar a maciez.
 
