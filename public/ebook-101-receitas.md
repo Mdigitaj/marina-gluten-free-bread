@@ -503,6 +503,257 @@
 
 ---
 
+
+# Parte 3 — Pães para variar o cardápio
+
+## 21. Pão de maçã com canela
+**Rendimento:** 1 pão pequeno · **Tempo:** 55 minutos
+
+**Ingredientes**
+- 1 maçã grande sem sementes, ralada
+- 1 e 1/2 xícara (chá) de farinha de aveia certificada sem glúten
+- 1/2 xícara (chá) de farinha de arroz
+- 2 ovos
+- 1/4 xícara (chá) de óleo
+- 1/3 xícara (chá) de açúcar mascavo
+- 1 colher (chá) de canela
+- 1 colher (sopa) de fermento químico
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a maçã ralada, os ovos, o óleo e o açúcar.
+2. Em outra tigela, misture as farinhas, a canela e o sal.
+3. Junte os ingredientes secos aos úmidos.
+4. Acrescente o fermento e misture delicadamente.
+5. Coloque em forma pequena untada e asse a 180 °C por 35 a 40 minutos.
+6. Espere amornar antes de desenformar.
+
+**Dica da Chef:** se a maçã estiver muito suculenta, escorra levemente o excesso de líquido.
+
+## 22. Pão de coco
+**Rendimento:** 1 pão pequeno · **Tempo:** 50 minutos
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de coco ralado sem açúcar
+- 1/2 xícara (chá) de polvilho doce
+- 2 ovos
+- 3/4 xícara (chá) de leite de coco
+- 2 colheres (sopa) de óleo de coco ou óleo vegetal
+- 2 colheres (sopa) de açúcar
+- 1 colher (sopa) de fermento químico
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha de arroz, o coco ralado, o polvilho, o açúcar e o sal.
+2. Bata os ovos com o leite de coco e o óleo.
+3. Una as misturas e mexa até ficar homogêneo.
+4. Incorpore o fermento.
+5. Despeje em forma pequena untada e asse a 180 °C por 30 a 35 minutos.
+6. Deixe esfriar antes de fatiar.
+
+**Dica da Chef:** use coco sem açúcar para controlar a doçura e evitar que a superfície doure depressa demais.
+
+## 23. Pão de cacau
+**Rendimento:** 1 pão pequeno · **Tempo:** 55 minutos
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de farinha de aveia certificada sem glúten
+- 1/4 xícara (chá) de cacau em pó
+- 1/2 xícara (chá) de polvilho doce
+- 2 ovos
+- 3/4 xícara (chá) de leite
+- 1/4 xícara (chá) de açúcar mascavo
+- 2 colheres (sopa) de óleo
+- 1 colher (sopa) de fermento químico
+- 1 pitada de sal
+
+**Preparo**
+1. Misture as farinhas, o cacau, o polvilho, o açúcar e o sal.
+2. Em outro recipiente, bata os ovos com o leite e o óleo.
+3. Junte os líquidos aos secos e mexa até formar uma massa uniforme.
+4. Acrescente o fermento delicadamente.
+5. Coloque em forma pequena untada e asse a 180 °C por 35 a 40 minutos.
+6. Espere esfriar antes de cortar.
+
+**Dica da Chef:** este pão tem sabor de cacau, não de bolo muito doce. Sirva com frutas ou uma cobertura de sua preferência.
+
+## 24. Pão de tomate e manjericão
+**Rendimento:** 1 pão médio · **Tempo:** 1h20
+
+**Ingredientes**
+- 1 e 1/2 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1/2 colher (chá) de sal
+- 2 ovos
+- 1/2 xícara (chá) de água morna
+- 1/2 xícara (chá) de polpa de tomate espessa
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de manjericão picado
+
+**Preparo**
+1. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Acrescente os ovos, a polpa de tomate, o azeite e o manjericão.
+3. Adicione a água aos poucos, até obter massa cremosa e espessa.
+4. Transfira para forma untada e cubra.
+5. Deixe crescer por 30 a 35 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** use polpa de tomate sem excesso de água. Se estiver muito líquida, reduza um pouco antes de usar.
+
+## 25. Pão de quinoa
+**Rendimento:** 1 pão pequeno · **Tempo:** 1h10
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de quinoa
+- 1 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+- 2 ovos
+- 1 xícara (chá) de água morna
+- 2 colheres (sopa) de azeite
+
+**Preparo**
+1. Misture as farinhas, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Acrescente os ovos, a água e o azeite.
+3. Mexa vigorosamente por 3 minutos para hidratar bem as farinhas.
+4. Coloque em forma pequena untada e alise a superfície.
+5. Deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** a quinoa tem sabor característico. Para um resultado mais suave, use farinha de quinoa bem fresca e não aumente sua proporção.
+
+## 26. Pão de lentilha vermelha
+**Rendimento:** 1 pão pequeno · **Tempo:** 1h
+
+**Ingredientes**
+- 1 xícara (chá) de lentilha vermelha crua, deixada de molho por 3 horas
+- 2 ovos
+- 2 colheres (sopa) de azeite
+- 1/2 colher (chá) de sal
+- 1 colher (chá) de alho em pó
+- 1 colher (chá) de fermento químico
+- 2 colheres (sopa) de água, se necessário
+- 1 colher (sopa) de sementes de gergelim
+
+**Preparo**
+1. Escorra e enxágue muito bem a lentilha que ficou de molho.
+2. Bata a lentilha no liquidificador com os ovos, o azeite, o sal e o alho até obter uma massa espessa.
+3. Se necessário, acrescente água aos poucos para ajudar a bater.
+4. Incorpore o fermento e despeje em forma pequena untada.
+5. Salpique o gergelim e asse a 180 °C por 35 a 40 minutos, até o centro firmar.
+6. Espere esfriar completamente antes de cortar.
+
+**Dica da Chef:** este pão tem textura mais úmida e densa que um pão de farinha. Asse até o centro estar firme e mantenha refrigerado depois de frio.
+
+## 27. Pão de batata com queijo
+**Rendimento:** 8 unidades · **Tempo:** 40 minutos
+
+**Ingredientes**
+- 1 xícara (chá) de batata cozida e amassada
+- 1 xícara (chá) de polvilho doce
+- 1/2 xícara (chá) de polvilho azedo
+- 1/2 xícara (chá) de queijo ralado
+- 1 ovo
+- 2 colheres (sopa) de azeite
+- 1/2 colher (chá) de sal
+- 2 a 4 colheres (sopa) de leite, se necessário
+
+**Preparo**
+1. Misture os polvilhos e o sal.
+2. Acrescente a batata, o queijo, o ovo e o azeite.
+3. Amasse até formar uma massa macia; adicione leite apenas se estiver muito seca.
+4. Divida em 8 bolinhas e coloque em assadeira untada.
+5. Asse a 190 °C por 20 a 25 minutos, até crescer e dourar levemente.
+6. Sirva morno.
+
+**Dica da Chef:** deixe a batata esfriar antes de misturar o queijo para evitar que ele derreta na massa.
+
+## 28. Pão de alho assado
+**Rendimento:** 1 pão médio · **Tempo:** 1h15
+
+**Ingredientes**
+- 1 e 1/2 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+- 2 ovos
+- 1 xícara (chá) de água morna
+- 2 colheres (sopa) de azeite
+- 2 dentes de alho bem picados e levemente refogados
+- 1 colher (sopa) de salsinha picada
+
+**Preparo**
+1. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Junte os ovos, a água e o azeite e mexa até homogeneizar.
+3. Incorpore o alho já frio e a salsinha.
+4. Coloque em forma untada e deixe crescer por 30 minutos.
+5. Asse a 180 °C por 35 a 40 minutos.
+6. Espere amornar antes de desenformar.
+
+**Dica da Chef:** refogue o alho rapidamente, sem deixar escurecer, para obter sabor aromático sem amargor.
+
+## 29. Pão de espinafre
+**Rendimento:** 1 pão médio · **Tempo:** 1h20
+
+**Ingredientes**
+- 1 xícara (chá) de folhas de espinafre higienizadas e escorridas
+- 1 e 1/2 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+- 2 ovos
+- 1/2 xícara (chá) de água morna, aproximadamente
+- 2 colheres (sopa) de azeite
+
+**Preparo**
+1. Bata o espinafre com os ovos, a água e o azeite até obter um líquido verde.
+2. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+3. Despeje a mistura verde sobre os ingredientes secos e mexa por 3 minutos.
+4. Transfira para forma untada e nivele a superfície.
+5. Deixe crescer por 30 a 35 minutos.
+6. Asse a 180 °C por 35 a 40 minutos, até firmar.
+
+**Dica da Chef:** se o espinafre soltar muita água, reduza um pouco a água da receita. O pão fica com uma cor verde suave.
+
+## 30. Pão de batata-doce roxo
+**Rendimento:** 1 pão pequeno · **Tempo:** 1h
+
+**Ingredientes**
+- 1 xícara (chá) de batata-doce roxa cozida e amassada
+- 1 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1/2 colher (chá) de sal
+- 1 ovo
+- 1/3 xícara (chá) de água morna, aproximadamente
+- 2 colheres (sopa) de azeite
+
+**Preparo**
+1. Misture a farinha de arroz, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Acrescente o purê de batata-doce, o ovo e o azeite.
+3. Adicione a água aos poucos até formar uma massa úmida e espessa.
+4. Coloque em forma pequena untada e alise a superfície.
+5. Cubra e deixe crescer por 25 a 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos e espere esfriar antes de fatiar.
+
+**Dica da Chef:** a intensidade da cor depende da variedade da batata. Evite adicionar ingredientes ácidos em excesso para preservar o tom.
+
+---
+
 ## Conservação e congelamento
 Espere o pão esfriar completamente antes de guardar. Em geral, pães caseiros sem conservantes ficam melhores quando consumidos em até 2 dias, mantidos bem fechados e conforme a temperatura do ambiente. Para guardar por mais tempo, fatie, embale em porções e congele. Descongele apenas a quantidade que for consumir e aqueça para recuperar a maciez.
 
