@@ -826,8 +826,8 @@ function Index() {
             <p className="text-center text-[var(--reference-13)] text-base md:text-lg font-semibold mb-10">
               {"Oferta especial por tempo limitado · Acesso imediato"}
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 md:gap-8 items-stretch">
-              <div className="relative bg-white rounded-2xl md:rounded-3xl shadow-xl overflow-hidden flex flex-col border-t-[6px] md:border-t-[10px] border-[var(--brand-orange)] pt-4 px-3 pb-4 md:pt-8 md:px-8 md:pb-8">
+            <div className="grid grid-cols-2 gap-2 md:gap-8 items-stretch">
+              <div className="relative bg-white rounded-2xl md:rounded-3xl shadow-xl overflow-hidden flex flex-col border-t-[6px] md:border-t-[10px] border-[var(--brand-orange)] pt-3 px-2 pb-3 md:pt-8 md:px-8 md:pb-8">
                 <div className="flex justify-center mb-3 md:mb-6">
                   <span className="inline-flex items-center gap-1 md:gap-2 bg-orange-100 text-[var(--brand-orange)] font-black uppercase text-[9px] md:text-sm px-2.5 md:px-5 py-1 md:py-2 rounded-full">
                     {"⚡ Oferta Básica"}
@@ -901,7 +901,7 @@ function Index() {
               </div>
               <div
                 id="super-offer"
-                className="relative bg-white rounded-2xl md:rounded-3xl shadow-2xl overflow-hidden flex flex-col border-t-[6px] md:border-t-[10px] border-[var(--brand-green)] pt-4 px-3 pb-4 md:pt-6 md:px-8 md:pb-8 scroll-mt-4 md:-mt-2"
+                className="relative bg-white rounded-2xl md:rounded-3xl shadow-2xl overflow-hidden flex flex-col border-t-[6px] md:border-t-[10px] border-[var(--brand-green)] pt-3 px-2 pb-3 md:pt-6 md:px-8 md:pb-8 scroll-mt-4 md:-mt-2"
               >
                 <span className="absolute top-2 right-2 bg-red-600 text-white font-black uppercase text-[9px] md:text-xs px-2.5 md:px-3 py-0.5 md:py-1 rounded-full shadow-lg whitespace-nowrap z-10">
                   {"Mais Vendida"}
