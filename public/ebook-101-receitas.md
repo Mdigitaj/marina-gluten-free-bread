@@ -1278,6 +1278,269 @@
 
 ---
 
+
+## 51. Pão de inhame com chia
+
+**Ingredientes**
+- 1 xícara (chá) de inhame cozido e amassado
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de água morna, aproximadamente
+- 3 colheres (sopa) de azeite
+- 2 colheres (sopa) de chia
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, a chia, o fermento, o açúcar e o sal.
+2. Junte o inhame, os ovos e o azeite.
+3. Acrescente a água aos poucos até formar uma massa úmida e consistente.
+4. Coloque em forma untada e alise a superfície.
+5. Deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos. Espere esfriar para fatiar.
+
+**Dica da Chef:** a chia absorve líquido durante o descanso. Se a massa ficar firme demais, acrescente uma colher de água antes de levar ao forno.
+
+---
+
+## 52. Pão de fubá com queijo minas
+
+**Ingredientes**
+- 1 xícara (chá) de fubá fino certificado sem glúten
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de queijo minas padrão em cubinhos
+- 2 ovos
+- ¾ de xícara (chá) de leite
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento químico
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture o fubá, a farinha de arroz, o polvilho e o sal.
+2. Bata os ovos com o leite e o azeite.
+3. Incorpore os líquidos aos ingredientes secos.
+4. Adicione o queijo e misture; finalize com o fermento.
+5. Despeje em forma untada.
+6. Asse a 180 °C por 35 a 40 minutos, até dourar.
+
+**Dica da Chef:** passe os cubinhos de queijo em um pouco de farinha de arroz antes de misturar para ajudar a distribuí-los pela massa.
+
+---
+
+## 53. Pão de lentilha com cominho
+
+**Ingredientes**
+- 1 xícara (chá) de lentilha vermelha cozida e bem escorrida
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de água
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento químico
+- ½ colher (chá) de cominho em pó
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Bata a lentilha com os ovos, a água e o azeite até formar um creme.
+2. Em uma tigela, misture a farinha, o polvilho, o psyllium, o cominho e o sal.
+3. Junte o creme aos secos e mexa até ficar uniforme.
+4. Incorpore o fermento por último.
+5. Coloque em forma untada e asse a 180 °C por 35 a 40 minutos.
+6. Espere esfriar para cortar em fatias.
+
+**Dica da Chef:** cozinhe a lentilha até ficar macia, mas sem excesso de água. Escorra muito bem antes de bater.
+
+---
+
+## 54. Pão de pera com especiarias
+
+**Ingredientes**
+- 1 pera madura ralada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de leite
+- 3 colheres (sopa) de óleo
+- ¼ de xícara (chá) de açúcar mascavo
+- 1 colher (chá) de canela
+- ¼ de colher (chá) de noz-moscada
+- 1 colher (sopa) de fermento químico
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o açúcar, a canela, a noz-moscada e o sal.
+2. Bata os ovos com o leite e o óleo.
+3. Una as misturas e acrescente a pera ralada.
+4. Adicione o fermento e mexa delicadamente.
+5. Coloque em forma pequena untada.
+6. Asse a 180 °C por 35 a 40 minutos. Deixe amornar antes de servir.
+
+**Dica da Chef:** prefira pera madura, porém firme. Se estiver muito suculenta, retire um pouco do líquido antes de incorporar.
+
+---
+
+## 55. Pão de mandioca com gergelim
+
+**Ingredientes**
+- 1 xícara (chá) de mandioca cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 1 ovo
+- ½ xícara (chá) de água morna, aproximadamente
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (sopa) de gergelim
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o fermento, o açúcar, o sal e metade do gergelim.
+2. Acrescente a mandioca, o ovo e o azeite.
+3. Adicione a água aos poucos, até formar massa macia e úmida.
+4. Transfira para uma forma untada e salpique o restante do gergelim.
+5. Cubra e deixe crescer por 30 a 40 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** retire os fios centrais da mandioca antes de amassar para conseguir um miolo mais uniforme.
+
+---
+
+## 56. Pão de espinafre com ricota
+
+**Ingredientes**
+- 1 xícara (chá) de espinafre refogado, espremido e picado
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de ricota amassada
+- 2 ovos
+- ½ xícara (chá) de leite
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento químico
+- ½ colher (chá) de sal
+- Pimenta-do-reino a gosto
+
+**Preparo**
+1. Refogue rapidamente o espinafre, deixe esfriar e esprema para retirar a água.
+2. Misture a farinha, o polvilho, a ricota, o sal e a pimenta.
+3. Bata os ovos com o leite e o azeite e incorpore aos secos.
+4. Acrescente o espinafre e misture.
+5. Adicione o fermento por último.
+6. Asse em forma untada a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** o espinafre precisa estar frio e bem escorrido antes de entrar na massa para não comprometer o cozimento.
+
+---
+
+## 57. Pão de cacau e banana
+
+**Ingredientes**
+- 2 bananas maduras amassadas
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ¼ de xícara (chá) de cacau em pó 100%
+- ½ xícara (chá) de leite
+- 3 colheres (sopa) de óleo
+- ¼ de xícara (chá) de açúcar mascavo, ou a gosto
+- 1 colher (sopa) de fermento químico
+- 1 colher (chá) de canela
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o cacau, o açúcar, a canela e o sal.
+2. Em outro recipiente, bata os ovos com o leite e o óleo.
+3. Junte os líquidos aos secos e incorpore as bananas amassadas.
+4. Acrescente o fermento delicadamente.
+5. Coloque em forma untada e asse a 180 °C por 35 a 40 minutos.
+6. Espere esfriar antes de fatiar.
+
+**Dica da Chef:** use cacau puro, não achocolatado. Bananas bem maduras deixam o pão mais aromático e naturalmente adocicado.
+
+---
+
+## 58. Pão de cebola caramelizada
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 1 cebola grande fatiada finamente
+- 2 ovos
+- ¾ de xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Doure a cebola em uma colher de azeite, em fogo baixo, até ficar macia e levemente dourada. Deixe esfriar.
+2. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+3. Acrescente os ovos, a água e o restante do azeite.
+4. Incorpore a cebola fria e coloque em forma untada.
+5. Deixe crescer por cerca de 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** não coloque a cebola quente na massa. Deixe esfriar completamente para não prejudicar o fermento.
+
+---
+
+## 59. Pão de batata-doce com coco
+
+**Ingredientes**
+- 1 xícara (chá) de batata-doce cozida e amassada
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ¼ de xícara (chá) de coco ralado sem açúcar
+- 2 ovos
+- ½ xícara (chá) de leite de coco
+- 2 colheres (sopa) de óleo
+- 1 colher (sopa) de fermento químico
+- 1 colher (chá) de psyllium
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o coco, o psyllium e o sal.
+2. Bata os ovos com o leite de coco e o óleo.
+3. Acrescente a batata-doce amassada e misture aos ingredientes secos.
+4. Incorpore o fermento delicadamente.
+5. Despeje em forma pequena untada.
+6. Asse a 180 °C por 35 a 40 minutos e espere amornar.
+
+**Dica da Chef:** o purê deve estar frio e firme. Se estiver muito úmido, reduza um pouco o leite de coco.
+
+---
+
+## 60. Pão de maçã e nozes
+
+**Ingredientes**
+- 1 maçã média picada em cubinhos
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ⅓ de xícara (chá) de nozes picadas
+- 2 ovos
+- ½ xícara (chá) de leite
+- 3 colheres (sopa) de óleo
+- ¼ de xícara (chá) de açúcar mascavo
+- 1 colher (chá) de canela
+- 1 colher (sopa) de fermento químico
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o açúcar, a canela e o sal.
+2. Bata os ovos com o leite e o óleo.
+3. Una as misturas e incorpore a maçã e as nozes.
+4. Adicione o fermento por último.
+5. Coloque em forma untada e asse a 180 °C por 35 a 40 minutos.
+6. Deixe esfriar antes de cortar.
+
+**Dica da Chef:** pique as nozes em pedaços pequenos e uniformes para distribuir melhor na massa. Atenção a alergias a oleaginosas.
+
+---
+
 ## Conservação e congelamento
 Espere o pão esfriar completamente antes de guardar. Em geral, pães caseiros sem conservantes ficam melhores quando consumidos em até 2 dias, mantidos bem fechados e conforme a temperatura do ambiente. Para guardar por mais tempo, fatie, embale em porções e congele. Descongele apenas a quantidade que for consumir e aqueça para recuperar a maciez.
 
