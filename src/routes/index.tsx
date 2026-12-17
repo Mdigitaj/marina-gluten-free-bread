@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import cover from "../assets/chef-marina-cover.png.asset.json";
 import media0 from "../assets/recipe-image-0.png.asset.json";
 import media1 from "../assets/recipe-image-1.png.asset.json";
@@ -78,6 +78,30 @@ function BreadGallery() {
   );
 }
 function Index() {
+  const testimonialScrollRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    const container = testimonialScrollRef.current;
+    if (!container || !window.matchMedia("(max-width: 639px)").matches) return;
+
+    const interval = window.setInterval(() => {
+      const firstSlide = container.querySelector<HTMLElement>(".testimonial-slide");
+      if (!firstSlide) return;
+
+      const styles = window.getComputedStyle(container.querySelector(".testimonial-row") as HTMLElement);
+      const gap = Number.parseFloat(styles.columnGap || styles.gap || "0") || 0;
+      const step = firstSlide.getBoundingClientRect().width + gap;
+      const atEnd = container.scrollLeft + container.clientWidth >= container.scrollWidth - step / 2;
+
+      container.scrollTo({
+        left: atEnd ? 0 : container.scrollLeft + step,
+        behavior: "smooth",
+      });
+    }, 3200);
+
+    return () => window.clearInterval(interval);
+  }, []);
+
   return (
     <main className="recipe-page">
       <div className="min-h-screen bg-background text-foreground">
@@ -282,7 +306,7 @@ function Index() {
                 aria-roledescription="carousel"
                 aria-label="Depoimentos sobre as receitas"
               >
-                <div className="testimonial-scroll">
+                <div className="testimonial-scroll" ref={testimonialScrollRef}>
                   <div className="testimonial-row">
                     <div role="group" aria-roledescription="slide" className="testimonial-slide">
                       <img
@@ -903,9 +927,11 @@ function Index() {
                 id="super-offer"
                 className="relative bg-white rounded-2xl md:rounded-3xl shadow-2xl overflow-hidden flex flex-col border-t-[6px] md:border-t-[10px] border-[var(--brand-green)] pt-3 px-2 pb-3 md:pt-6 md:px-8 md:pb-8 scroll-mt-4 md:-mt-2"
               >
-                <span className="absolute top-2 right-2 bg-red-600 text-white font-black uppercase text-[9px] md:text-xs px-2.5 md:px-3 py-0.5 md:py-1 rounded-full shadow-lg whitespace-nowrap z-10">
-                  {"Mais Vendida"}
-                </span>
+                <div className="flex justify-center mb-2 md:mb-3">
+                  <span className="bg-red-600 text-white font-black uppercase text-[9px] md:text-xs px-2.5 md:px-3 py-0.5 md:py-1 rounded-full shadow-lg whitespace-nowrap">
+                    {"Mais Vendida"}
+                  </span>
+                </div>
                 <div className="flex justify-center mb-3 md:mb-6">
                   <span className="inline-flex items-center gap-1 md:gap-2 bg-[var(--brand-orange)] text-white font-black uppercase text-[9px] md:text-sm px-2.5 md:px-5 py-1 md:py-2 rounded-full shadow">
                     {"🔥 Super Oferta"}
