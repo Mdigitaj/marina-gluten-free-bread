@@ -1807,6 +1807,272 @@
 
 ---
 
+
+## 71. Pão de batata-doce com alecrim
+
+**Ingredientes**
+- 1 xícara (chá) de batata-doce cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de água morna, aproximadamente
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de alecrim picado
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o fermento, o açúcar, o sal e o alecrim.
+2. Acrescente a batata-doce, os ovos e o azeite.
+3. Adicione a água gradualmente até formar massa úmida e consistente.
+4. Coloque em forma untada e nivele.
+5. Deixe crescer por 30 a 40 minutos.
+6. Asse a 180 °C por 35 a 40 minutos e espere esfriar.
+
+**Dica da Chef:** use alecrim fresco bem picadinho para distribuir o aroma sem deixar folhas grandes na massa.
+
+---
+
+## 72. Pão de arroz com ervas finas
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 2 ovos
+- 1 xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+- 1 colher (chá) de tomilho seco
+- 1 colher (chá) de orégano
+- 1 colher (sopa) de salsinha picada
+
+**Preparo**
+1. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar, o sal e as ervas secas.
+2. Junte os ovos, a água e o azeite.
+3. Mexa até obter massa espessa e homogênea.
+4. Incorpore a salsinha e transfira para forma untada.
+5. Cubra e deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** se usar ervas frescas no lugar das secas, aumente um pouco a quantidade e seque-as bem antes de picar.
+
+---
+
+## 73. Pão de batata com bacon
+
+**Ingredientes**
+- 1 xícara (chá) de batata cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de bacon em cubinhos, frito e escorrido
+- 1 ovo
+- ½ xícara (chá) de água morna, aproximadamente
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- ½ colher (chá) de sal
+
+**Preparo**
+1. Frite o bacon até dourar, escorra a gordura e deixe esfriar.
+2. Misture a farinha, o polvilho, o fermento, o açúcar e o sal.
+3. Adicione a batata, o ovo e o azeite.
+4. Acrescente a água aos poucos e incorpore o bacon frio.
+5. Coloque em forma untada e deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** o bacon e a gordura já acrescentam sal e sabor. Ajuste o sal da massa com moderação e confira se o produto é certificado sem glúten.
+
+---
+
+## 74. Pão de banana com coco e canela
+
+**Ingredientes**
+- 2 bananas maduras amassadas
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ¼ de xícara (chá) de coco ralado sem açúcar
+- 2 ovos
+- ½ xícara (chá) de leite de coco
+- 2 colheres (sopa) de óleo
+- 1 colher (chá) de canela
+- 1 colher (sopa) de fermento químico
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o coco, a canela e o sal.
+2. Bata os ovos com o leite de coco e o óleo.
+3. Acrescente as bananas amassadas e misture aos secos.
+4. Incorpore o fermento delicadamente.
+5. Despeje em forma untada.
+6. Asse a 180 °C por 35 a 40 minutos e deixe esfriar.
+
+**Dica da Chef:** bananas com casca bem pintadinha costumam estar mais doces e deixam o pão mais aromático.
+
+---
+
+## 75. Pão de mandioquinha com cúrcuma
+
+**Ingredientes**
+- 1 xícara (chá) de mandioquinha cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de água morna, aproximadamente
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- ½ colher (chá) de cúrcuma
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o fermento, o açúcar, o sal e a cúrcuma.
+2. Acrescente a mandioquinha, os ovos e o azeite.
+3. Adicione a água aos poucos até formar uma massa macia e úmida.
+4. Transfira para uma forma untada e alise.
+5. Deixe crescer por cerca de 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** a mandioquinha deve estar bem escorrida. A cúrcuma colore a massa e combina com recheios salgados.
+
+---
+
+## 76. Pão de tomate fresco com manjericão
+
+**Ingredientes**
+- ½ xícara (chá) de tomate sem sementes picado e escorrido
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 2 ovos
+- ¾ de xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (sopa) de manjericão fresco picado
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Retire as sementes do tomate, pique e deixe escorrer em uma peneira.
+2. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+3. Acrescente os ovos, a água e o azeite.
+4. Incorpore o tomate e o manjericão.
+5. Coloque em forma untada e deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** use tomate firme e retire o excesso de líquido. Isso ajuda a manter o miolo assado por igual.
+
+---
+
+## 77. Pão de milho com coco
+
+**Ingredientes**
+- 1 xícara (chá) de fubá fino certificado sem glúten
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ¼ de xícara (chá) de coco ralado sem açúcar
+- 2 ovos
+- ¾ de xícara (chá) de leite de coco
+- 2 colheres (sopa) de óleo
+- ¼ de xícara (chá) de açúcar
+- 1 colher (sopa) de fermento químico
+- 1 pitada de sal
+
+**Preparo**
+1. Misture o fubá, a farinha de arroz, o polvilho, o coco, o açúcar e o sal.
+2. Bata os ovos com o leite de coco e o óleo.
+3. Incorpore os líquidos aos ingredientes secos.
+4. Acrescente o fermento e misture delicadamente.
+5. Coloque em forma untada.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** para um sabor mais delicado, use coco fino e leite de coco sem açúcar.
+
+---
+
+## 78. Pão de beterraba com queijo branco
+
+**Ingredientes**
+- ¾ de xícara (chá) de beterraba cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de queijo branco em cubinhos
+- 2 ovos
+- ½ xícara (chá) de leite
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento químico
+- ½ colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho e o sal.
+2. Bata os ovos com o leite, o azeite e a beterraba.
+3. Una as duas misturas e mexa até ficar homogêneo.
+4. Incorpore os cubinhos de queijo e o fermento.
+5. Despeje em forma untada.
+6. Asse a 180 °C por 35 a 40 minutos e espere amornar.
+
+**Dica da Chef:** seque os cubinhos de queijo antes de misturar. A beterraba deve estar fria e bem escorrida.
+
+---
+
+## 79. Pão de quinoa com cenoura e gergelim
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de quinoa
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de cenoura ralada fina
+- 2 ovos
+- 1 xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (sopa) de gergelim
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture as farinhas, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Acrescente os ovos, a água e o azeite.
+3. Incorpore a cenoura ralada e metade do gergelim.
+4. Coloque em forma untada e salpique o restante do gergelim.
+5. Deixe crescer por 30 a 40 minutos.
+6. Asse a 180 °C por aproximadamente 40 minutos.
+
+**Dica da Chef:** rale a cenoura bem fina para que cozinhe durante o tempo de forno e se distribua melhor pela massa.
+
+---
+
+## 80. Pão de canela com passas e maçã
+
+**Ingredientes**
+- 1 maçã pequena ralada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ¼ de xícara (chá) de uvas-passas
+- 2 ovos
+- ½ xícara (chá) de leite
+- 3 colheres (sopa) de óleo
+- ¼ de xícara (chá) de açúcar mascavo
+- 1 colher (chá) de canela
+- 1 colher (sopa) de fermento químico
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o açúcar, a canela e o sal.
+2. Bata os ovos com o leite e o óleo.
+3. Incorpore os líquidos aos secos e acrescente a maçã e as passas.
+4. Adicione o fermento e misture delicadamente.
+5. Coloque em forma untada.
+6. Asse a 180 °C por 35 a 40 minutos e deixe esfriar.
+
+**Dica da Chef:** hidrate as passas em água morna por 5 minutos e seque antes de usar, para que fiquem macias no pão.
+
+---
+
 ## Conservação e congelamento
 Espere o pão esfriar completamente antes de guardar. Em geral, pães caseiros sem conservantes ficam melhores quando consumidos em até 2 dias, mantidos bem fechados e conforme a temperatura do ambiente. Para guardar por mais tempo, fatie, embale em porções e congele. Descongele apenas a quantidade que for consumir e aqueça para recuperar a maciez.
 
