@@ -2338,6 +2338,300 @@
 
 ---
 
+
+## 91. Pão de cenoura com sementes de abóbora
+
+**Ingredientes**
+- ¾ de xícara (chá) de cenoura cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de água morna, aproximadamente
+- 3 colheres (sopa) de azeite
+- 2 colheres (sopa) de sementes de abóbora sem casca
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o fermento, o açúcar e o sal.
+2. Acrescente a cenoura, os ovos e o azeite.
+3. Adicione a água aos poucos até obter massa úmida e espessa.
+4. Incorpore metade das sementes e coloque em forma untada.
+5. Distribua o restante das sementes por cima e deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** escorra bem a cenoura depois de cozinhar e deixe esfriar antes de misturar à massa.
+
+---
+
+## 92. Pão de batata com requeijão
+
+**Ingredientes**
+- 1 xícara (chá) de batata cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ⅓ de xícara (chá) de requeijão cremoso
+- 1 ovo
+- ½ xícara (chá) de água morna, aproximadamente
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- ½ colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o fermento, o açúcar e o sal.
+2. Adicione a batata, o requeijão, o ovo e o azeite.
+3. Acrescente a água aos poucos, observando a textura da massa.
+4. Coloque em forma untada e nivele com uma espátula molhada.
+5. Cubra e deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos e espere esfriar.
+
+**Dica da Chef:** o requeijão já contém sal e umidade. Use água apenas até a massa ficar cremosa e consistente.
+
+---
+
+## 93. Pão de maçã com canela e castanha-do-pará
+
+**Ingredientes**
+- 1 maçã média ralada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ¼ de xícara (chá) de castanha-do-pará picada
+- 2 ovos
+- ½ xícara (chá) de leite
+- 3 colheres (sopa) de óleo
+- ¼ de xícara (chá) de açúcar mascavo
+- 1 colher (chá) de canela
+- 1 colher (sopa) de fermento químico
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o açúcar, a canela e o sal.
+2. Bata os ovos com o leite e o óleo.
+3. Junte as misturas e incorpore a maçã e a castanha.
+4. Acrescente o fermento delicadamente.
+5. Despeje em forma untada.
+6. Asse a 180 °C por 35 a 40 minutos e deixe esfriar.
+
+**Dica da Chef:** pique a castanha em pedaços pequenos. Atenção a alergias a oleaginosas.
+
+---
+
+## 94. Pão de milho verde com queijo e cebolinha
+
+**Ingredientes**
+- 1 xícara (chá) de milho-verde cozido e escorrido
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de queijo minas ralado
+- 2 ovos
+- ½ xícara (chá) de leite
+- 2 colheres (sopa) de azeite
+- 2 colheres (sopa) de cebolinha picada
+- 1 colher (sopa) de fermento químico
+- ½ colher (chá) de sal
+
+**Preparo**
+1. Bata o milho com os ovos, o leite e o azeite até formar um creme.
+2. Misture a farinha, o polvilho, o queijo e o sal.
+3. Incorpore o creme aos ingredientes secos.
+4. Junte a cebolinha e acrescente o fermento por último.
+5. Coloque em forma untada.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** reserve um pouco do milho para misturar inteiro à massa, se desejar uma textura mais rústica.
+
+---
+
+## 95. Pão de cacau com avelãs
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ¼ de xícara (chá) de cacau em pó 100%
+- ⅓ de xícara (chá) de avelãs picadas
+- 2 ovos
+- ½ xícara (chá) de leite
+- 3 colheres (sopa) de óleo
+- ¼ de xícara (chá) de açúcar mascavo
+- 1 colher (sopa) de fermento químico
+- 1 colher (chá) de psyllium
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o cacau, o açúcar, o psyllium e o sal.
+2. Bata os ovos com o leite e o óleo.
+3. Junte os líquidos aos secos e incorpore as avelãs.
+4. Acrescente o fermento delicadamente.
+5. Coloque em forma pequena untada.
+6. Asse a 180 °C por 30 a 35 minutos e espere esfriar.
+
+**Dica da Chef:** pique as avelãs e, se desejar, torre levemente antes de usar. Atenção a alergias a oleaginosas.
+
+---
+
+## 96. Pão de abóbora com queijo meia-cura
+
+**Ingredientes**
+- 1 xícara (chá) de abóbora cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de queijo meia-cura ralado
+- 2 ovos
+- ½ xícara (chá) de água morna, aproximadamente
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- ½ colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o fermento, o açúcar e o sal.
+2. Acrescente a abóbora, os ovos e o azeite.
+3. Adicione a água aos poucos até formar massa úmida e espessa.
+4. Incorpore o queijo e transfira para forma untada.
+5. Deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** use abóbora bem escorrida e ajuste o sal conforme o queijo escolhido.
+
+---
+
+## 97. Pão de ervas com limão-siciliano
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ¾ de xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- Raspas finas de ½ limão-siciliano
+- 1 colher (sopa) de salsinha picada
+- 1 colher (chá) de tomilho
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar, o sal e o tomilho.
+2. Junte os ovos, a água e o azeite.
+3. Incorpore a salsinha e as raspas de limão.
+4. Transfira para forma untada e alise a superfície.
+5. Deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** use raspas finas e somente a parte amarela da casca. O aroma cítrico deve ser delicado.
+
+---
+
+## 98. Pão de batata-doce roxa com gergelim preto
+
+**Ingredientes**
+- 1 xícara (chá) de batata-doce roxa cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de água morna, aproximadamente
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (sopa) de gergelim preto
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o fermento, o açúcar e o sal.
+2. Acrescente a batata-doce, os ovos e o azeite.
+3. Adicione a água aos poucos até formar uma massa úmida e consistente.
+4. Coloque em forma untada e salpique o gergelim preto.
+5. Cubra e deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos e deixe esfriar.
+
+**Dica da Chef:** a cor varia conforme a batata utilizada. Para preservar a tonalidade, evite deixar o purê exposto ao ar por muito tempo.
+
+---
+
+## 99. Pão de polvilho com abóbora e parmesão
+
+**Ingredientes**
+- ¾ de xícara (chá) de abóbora cozida e amassada
+- 1 xícara (chá) de polvilho doce
+- ½ xícara (chá) de polvilho azedo
+- ½ xícara (chá) de parmesão ralado
+- 1 ovo
+- ¼ de xícara (chá) de leite
+- 3 colheres (sopa) de óleo
+- ½ colher (chá) de sal, ou a gosto
+
+**Preparo**
+1. Misture os dois polvilhos, o parmesão e o sal.
+2. Aqueça o leite com o óleo até começar a ferver.
+3. Despeje sobre os polvilhos e mexa com uma colher.
+4. Espere amornar e acrescente o ovo e a abóbora amassada.
+5. Misture até formar massa macia; modele bolinhas com as mãos untadas.
+6. Asse em forno preaquecido a 190 °C por 20 a 25 minutos, até crescer e dourar levemente.
+
+**Dica da Chef:** a abóbora deve estar bem escorrida. Se a massa ficar muito mole, deixe descansar alguns minutos antes de modelar.
+
+---
+
+## 100. Pão integral de sementes e mel
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de arroz integral
+- ½ xícara (chá) de farinha de trigo-sarraceno certificada sem glúten
+- ½ xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 2 ovos
+- 1 xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de mel
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (sopa) de sementes de girassol
+- 1 colher (sopa) de linhaça
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture as farinhas, o polvilho, o psyllium, o fermento e o sal.
+2. Junte os ovos, a água, o azeite e o mel.
+3. Mexa até formar massa espessa e incorpore as sementes.
+4. Coloque em forma untada e alise a superfície.
+5. Deixe crescer por 30 a 40 minutos.
+6. Asse a 180 °C por 40 a 45 minutos e espere esfriar completamente.
+
+**Dica da Chef:** trigo-sarraceno não é trigo, mas escolha produto certificado sem glúten. O mel dá leve dulçor e ajuda a dourar a casca.
+
+---
+
+## 101. Pão especial da casa: arroz, mandioca e sementes
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de farinha de mandioca fina
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de mandioca cozida e amassada
+- 2 ovos
+- ¾ de xícara (chá) de água morna, aproximadamente
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (sopa) de sementes de abóbora
+- 1 colher (sopa) de linhaça
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha de arroz, a farinha de mandioca, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Acrescente a mandioca amassada, os ovos e o azeite.
+3. Adicione a água aos poucos, mexendo até obter uma massa úmida e espessa.
+4. Incorpore as sementes e transfira para uma forma untada.
+5. Cubra e deixe crescer por 30 a 40 minutos.
+6. Asse em forno preaquecido a 180 °C por 40 a 45 minutos. Espere esfriar completamente antes de fatiar.
+
+**Dica da Chef:** esta receita reúne ingredientes simples e sementes para um pão rústico. A mandioca deve estar bem cozida, sem fios e bem escorrida.
+
+---
+
 ## Conservação e congelamento
 Espere o pão esfriar completamente antes de guardar. Em geral, pães caseiros sem conservantes ficam melhores quando consumidos em até 2 dias, mantidos bem fechados e conforme a temperatura do ambiente. Para guardar por mais tempo, fatie, embale em porções e congele. Descongele apenas a quantidade que for consumir e aqueça para recuperar a maciez.
 
