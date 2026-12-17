@@ -1541,6 +1541,272 @@
 
 ---
 
+
+## 61. Pão de abóbora com sementes de girassol
+
+**Ingredientes**
+- 1 xícara (chá) de abóbora cabotiá cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de água morna, aproximadamente
+- 3 colheres (sopa) de azeite
+- 2 colheres (sopa) de sementes de girassol
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o fermento, o açúcar e o sal.
+2. Acrescente a abóbora, os ovos e o azeite.
+3. Adicione a água aos poucos até obter uma massa úmida e espessa.
+4. Incorpore metade das sementes e transfira para uma forma untada.
+5. Distribua o restante das sementes por cima e deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** abóbora cabotiá costuma ser menos aguada. Se usar outra variedade, escorra bem depois de cozinhar.
+
+---
+
+## 62. Pão de limão com sementes de papoula
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de iogurte natural
+- ¼ de xícara (chá) de suco de limão
+- Raspas finas de 1 limão
+- 3 colheres (sopa) de óleo
+- 2 colheres (sopa) de açúcar
+- 1 colher (sopa) de sementes de papoula
+- 1 colher (sopa) de fermento químico
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o açúcar, as sementes e o sal.
+2. Bata os ovos com o iogurte, o suco, as raspas e o óleo.
+3. Junte os líquidos aos ingredientes secos.
+4. Incorpore o fermento sem bater em excesso.
+5. Coloque em forma pequena untada.
+6. Asse a 180 °C por 30 a 35 minutos e deixe esfriar.
+
+**Dica da Chef:** use apenas a parte verde ou amarela da casca do limão nas raspas, evitando a parte branca.
+
+---
+
+## 63. Pão de ervilha com hortelã
+
+**Ingredientes**
+- 1 xícara (chá) de ervilhas cozidas e escorridas
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de água
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento químico
+- 1 colher (sopa) de hortelã fresca picada
+- ½ colher (chá) de sal
+
+**Preparo**
+1. Bata as ervilhas com os ovos, a água e o azeite até formar um creme.
+2. Misture a farinha, o polvilho, o psyllium e o sal em outra tigela.
+3. Incorpore o creme aos ingredientes secos.
+4. Junte a hortelã e finalize com o fermento.
+5. Despeje em forma untada.
+6. Asse a 180 °C por 35 a 40 minutos. Espere esfriar antes de fatiar.
+
+**Dica da Chef:** escorra muito bem as ervilhas. A hortelã deve ser usada em pequena quantidade para não dominar o sabor.
+
+---
+
+## 64. Pão de castanha de caju
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de farinha de castanha de caju
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ¾ de xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture as farinhas, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Adicione os ovos e o azeite.
+3. Acrescente a água aos poucos, mexendo até formar massa cremosa e espessa.
+4. Coloque em forma untada e alise a superfície.
+5. Deixe crescer por 30 a 40 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** a farinha de castanha dá sabor delicado e umidade. Atenção: esta receita contém castanha de caju e não é indicada para pessoas alérgicas a oleaginosas.
+
+---
+
+## 65. Pão de cenoura com laranja
+
+**Ingredientes**
+- ¾ de xícara (chá) de cenoura cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de suco de laranja
+- Raspas finas de meia laranja
+- 3 colheres (sopa) de óleo
+- 2 colheres (sopa) de açúcar
+- 1 colher (sopa) de fermento químico
+- 1 colher (chá) de psyllium
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o açúcar, o psyllium e o sal.
+2. Bata os ovos com o suco, o óleo e a cenoura amassada.
+3. Incorpore a mistura líquida aos ingredientes secos.
+4. Adicione as raspas e o fermento.
+5. Coloque em forma untada.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** cozinhe a cenoura até ficar macia e escorra bem. O purê deve estar frio antes de ser misturado.
+
+---
+
+## 66. Pão de batata com milho e cebolinha
+
+**Ingredientes**
+- ¾ de xícara (chá) de batata cozida e amassada
+- ½ xícara (chá) de milho-verde cozido e escorrido
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ½ xícara (chá) de água morna, aproximadamente
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 2 colheres (sopa) de cebolinha picada
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o fermento, o açúcar e o sal.
+2. Acrescente a batata, os ovos e o azeite.
+3. Adicione a água aos poucos até formar massa úmida e espessa.
+4. Incorpore o milho e a cebolinha.
+5. Coloque em forma untada, cubra e deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** se os grãos de milho forem grandes, pique parte deles para facilitar o corte das fatias.
+
+---
+
+## 67. Pão de cacau com café
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ¼ de xícara (chá) de cacau em pó 100%
+- ½ xícara (chá) de café coado frio
+- 2 ovos
+- ¼ de xícara (chá) de leite
+- 3 colheres (sopa) de óleo
+- ¼ de xícara (chá) de açúcar mascavo
+- 1 colher (sopa) de fermento químico
+- 1 colher (chá) de psyllium
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o cacau, o açúcar, o psyllium e o sal.
+2. Bata os ovos com o café, o leite e o óleo.
+3. Junte os líquidos aos ingredientes secos e mexa até ficar homogêneo.
+4. Acrescente o fermento delicadamente.
+5. Coloque em forma pequena untada.
+6. Asse a 180 °C por 30 a 35 minutos e deixe esfriar.
+
+**Dica da Chef:** use café já frio e sem açúcar. O sabor fica mais intenso quando o pão esfria completamente.
+
+---
+
+## 68. Pão de brócolis com queijo
+
+**Ingredientes**
+- 1 xícara (chá) de brócolis cozido, bem escorrido e picado
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de muçarela ralada
+- 2 ovos
+- ½ xícara (chá) de leite
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento químico
+- ½ colher (chá) de sal
+- Pimenta-do-reino a gosto
+
+**Preparo**
+1. Cozinhe o brócolis até ficar macio, escorra e pique em pedaços pequenos.
+2. Misture a farinha, o polvilho, o queijo, o sal e a pimenta.
+3. Bata os ovos com o leite e o azeite e incorpore aos secos.
+4. Acrescente o brócolis e misture.
+5. Finalize com o fermento e transfira para forma untada.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** retire o máximo possível da água do brócolis depois de cozinhar para evitar um miolo úmido.
+
+---
+
+## 69. Pão doce de abóbora com coco
+
+**Ingredientes**
+- 1 xícara (chá) de abóbora cozida e amassada
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ¼ de xícara (chá) de coco ralado sem açúcar
+- 2 ovos
+- ½ xícara (chá) de leite de coco
+- ¼ de xícara (chá) de açúcar
+- 2 colheres (sopa) de óleo
+- 1 colher (sopa) de fermento químico
+- 1 colher (chá) de canela
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o coco, o açúcar, a canela e o sal.
+2. Bata os ovos com o leite de coco e o óleo.
+3. Acrescente a abóbora amassada e incorpore aos ingredientes secos.
+4. Adicione o fermento delicadamente.
+5. Coloque em forma untada.
+6. Asse a 180 °C por 35 a 40 minutos e deixe amornar.
+
+**Dica da Chef:** escorra bem a abóbora e use purê frio. Se a massa ficar muito líquida, ajuste com uma ou duas colheres de farinha de arroz.
+
+---
+
+## 70. Pão de alho-poró com parmesão
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de alho-poró fatiado finamente
+- ⅓ de xícara (chá) de parmesão ralado
+- 2 ovos
+- ¾ de xícara (chá) de leite
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento químico
+- ½ colher (chá) de sal
+- Pimenta-do-reino a gosto
+
+**Preparo**
+1. Refogue o alho-poró no azeite por alguns minutos, até amaciar. Deixe esfriar.
+2. Misture a farinha, o polvilho, o parmesão, o sal e a pimenta.
+3. Bata os ovos com o leite e incorpore aos ingredientes secos.
+4. Junte o alho-poró frio e finalize com o fermento.
+5. Despeje em forma untada.
+6. Asse a 180 °C por 35 a 40 minutos, até dourar.
+
+**Dica da Chef:** use principalmente a parte clara do alho-poró e deixe o refogado esfriar antes de misturar à massa.
+
+---
+
 ## Conservação e congelamento
 Espere o pão esfriar completamente antes de guardar. Em geral, pães caseiros sem conservantes ficam melhores quando consumidos em até 2 dias, mantidos bem fechados e conforme a temperatura do ambiente. Para guardar por mais tempo, fatie, embale em porções e congele. Descongele apenas a quantidade que for consumir e aqueça para recuperar a maciez.
 
