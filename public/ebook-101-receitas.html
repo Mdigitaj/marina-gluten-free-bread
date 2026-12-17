@@ -14,7 +14,7 @@
 .cover p{font-size:20px;color:var(--muted)}.cover .author{margin-top:65px;color:var(--green);font:700 19px Arial,sans-serif}
 .intro{margin:55px 0}.toc{background:var(--cream);padding:32px 38px;margin:35px 0}.toc h2{margin-top:0}
 .toc ol{columns:2;column-gap:38px;list-style:none;padding:0}.toc li{break-inside:avoid;margin:0 0 7px}
-.toc a{color:var(--ink);text-decoration:none;font-size:14px}.toc a:hover{color:var(--orange)}
+.toc a{color:var(--ink);text-decoration:none;font-size:14px}.toc a:hover{color:var(--orange)}.back-toc{display:inline-block;margin:0 0 16px;color:var(--green);font:700 12px Arial,sans-serif;text-decoration:none}.back-toc:hover{text-decoration:underline}
 .toc span{display:inline-block;width:42px;color:var(--orange);font:700 11px Arial,sans-serif}
 h1{font:700 30px/1.2 Georgia,serif;color:var(--green);margin:45px 0 20px}
 h2{font:700 25px/1.25 Georgia,serif;color:var(--green);margin:42px 0 18px}
@@ -25,7 +25,7 @@ blockquote{margin:18px 0;padding:15px 20px;background:var(--cream);border-left:4
 hr.section-rule{border:0;border-top:1px solid #e6ddcf;margin:35px 0}
 strong{color:#40372e}.footer-note{margin-top:55px;padding-top:18px;border-top:1px solid #e6ddcf;color:var(--muted);font-size:13px}
 @media(max-width:700px){.book{margin:0;padding:30px 22px;box-shadow:none}.cover{min-height:560px;padding:25px}.toc{padding:24px 18px}.toc ol{columns:1}.toolbar{padding:10px 14px;flex-wrap:wrap}.toolbar>span{font-size:12px}.search-wrap{order:3;max-width:none;flex-basis:100%}}
-@media print{@page{size:A4;margin:18mm 17mm}.toolbar{display:none}.book{max-width:none;margin:0;padding:0;box-shadow:none}.cover{min-height:250mm;break-after:page}.toc{break-after:page}.recipe-title{break-before:page;page-break-before:always;break-after:avoid}.section-title{break-before:page;page-break-before:always}body{background:white;font-size:11pt}a{color:inherit;text-decoration:none}.toc a:after{content:""}}
+@media print{@page{size:A4;margin:18mm 17mm}.toolbar,.back-toc{display:none}.book{max-width:none;margin:0;padding:0;box-shadow:none}.cover{min-height:250mm;break-after:page}.toc{break-after:page}.recipe-title{break-before:page;page-break-before:always;break-after:avoid}.section-title{break-before:page;page-break-before:always}body{background:white;font-size:11pt}a{color:inherit;text-decoration:none}.toc a:after{content:""}}
 </style></head><body>
 <div class="toolbar"><span><strong>Chef Marina</strong> · Caderno digital · 101 receitas</span><label class="search-wrap"><input id="recipe-search" type="search" placeholder="Buscar receita..." aria-label="Buscar receita"><span id="search-status" aria-live="polite">101 receitas</span></label><button onclick="window.print()">Imprimir / Salvar em PDF</button></div>
 <main class="book">
@@ -49,6 +49,7 @@ strong{color:#40372e}.footer-note{margin-top:55px;padding-top:18px;border-top:1p
       nodes.push(node);
       node=node.nextElementSibling;
     }
+    const back=document.createElement("a"); back.className="back-toc"; back.href="#sumario"; back.textContent="↑ Voltar ao sumário"; heading.insertAdjacentElement("afterend",back); nodes.push(back);
     const title=heading.textContent.toLocaleLowerCase('pt-BR');
     return {nodes,tocItem,title};
   });
