@@ -1426,7 +1426,7 @@ function Index() {
                   <summary>{"Os pães ficam realmente fofinhos mesmo sem glúten?"}</summary>
                   <p>
                     {
-                      "Sim. As receitas foram testadas para entregar pães macios, leves e com aparência de pão tradicional. Nada de pão duro, esfarelento ou com aquele gosto de massa crua típico de receitas sem glúten mal feitas."
+                      "As receitas trazem orientações passo a passo e dicas de preparo. Como farinhas e fornos variam, os resultados podem mudar; siga as medidas e observe a textura da massa."
                     }
                   </p>
                 </details>
@@ -1456,7 +1456,7 @@ function Index() {
                   <summary>{"Serve para quem tem doença celíaca?"}</summary>
                   <p>
                     {
-                      "Sim. Todas as receitas são 100% sem glúten. Basta garantir que os ingredientes que você comprar também sejam certificados sem glúten e evitar contaminação cruzada na sua cozinha."
+                      "O caderno orienta o uso de ingredientes identificados como sem glúten e cuidados contra contaminação cruzada. Quem tem doença celíaca deve conferir os rótulos de todos os produtos e seguir a orientação de seu profissional de saúde."
                     }
                   </p>
                 </details>
@@ -1520,6 +1520,27 @@ function Index() {
                 {"Ver Oferta"}
               </a>
             </div>
+          </div>
+        </section>
+        <section className="py-12 px-4 bg-white">
+          <div className="max-w-4xl mx-auto rounded-3xl border border-stone-200 bg-[var(--brand-cream)] p-7 md:p-10 text-center shadow-sm">
+            <div className="text-4xl mb-3">{"📖"}</div>
+            <p className="text-xs font-bold tracking-[0.22em] uppercase text-[var(--brand-orange)] mb-2">{"Material digital"}</p>
+            <h2 className="font-['Outfit'] font-black text-2xl md:text-3xl text-[var(--brand-green)] mb-3">
+              {"Seu caderno com 101 receitas"}
+            </h2>
+            <p className="max-w-2xl mx-auto text-sm md:text-base text-foreground/70 leading-relaxed mb-6">
+              {"Consulte as receitas organizadas em um caderno digital. Você pode abrir no celular ou computador e, se preferir, imprimir ou salvar uma cópia em PDF."}
+            </p>
+            <a
+              className="inline-flex items-center justify-center rounded-xl font-extrabold text-white uppercase tracking-wide bg-[var(--reference-6)] hover:bg-[var(--reference-7)] transition-all hover:-translate-y-1 hover:shadow-xl text-sm md:text-base px-7 py-4"
+              href="/ebook-101-receitas.html"
+              target="_blank"
+              rel="noreferrer"
+            >
+              {"ABRIR EBOOK"}
+            </a>
+            <p className="text-xs text-foreground/50 mt-3">{"Dentro do caderno, use a opção Imprimir / Salvar em PDF."}</p>
           </div>
         </section>
         <footer className="bg-[var(--brand-green-deep)] text-white/80 py-10 px-4 text-center">
