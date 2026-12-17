@@ -1,0 +1,256 @@
+# 101 Receitas de Pães Sem Glúten
+## Chef Marina — Caderno de receitas
+
+> **Importante:** use ingredientes identificados como sem glúten. Quem tem doença celíaca deve evitar contaminação cruzada: higienize bancada e utensílios, use formas limpas e não compartilhe torradeiras ou superfícies com migalhas. As quantidades podem variar um pouco conforme a marca da farinha e a umidade do ambiente.
+
+## Antes de começar
+- Pese os ingredientes sempre que possível. Farinhas sem glúten variam bastante de absorção.
+- Em massas sem glúten, a textura costuma ser mais cremosa e pegajosa que a massa de pão tradicional; evite acrescentar farinha em excesso.
+- Deixe os pães esfriarem antes de cortar. O miolo termina de firmar durante o resfriamento.
+- Se a massa ficar muito seca, acrescente água aos poucos; se ficar líquida demais, aguarde alguns minutos para a farinha hidratar antes de corrigir.
+
+---
+
+# Parte 1 — Pães para o dia a dia
+
+## 1. Pão caseiro de farinha de arroz
+**Rendimento:** 1 pão médio (8 a 10 fatias) · **Tempo:** 1h15
+
+**Ingredientes**
+- 2 xícaras (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de açúcar
+- 1 colher (chá) de sal
+- 1 colher (sopa) de fermento biológico seco
+- 2 ovos
+- 1/4 de xícara (chá) de óleo
+- 1 xícara (chá) de água morna, aproximadamente
+
+**Preparo**
+1. Misture a farinha de arroz, o polvilho, o açúcar, o sal e o fermento.
+2. Em outro recipiente, bata os ovos com o óleo e a água morna.
+3. Junte os líquidos aos secos e mexa por 3 minutos, até obter uma massa cremosa e uniforme.
+4. Transfira para uma forma de pão untada, alise a superfície com uma colher molhada e cubra.
+5. Deixe crescer por 25 a 35 minutos, até ficar visivelmente mais aerada.
+6. Asse em forno preaquecido a 180 °C por 35 a 40 minutos. Espere esfriar antes de fatiar.
+
+**Dica da Chef:** a água deve estar morna, nunca quente. Líquido muito quente pode prejudicar o fermento.
+
+## 2. Pão fofinho de polvilho
+**Rendimento:** 10 unidades pequenas · **Tempo:** 35 minutos
+
+**Ingredientes**
+- 1 e 1/2 xícara (chá) de polvilho doce
+- 1/2 xícara (chá) de polvilho azedo
+- 1 ovo
+- 1/2 xícara (chá) de leite
+- 1/4 de xícara (chá) de óleo
+- 1/2 colher (chá) de sal
+- 1/2 xícara (chá) de queijo ralado (opcional)
+
+**Preparo**
+1. Aqueça o leite com o óleo até começar a soltar vapor, sem ferver.
+2. Coloque os polvilhos e o sal em uma tigela e despeje o líquido quente, mexendo.
+3. Aguarde amornar. Acrescente o ovo e misture até incorporar.
+4. Junte o queijo, se desejar. A massa deve ficar macia e levemente pegajosa.
+5. Com as mãos untadas, modele bolinhas e distribua em assadeira.
+6. Asse a 190 °C por 20 a 25 minutos, até crescer e dourar levemente.
+
+**Dica da Chef:** unte as mãos com um fio de óleo para modelar sem acrescentar polvilho demais.
+
+## 3. Pão integral de sementes
+**Rendimento:** 1 pão médio · **Tempo:** 1h25
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de arroz integral
+- 1/2 xícara (chá) de farinha de grão-de-bico
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de açúcar mascavo
+- 1 colher (chá) de sal
+- 1 colher (sopa) de fermento biológico seco
+- 2 ovos
+- 1 e 1/4 xícara (chá) de água morna
+- 2 colheres (sopa) de azeite
+- 2 colheres (sopa) de sementes de girassol e 1 colher (sopa) de linhaça
+
+**Preparo**
+1. Misture as farinhas, o polvilho, o psyllium, o açúcar, o sal e o fermento.
+2. Acrescente os ovos, a água e o azeite. Bata ou misture vigorosamente por 3 minutos.
+3. Incorpore as sementes e deixe a massa descansar por 5 minutos para hidratar.
+4. Coloque em forma untada, nivele e distribua algumas sementes por cima.
+5. Deixe crescer por 30 a 40 minutos em local protegido.
+6. Asse a 180 °C por 40 a 45 minutos. Esfrie completamente antes de cortar.
+
+**Dica da Chef:** o psyllium ajuda a dar estrutura e segurar a umidade. Não o substitua por mais farinha na mesma proporção.
+
+## 4. Pão de milho de liquidificador
+**Rendimento:** 1 pão médio · **Tempo:** 50 minutos
+
+**Ingredientes**
+- 1 xícara (chá) de fubá fino
+- 1 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 2 ovos
+- 1 xícara (chá) de leite
+- 1/4 de xícara (chá) de óleo
+- 2 colheres (sopa) de açúcar
+- 1 colher (chá) de sal
+- 1 colher (sopa) de fermento químico para bolo
+
+**Preparo**
+1. Bata no liquidificador os ovos, o leite, o óleo, o açúcar e o sal.
+2. Acrescente o fubá, a farinha de arroz e o polvilho. Bata apenas até misturar.
+3. Adicione o fermento e pulse rapidamente.
+4. Despeje em forma untada e polvilhada com fubá.
+5. Asse em forno preaquecido a 180 °C por 35 a 40 minutos, até dourar e passar no teste do palito.
+6. Aguarde 10 minutos antes de desenformar.
+
+**Dica da Chef:** prefira fubá fino para um miolo mais delicado.
+
+## 5. Pão de batata macio
+**Rendimento:** 8 pãezinhos · **Tempo:** 1h10
+
+**Ingredientes**
+- 1 xícara (chá) de batata cozida e amassada, fria
+- 1 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de açúcar
+- 1 colher (chá) de sal
+- 1 colher (sopa) de fermento biológico seco
+- 1 ovo
+- 2 colheres (sopa) de azeite
+- 1/3 a 1/2 xícara (chá) de água morna
+
+**Preparo**
+1. Misture a farinha, o polvilho, o psyllium, o açúcar, o sal e o fermento.
+2. Acrescente a batata, o ovo e o azeite.
+3. Adicione a água aos poucos, misturando até formar uma massa macia que possa ser porcionada com colher.
+4. Divida em 8 porções com as mãos untadas e coloque em assadeira.
+5. Cubra e deixe crescer por 25 a 30 minutos.
+6. Asse a 180 °C por 25 a 30 minutos, até dourar.
+
+**Dica da Chef:** batata muito úmida pede menos água. Adicione o líquido gradualmente.
+
+## 6. Pão de aveia sem glúten
+**Rendimento:** 1 pão pequeno · **Tempo:** 55 minutos
+
+**Ingredientes**
+- 1 e 1/2 xícara (chá) de farinha de aveia certificada sem glúten
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento químico
+- 1/2 colher (chá) de sal
+- 2 ovos
+- 3/4 de xícara (chá) de iogurte natural
+- 2 colheres (sopa) de azeite
+
+**Preparo**
+1. Misture a farinha de aveia, o polvilho, o psyllium, o fermento e o sal.
+2. Bata os ovos com o iogurte e o azeite.
+3. Una as misturas e mexa até ficar homogêneo. Descanse por 5 minutos.
+4. Coloque em forma pequena untada e alise a superfície.
+5. Asse a 180 °C por 35 a 40 minutos.
+6. Espere esfriar para fatiar.
+
+**Dica da Chef:** aveia comum pode conter contaminação por glúten. Para uma preparação sem glúten, escolha produto certificado.
+
+## 7. Pão de mandioca
+**Rendimento:** 1 pão médio · **Tempo:** 1h
+
+**Ingredientes**
+- 1 xícara (chá) de mandioca cozida e amassada
+- 1 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 2 ovos
+- 1/4 de xícara (chá) de óleo
+- 1 colher (chá) de sal
+- 1 colher (sopa) de açúcar
+- 1 colher (sopa) de fermento químico
+- 1/3 xícara (chá) de água, se necessário
+
+**Preparo**
+1. Amasse bem a mandioca ainda morna e retire os fiapos mais grossos.
+2. Misture os ovos, o óleo, o sal e o açúcar.
+3. Acrescente a farinha de arroz e o polvilho. Ajuste com água somente se a massa estiver muito firme.
+4. Incorpore o fermento por último.
+5. Coloque em forma untada e asse a 180 °C por 35 a 40 minutos.
+6. Deixe amornar antes de desenformar.
+
+**Dica da Chef:** cozinhe a mandioca até ficar bem macia; pedaços duros deixam a massa irregular.
+
+## 8. Pão de frigideira rápido
+**Rendimento:** 1 unidade · **Tempo:** 10 minutos
+
+**Ingredientes**
+- 1 ovo
+- 2 colheres (sopa) de farinha de arroz
+- 1 colher (sopa) de polvilho doce
+- 1 colher (sopa) de iogurte natural ou água
+- 1/2 colher (chá) de fermento químico
+- 1 pitada de sal
+- Azeite para untar
+
+**Preparo**
+1. Bata o ovo com o iogurte e o sal.
+2. Misture a farinha de arroz e o polvilho até não haver grumos.
+3. Incorpore o fermento.
+4. Aqueça uma frigideira antiaderente untada em fogo baixo.
+5. Despeje a massa, tampe e cozinhe por 3 a 4 minutos.
+6. Vire com cuidado e doure o outro lado por mais 2 minutos.
+
+**Dica da Chef:** mantenha o fogo baixo e a frigideira tampada para cozinhar o centro sem queimar a base.
+
+## 9. Pão de queijo de assadeira
+**Rendimento:** 1 assadeira pequena · **Tempo:** 35 minutos
+
+**Ingredientes**
+- 2 xícaras (chá) de polvilho doce
+- 1 xícara (chá) de queijo meia-cura ou muçarela ralado
+- 2 ovos
+- 1/2 xícara (chá) de leite
+- 1/4 de xícara (chá) de óleo
+- 1/2 colher (chá) de sal, ajustando conforme o queijo
+
+**Preparo**
+1. Bata os ovos, o leite e o óleo.
+2. Acrescente o polvilho e o sal e misture até ficar liso.
+3. Incorpore o queijo ralado.
+4. Despeje em assadeira pequena untada, sem ultrapassar metade da altura.
+5. Asse a 190 °C por 25 a 30 minutos, até crescer e dourar.
+6. Sirva ainda morno.
+
+**Dica da Chef:** queijos mais salgados pedem menos sal na massa.
+
+## 10. Pão de forma com chia
+**Rendimento:** 1 pão médio · **Tempo:** 1h20
+
+**Ingredientes**
+- 1 e 1/2 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de chia
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de açúcar
+- 1 colher (chá) de sal
+- 1 colher (sopa) de fermento biológico seco
+- 2 ovos
+- 1 xícara (chá) de água morna
+- 2 colheres (sopa) de azeite
+
+**Preparo**
+1. Misture a farinha, o polvilho, a chia, o psyllium, o açúcar, o sal e o fermento.
+2. Junte os ovos, a água e o azeite e mexa por 3 minutos.
+3. Aguarde 5 minutos para a chia e o psyllium absorverem parte do líquido.
+4. Transfira para forma de pão untada e nivele com uma espátula úmida.
+5. Deixe crescer por 30 minutos em local sem corrente de ar.
+6. Asse a 180 °C por 35 a 40 minutos. Desenforme depois de amornar.
+
+**Dica da Chef:** para fatias mais uniformes, use faca de serra e corte somente quando o pão estiver frio.
+
+---
+
+## Conservação e congelamento
+Espere o pão esfriar completamente antes de guardar. Em geral, pães caseiros sem conservantes ficam melhores quando consumidos em até 2 dias, mantidos bem fechados e conforme a temperatura do ambiente. Para guardar por mais tempo, fatie, embale em porções e congele. Descongele apenas a quantidade que for consumir e aqueça para recuperar a maciez.
+
+**Observação editorial:** este é o primeiro lote de receitas do caderno. As próximas partes serão acrescentadas até completar as 101 receitas e receberão fotografias próprias, sem reutilização entre receitas.
