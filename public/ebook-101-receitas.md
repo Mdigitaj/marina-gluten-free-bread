@@ -250,6 +250,259 @@
 
 ---
 
+
+# Parte 2 — Pães especiais e cheios de sabor
+
+## 11. Pão de abóbora com ervas
+**Rendimento:** 1 pão médio · **Tempo:** 1h20
+
+**Ingredientes**
+- 1 xícara (chá) de abóbora cabotiá cozida e amassada, fria
+- 1 e 1/2 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de açúcar
+- 1 colher (chá) de sal
+- 1 colher (sopa) de fermento biológico seco
+- 1 ovo
+- 2 colheres (sopa) de azeite
+- 1/3 xícara (chá) de água morna, aproximadamente
+- 1 colher (chá) de alecrim picado
+
+**Preparo**
+1. Misture a farinha, o polvilho, o psyllium, o açúcar, o sal e o fermento.
+2. Acrescente a abóbora, o ovo, o azeite e o alecrim.
+3. Adicione a água aos poucos, mexendo até obter uma massa espessa e cremosa.
+4. Coloque em forma untada e alise com uma espátula úmida.
+5. Cubra e deixe crescer por 30 a 40 minutos.
+6. Asse a 180 °C por 40 minutos ou até dourar e firmar.
+
+**Dica da Chef:** escorra bem a abóbora depois de cozinhar. Purê muito úmido pode deixar o miolo pesado.
+
+## 12. Pão doce de banana e canela
+**Rendimento:** 1 pão pequeno · **Tempo:** 55 minutos
+
+**Ingredientes**
+- 2 bananas maduras amassadas
+- 1 e 1/2 xícara (chá) de farinha de aveia certificada sem glúten
+- 1/2 xícara (chá) de farinha de arroz
+- 2 ovos
+- 1/4 xícara (chá) de óleo
+- 1/3 xícara (chá) de açúcar mascavo
+- 1 colher (chá) de canela em pó
+- 1 colher (sopa) de fermento químico
+- 1 pitada de sal
+
+**Preparo**
+1. Misture as bananas amassadas, os ovos, o óleo e o açúcar.
+2. Em outra tigela, combine as farinhas, a canela e o sal.
+3. Junte os ingredientes secos aos úmidos e mexa até incorporar.
+4. Acrescente o fermento delicadamente.
+5. Despeje em forma pequena untada e asse a 180 °C por 35 a 40 minutos.
+6. Espere amornar antes de desenformar e esfriar antes de fatiar.
+
+**Dica da Chef:** use bananas bem maduras para adoçar naturalmente e deixar o pão úmido.
+
+## 13. Pão de batata-doce com linhaça
+**Rendimento:** 8 pãezinhos · **Tempo:** 1h10
+
+**Ingredientes**
+- 1 xícara (chá) de batata-doce cozida e amassada
+- 1 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho azedo
+- 1 colher (sopa) de linhaça moída
+- 1 colher (sopa) de psyllium
+- 1 colher (chá) de sal
+- 1 colher (sopa) de açúcar
+- 1 colher (sopa) de fermento biológico seco
+- 1 ovo
+- 1/3 xícara (chá) de água morna, aproximadamente
+
+**Preparo**
+1. Misture a farinha, o polvilho, a linhaça, o psyllium, o sal, o açúcar e o fermento.
+2. Adicione a batata-doce e o ovo.
+3. Acrescente água aos poucos até formar uma massa macia e úmida.
+4. Divida em 8 porções com as mãos untadas e acomode em assadeira.
+5. Deixe crescer por cerca de 30 minutos.
+6. Asse a 180 °C por 25 a 30 minutos.
+
+**Dica da Chef:** a cor e a doçura variam conforme a batata. Ajuste a água conforme a umidade do purê.
+
+## 14. Pão de ervas e azeite
+**Rendimento:** 1 pão médio · **Tempo:** 1h15
+
+**Ingredientes**
+- 2 xícaras (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+- 2 ovos
+- 1 xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de salsinha picada
+- 1 colher (chá) de orégano seco
+
+**Preparo**
+1. Em uma tigela, misture as farinhas, o psyllium, o fermento, o açúcar e o sal.
+2. Junte os ovos, a água e o azeite e misture por 3 minutos.
+3. Incorpore a salsinha e o orégano.
+4. Passe a massa para uma forma untada e nivele a superfície.
+5. Deixe crescer por 30 a 35 minutos em local protegido.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** pincele um pouco de azeite sobre o pão ainda quente para realçar o aroma das ervas.
+
+## 15. Pão de cebola dourada
+**Rendimento:** 1 pão médio · **Tempo:** 1h25
+
+**Ingredientes**
+- 1 cebola média picada
+- 1 colher (sopa) de azeite para refogar
+- 1 e 1/2 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+- 2 ovos
+- 3/4 xícara (chá) de água morna, aproximadamente
+
+**Preparo**
+1. Refogue a cebola no azeite em fogo médio até ficar macia e levemente dourada. Deixe esfriar.
+2. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+3. Acrescente os ovos, a água e a cebola fria.
+4. Mexa até formar uma massa espessa e uniforme.
+5. Coloque em forma untada, cubra e deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** espere a cebola esfriar antes de misturar para não aquecer demais a massa e prejudicar o fermento.
+
+## 16. Pão de azeitonas e orégano
+**Rendimento:** 1 pão médio · **Tempo:** 1h20
+
+**Ingredientes**
+- 1 e 1/2 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1/2 colher (chá) de sal
+- 2 ovos
+- 1 xícara (chá) de água morna
+- 2 colheres (sopa) de azeite
+- 1/2 xícara (chá) de azeitonas sem caroço picadas
+- 1 colher (chá) de orégano
+
+**Preparo**
+1. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Acrescente os ovos, a água e o azeite e mexa até homogeneizar.
+3. Incorpore as azeitonas escorridas e o orégano.
+4. Transfira para forma untada e alise a superfície.
+5. Deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** prove as azeitonas antes de ajustar o sal; algumas variedades já são bastante salgadas.
+
+## 17. Pão macio de iogurte
+**Rendimento:** 1 pão pequeno · **Tempo:** 50 minutos
+
+**Ingredientes**
+- 1 e 1/2 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 pote (170 g) de iogurte natural
+- 2 ovos
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento químico
+- 1/2 colher (chá) de sal
+- 1 colher (chá) de açúcar
+
+**Preparo**
+1. Misture a farinha de arroz, o polvilho, o sal e o açúcar.
+2. Em outro recipiente, bata os ovos com o iogurte e o azeite.
+3. Junte as duas misturas e mexa até obter uma massa uniforme.
+4. Acrescente o fermento por último.
+5. Coloque em forma pequena untada e asse a 180 °C por 35 a 40 minutos.
+6. Aguarde esfriar para cortar.
+
+**Dica da Chef:** se o iogurte for muito firme, acrescente uma ou duas colheres de água para ajustar a textura.
+
+## 18. Pão de tapioca de frigideira recheável
+**Rendimento:** 2 unidades · **Tempo:** 15 minutos
+
+**Ingredientes**
+- 1 ovo
+- 4 colheres (sopa) de goma de tapioca hidratada
+- 2 colheres (sopa) de farinha de arroz
+- 2 colheres (sopa) de queijo ralado
+- 1 colher (sopa) de água ou leite
+- 1/2 colher (chá) de fermento químico
+- 1 pitada de sal
+- Azeite para untar
+
+**Preparo**
+1. Bata o ovo com a água e o sal.
+2. Acrescente a goma de tapioca, a farinha de arroz e o queijo.
+3. Misture o fermento delicadamente.
+4. Divida a massa em duas porções.
+5. Cozinhe cada porção em frigideira antiaderente untada, em fogo baixo e com tampa, por 2 a 3 minutos de cada lado.
+6. Recheie a gosto e sirva na hora.
+
+**Dica da Chef:** use goma de tapioca própria para frigideira, já hidratada, e mantenha o fogo baixo para cozinhar por dentro.
+
+## 19. Pão de castanha-do-pará
+**Rendimento:** 1 pão pequeno · **Tempo:** 1h
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de farinha de castanha-do-pará
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de açúcar
+- 1 colher (chá) de sal
+- 2 ovos
+- 3/4 xícara (chá) de água morna
+- 2 colheres (sopa) de azeite
+
+**Preparo**
+1. Misture a farinha de arroz, a farinha de castanha, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Acrescente os ovos, a água e o azeite.
+3. Misture por 3 minutos, até a massa ficar homogênea.
+4. Coloque em forma pequena untada e cubra.
+5. Deixe crescer por 25 a 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** a farinha de castanha já contém gordura natural. Guarde-a bem fechada e refrigerada para preservar o sabor. Atenção a alergias a oleaginosas.
+
+## 20. Pão de cenoura
+**Rendimento:** 1 pão médio · **Tempo:** 1h15
+
+**Ingredientes**
+- 1 cenoura média cozida e amassada (cerca de 3/4 de xícara)
+- 1 e 1/2 xícara (chá) de farinha de arroz
+- 1/2 xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (sopa) de açúcar
+- 1 colher (chá) de sal
+- 2 ovos
+- 1/2 a 3/4 xícara (chá) de água morna
+- 2 colheres (sopa) de azeite
+
+**Preparo**
+1. Bata ou amasse a cenoura cozida até formar um purê liso.
+2. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+3. Acrescente o purê, os ovos e o azeite.
+4. Adicione a água aos poucos, até obter uma massa cremosa e espessa.
+5. Coloque em forma untada, cubra e deixe crescer por 30 a 35 minutos.
+6. Asse a 180 °C por 35 a 40 minutos, até firmar e dourar.
+
+**Dica da Chef:** cozinhe a cenoura no vapor ou em pouca água e deixe esfriar bem antes de preparar o purê. Isso ajuda a controlar a umidade da massa.
+
+---
+
 ## Conservação e congelamento
 Espere o pão esfriar completamente antes de guardar. Em geral, pães caseiros sem conservantes ficam melhores quando consumidos em até 2 dias, mantidos bem fechados e conforme a temperatura do ambiente. Para guardar por mais tempo, fatie, embale em porções e congele. Descongele apenas a quantidade que for consumir e aqueça para recuperar a maciez.
 
