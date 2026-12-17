@@ -1015,6 +1015,269 @@
 
 ---
 
+
+## 41. Pão de polvilho de frigideira
+
+**Ingredientes**
+- 1 ovo
+- 3 colheres (sopa) de polvilho doce
+- 2 colheres (sopa) de polvilho azedo
+- 2 colheres (sopa) de queijo minas padrão ralado
+- 2 colheres (sopa) de leite
+- 1 colher (chá) de azeite
+- 1 pitada de sal
+
+**Preparo**
+1. Bata o ovo com o leite e o azeite.
+2. Junte os polvilhos, o queijo e o sal, misturando até ficar uniforme.
+3. Aqueça uma frigideira antiaderente em fogo baixo e unte levemente.
+4. Despeje a massa, tampe e cozinhe por 3 a 4 minutos.
+5. Vire com cuidado e doure o outro lado.
+6. Sirva ainda morno.
+
+**Dica da Chef:** mantenha o fogo baixo para cozinhar o centro sem queimar a superfície.
+
+---
+
+## 42. Pão de quinoa e cúrcuma
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de quinoa
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 1 colher (sopa) de psyllium
+- 2 ovos
+- 1 xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- ½ colher (chá) de cúrcuma
+- 1 colher (chá) de sal
+- 1 colher (chá) de açúcar
+
+**Preparo**
+1. Misture as farinhas, o polvilho, o psyllium, a cúrcuma, o fermento, o açúcar e o sal.
+2. Adicione os ovos e o azeite.
+3. Acrescente a água gradualmente e mexa até formar massa espessa.
+4. Transfira para uma forma untada e alise.
+5. Deixe crescer por 30 a 40 minutos.
+6. Asse a 180 °C por 40 minutos ou até firmar.
+
+**Dica da Chef:** a cúrcuma tem sabor marcante; comece com meia colher de chá e ajuste em outra fornada, se desejar.
+
+---
+
+## 43. Pão de maçã com uvas-passas
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 1 maçã média ralada
+- 2 ovos
+- ½ xícara (chá) de leite
+- 3 colheres (sopa) de óleo
+- ¼ de xícara (chá) de uvas-passas
+- 1 colher (chá) de canela
+- 1 colher (sopa) de fermento químico
+- 2 colheres (sopa) de açúcar mascavo
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, a canela, o açúcar e o sal.
+2. Em outra tigela, bata os ovos com o leite e o óleo.
+3. Junte os líquidos aos secos e incorpore a maçã e as passas.
+4. Acrescente o fermento delicadamente.
+5. Despeje em forma pequena untada.
+6. Asse a 180 °C por 35 a 40 minutos. Espere amornar para desenformar.
+
+**Dica da Chef:** se a maçã soltar muito líquido, escorra levemente antes de adicionar à massa.
+
+---
+
+## 44. Pão de azeitona preta e orégano
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de azeitonas pretas sem caroço picadas
+- 2 ovos
+- ¾ de xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de orégano
+- ½ colher (chá) de sal
+- 1 colher (chá) de açúcar
+
+**Preparo**
+1. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar, o orégano e o sal.
+2. Acrescente os ovos, a água e o azeite.
+3. Mexa até obter uma massa uniforme e incorpore as azeitonas.
+4. Coloque em forma untada e nivele a superfície.
+5. Deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos.
+
+**Dica da Chef:** escorra e seque as azeitonas com papel-toalha para não acrescentar umidade excessiva.
+
+---
+
+## 45. Pão de leite de coco
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ¾ de xícara (chá) de leite de coco
+- 2 ovos
+- 2 colheres (sopa) de óleo de coco ou azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (sopa) de açúcar
+- 1 colher (chá) de sal
+- ¼ de xícara (chá) de água morna, se necessário
+
+**Preparo**
+1. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Junte os ovos, o leite de coco e o óleo.
+3. Se necessário, acrescente água aos poucos até formar massa cremosa e espessa.
+4. Coloque em forma untada, cubra e deixe crescer por 30 minutos.
+5. Asse em forno preaquecido a 180 °C por 35 a 40 minutos.
+6. Espere esfriar antes de fatiar.
+
+**Dica da Chef:** escolha leite de coco sem açúcar. Para um pão mais neutro, prefira azeite suave no lugar do óleo de coco.
+
+---
+
+## 46. Pão de tomate seco
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ⅓ de xícara (chá) de tomate seco picado e escorrido
+- 2 ovos
+- ¾ de xícara (chá) de água morna
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de manjericão seco
+- 1 colher (chá) de açúcar
+- ½ colher (chá) de sal
+
+**Preparo**
+1. Misture a farinha, o polvilho, o psyllium, o fermento, o açúcar, o sal e o manjericão.
+2. Adicione os ovos, a água e o azeite.
+3. Mexa até ficar homogêneo e incorpore o tomate seco.
+4. Passe para uma forma untada e deixe crescer por 30 minutos.
+5. Asse a 180 °C por 35 a 40 minutos.
+6. Deixe esfriar sobre uma grade antes de cortar.
+
+**Dica da Chef:** se o tomate estiver conservado em óleo, escorra muito bem para não deixar a massa gordurosa.
+
+---
+
+## 47. Pão de batata com alecrim e alho assado
+
+**Ingredientes**
+- 1 xícara (chá) de batata cozida e amassada
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- 1 cabeça pequena de alho assado, com os dentes amassados
+- 1 ovo
+- ½ xícara (chá) de água morna, aproximadamente
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de alecrim picado
+- 1 colher (chá) de sal
+- 1 colher (chá) de açúcar
+
+**Preparo**
+1. Misture a farinha, o polvilho, o fermento, o açúcar, o sal e o alecrim.
+2. Acrescente a batata, o alho assado, o ovo e o azeite.
+3. Adicione a água aos poucos até obter uma massa macia e úmida.
+4. Coloque em forma untada e deixe crescer por 30 minutos.
+5. Asse a 180 °C por 35 a 40 minutos, até dourar.
+6. Aguarde esfriar antes de fatiar.
+
+**Dica da Chef:** para assar o alho, envolva a cabeça em papel-alumínio e leve ao forno até os dentes ficarem macios. Retire a casca antes de usar.
+
+---
+
+## 48. Pão de amendoim salgado
+
+**Ingredientes**
+- 1 xícara (chá) de farinha de arroz
+- ½ xícara (chá) de farinha de amendoim
+- ½ xícara (chá) de polvilho doce
+- 2 ovos
+- ¾ de xícara (chá) de água morna
+- 3 colheres (sopa) de azeite
+- 1 colher (sopa) de psyllium
+- 1 colher (sopa) de fermento biológico seco
+- 1 colher (chá) de sal
+- 1 colher (chá) de açúcar
+
+**Preparo**
+1. Misture as farinhas, o polvilho, o psyllium, o fermento, o açúcar e o sal.
+2. Junte os ovos e o azeite.
+3. Acrescente a água aos poucos, mexendo até formar massa espessa.
+4. Transfira para forma untada e nivele.
+5. Deixe crescer por 30 minutos.
+6. Asse a 180 °C por 35 a 40 minutos e espere esfriar.
+
+**Dica da Chef:** use farinha de amendoim sem açúcar e sem sal. Atenção a alergias: este pão contém amendoim.
+
+---
+
+## 49. Pão de abobrinha com queijo
+
+**Ingredientes**
+- 1 xícara (chá) de abobrinha ralada e espremida
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de muçarela ralada
+- 2 ovos
+- ½ xícara (chá) de leite
+- 2 colheres (sopa) de azeite
+- 1 colher (sopa) de fermento químico
+- ½ colher (chá) de sal
+- Pimenta-do-reino a gosto
+
+**Preparo**
+1. Rale a abobrinha e aperte em um pano limpo para retirar o excesso de líquido.
+2. Misture a farinha, o polvilho, o queijo, o sal e a pimenta.
+3. Bata os ovos com o leite e o azeite e incorpore aos secos.
+4. Junte a abobrinha e finalize com o fermento.
+5. Coloque em forma untada e asse a 180 °C por 35 a 40 minutos.
+6. Espere amornar antes de desenformar.
+
+**Dica da Chef:** retirar bem a água da abobrinha é essencial para o miolo assar sem ficar úmido demais.
+
+---
+
+## 50. Pão doce de laranja
+
+**Ingredientes**
+- 1½ xícara (chá) de farinha de arroz
+- ½ xícara (chá) de polvilho doce
+- ½ xícara (chá) de suco de laranja natural
+- Raspas finas de 1 laranja
+- 2 ovos
+- ¼ de xícara (chá) de óleo
+- ¼ de xícara (chá) de açúcar
+- 1 colher (sopa) de fermento químico
+- 1 colher (chá) de psyllium
+- 1 pitada de sal
+
+**Preparo**
+1. Misture a farinha de arroz, o polvilho, o açúcar, o psyllium e o sal.
+2. Em outro recipiente, bata os ovos com o suco, o óleo e as raspas.
+3. Junte as duas misturas e mexa até ficar uniforme.
+4. Incorpore o fermento delicadamente.
+5. Despeje em forma pequena untada e asse a 180 °C por 30 a 35 minutos.
+6. Espere esfriar antes de cortar.
+
+**Dica da Chef:** raspe somente a parte colorida da casca da laranja para evitar o amargor da parte branca.
+
+---
+
 ## Conservação e congelamento
 Espere o pão esfriar completamente antes de guardar. Em geral, pães caseiros sem conservantes ficam melhores quando consumidos em até 2 dias, mantidos bem fechados e conforme a temperatura do ambiente. Para guardar por mais tempo, fatie, embale em porções e congele. Descongele apenas a quantidade que for consumir e aqueça para recuperar a maciez.
 
