@@ -1522,38 +1522,6 @@ function Index() {
             </div>
           </div>
         </section>
-        <section className="py-12 px-4 bg-white">
-          <div className="max-w-4xl mx-auto rounded-3xl border border-stone-200 bg-[var(--brand-cream)] p-7 md:p-10 text-center shadow-sm">
-            <div className="text-4xl mb-3">{"📖"}</div>
-            <p className="text-xs font-bold tracking-[0.22em] uppercase text-[var(--brand-orange)] mb-2">{"Material digital"}</p>
-            <h2 className="font-['Outfit'] font-black text-2xl md:text-3xl text-[var(--brand-green)] mb-3">
-              {"Seu caderno com 101 receitas"}
-            </h2>
-            <p className="max-w-2xl mx-auto text-sm md:text-base text-foreground/70 leading-relaxed mb-6">
-              {"Consulte as receitas organizadas em um caderno digital. Você pode abrir no celular ou computador e, se preferir, imprimir ou salvar uma cópia em PDF."}
-            </p>
-            <a
-              className="inline-flex items-center justify-center rounded-xl font-extrabold text-white uppercase tracking-wide bg-[var(--reference-6)] hover:bg-[var(--reference-7)] transition-all hover:-translate-y-1 hover:shadow-xl text-sm md:text-base px-7 py-4"
-              href="/ebook-101-receitas.html"
-              target="_blank"
-              rel="noreferrer"
-            >
-              {"ABRIR EBOOK"}
-            </a>
-            <p className="text-xs text-foreground/50 mt-3">{"Dentro do caderno, use a opção Imprimir / Salvar em PDF."}</p>
-          </div>
-        </section>
-        <footer className="bg-[var(--brand-green-deep)] text-white/80 py-10 px-4 text-center">
-          <p className="font-bold text-white mb-2">{"101 Pães Sem Glúten · Chef Marina"}</p>
-          <p className="text-sm">
-            {"© "}
-            {"2026"}
-            {" Todos os direitos reservados."}
-          </p>
-          <p className="text-xs mt-3 text-white/60">
-            {"Pagamento pela Cakto."}
-          </p>
-        </footer>
       </div>
     </main>
   );

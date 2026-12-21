@@ -1,4 +1,5 @@
 # Personalização Chef Marina
+- [ ] Remover a seção de e-book e encerrar a página no botão Ver Oferta.
 - [x] Reproduzir a página original e personalizar nome, foto e preços.
 - [x] Verificar aparência, perguntas frequentes, galeria e botões de oferta no computador e celular.
 - [x] Substituir os links Kiwify pelos novos links Cakto de R$ 14,90 e R$ 21,90 e verificar os botões.
