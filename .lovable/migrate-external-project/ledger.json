@@ -9,9 +9,9 @@
   {
     "capability": "Pagamento",
     "source": "Links públicos da página original",
-    "outcome": "Links Kiwify da proprietária configurados para R$ 14,90 e R$ 21,90",
+    "outcome": "Links Cakto da proprietária configurados para R$ 14,90 e R$ 21,90",
     "status": "verified",
-    "next_action": "Nenhuma; navegação dos dois botões testada sem efetuar compra"
+    "next_action": "Nenhuma; destinos dos dois botões verificados no navegador sem efetuar compra"
   },
   {
     "capability": "Rastreamento externo",
