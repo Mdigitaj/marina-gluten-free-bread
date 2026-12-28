@@ -1044,7 +1044,7 @@ function Index() {
                   >
                     <a
                       className="inline-flex items-center justify-center whitespace-nowrap max-w-full rounded-xl font-extrabold text-white uppercase tracking-tight bg-[var(--reference-6)] hover:bg-[var(--reference-7)] transition-all hover:-translate-y-1 hover:shadow-2xl text-[15px] sm:text-lg md:text-xl px-5 sm:px-7 md:px-12 py-4 sm:py-[18px] md:py-[22px]"
-                      href="https://pay.cakto.com.br/34uoaxd"
+                      href="https://pay.cakto.com.br/ssiwyxg"
                       aria-label="Comprar Agora por R$ 21,90"
                     >
                       {"Comprar Agora"}
