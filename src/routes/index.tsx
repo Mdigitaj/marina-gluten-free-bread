@@ -397,8 +397,7 @@ function Index() {
               <div className="bg-white rounded-2xl shadow-lg overflow-hidden hover:-translate-y-1 transition-transform flex flex-col">
                 <img
                   src={media8.url}
-                  alt="QUEIJINHO ASSADO FÁCIL"                  className="w-full aspect-square object-cover"
-                  width="400"
+                  alt="QUEIJINHO ASSADO FÁCIL"                  className="w-full aspect-square object-cover"                  width="400"
                   height="300"
                   loading="lazy"
                 />
@@ -797,8 +796,7 @@ function Index() {
                     <span className="inline-flex items-center gap-1 bg-green-100 text-[var(--brand-green)] text-[11px] md:text-sm font-black uppercase px-3 py-1 rounded-full">
                       {"✓ Grátis Hoje"}
                     </span>                  </div>
-                </div>
-              </div>
+                </div>              </div>
               <div className="relative bg-white rounded-2xl shadow-md overflow-hidden flex items-stretch gap-3 md:gap-5 text-left">
                 <div className="relative shrink-0">
                   <img
@@ -912,7 +910,7 @@ function Index() {
                   <div className="flex justify-center mt-2 md:mt-4 flex-col items-center">
                     <a
                       className="inline-flex items-center justify-center whitespace-nowrap max-w-full rounded-xl font-extrabold text-white uppercase tracking-tight bg-[var(--reference-6)] hover:bg-[var(--reference-7)] transition-all hover:-translate-y-1 hover:shadow-2xl text-[15px] sm:text-lg md:text-xl px-5 sm:px-7 md:px-12 py-4 sm:py-[18px] md:py-[22px]"
-                      href="https://pay.cakto.com.br/utfb3vi_1521357?utm_source=FB&utm_campaign={{campaign.name}}|{{campaign.id}}&utm_medium={{adset.name}}|{{adset.id}}&utm_content={{ad.name}}|{{ad.id}}&utm_term={{placement}}"
+                      href="https://pay.cakto.com.br/utfb3vi_1573580"
                       aria-label="Comprar Agora por R$ 14,90"
                     >
                       {"Comprar Agora"}
@@ -1197,8 +1195,7 @@ function Index() {
                 {
                   "Sou celíaca e sempre gastava muito comprando pão pronto. Agora faço em casa com ingredientes simples e o resultado é bem melhor que os de padaria sem glúten."                }
               </p>
-              <img
-                src={media20.url}
+              <img                src={media20.url}
                 alt="Receita"
                 className="w-28 h-28 object-cover rounded-xl mb-4"
                 width="640"
