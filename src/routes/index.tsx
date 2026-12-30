@@ -18,11 +18,11 @@ export const Route = createFileRoute("/")({
 });
 
 const breads = [
-  { name: "Pão artesanal", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pão rústico", image: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pães para o café", image: "https://images.unsplash.com/photo-1608198093002-ad4e005484f1?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pão caseiro", image: "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pão fresquinho", image: "https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão artesanal", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1598373182133-52452f7691ef?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão rústico", image: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pães para o café", image: "https://images.unsplash.com/photo-1608198093002-ad4e005484f1?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1534620808146-d33bb39128b2?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão caseiro", image: "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão fresquinho", image: "https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=900&q=85" },
 ];
 
 const testimonials = [
@@ -59,11 +59,12 @@ function Index() {
     const timer = window.setInterval(() => {
       [breadTrack, reviewTrack].forEach((track) => {
         const el = track.current;
-        if (!el || el.matches(":hover")) return;
-        const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 8;
-        el.scrollTo({ left: atEnd ? 0 : Math.min(el.scrollLeft + el.clientWidth * 0.72, el.scrollWidth), behavior: "smooth" });
+        if (!el) return;
+        const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 12;
+        const step = Math.max(260, el.clientWidth * 0.72);
+        el.scrollTo({ left: atEnd ? 0 : Math.min(el.scrollLeft + step, el.scrollWidth - el.clientWidth), behavior: "smooth" });
       });
-    }, 3600);
+    }, 2800);
     return () => window.clearInterval(timer);
   }, []);
 
@@ -154,7 +155,7 @@ function Index() {
           <div ref={breadTrack} className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {breads.map((bread) => (
               <article key={bread.name} className="w-[78vw] max-w-80 shrink-0 snap-start overflow-hidden rounded-2xl bg-white text-[#253b32] shadow-xl">
-                <img src={bread.image} alt={bread.name} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85"; }} className="h-48 w-full object-cover sm:h-56" />
+                <img src={bread.image} alt={bread.name} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = bread.fallback; }} className="h-48 w-full object-cover sm:h-56" />
                 <p className="px-4 py-3 font-serif text-lg font-bold">{bread.name}</p>
               </article>
             ))}
