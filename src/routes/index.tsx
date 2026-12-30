@@ -96,21 +96,19 @@ function Index() {
             <h2 className="mt-2 font-serif text-3xl font-bold text-[#57212a] sm:text-4xl">Um carinho especial em cada receita</h2>
           </div>
           <div className="grid items-center gap-4 sm:grid-cols-[1fr_1.15fr_1fr] sm:gap-7">
-            <div className="flex min-h-[230px] flex-col items-center justify-center rounded-[1.6rem] border border-[#e8d7bb] bg-gradient-to-br from-[#fffaf1] to-[#e9d5b8] p-6 text-center shadow-xl sm:min-h-[330px] sm:-rotate-2">
-              <span className="text-5xl" aria-hidden="true">🍞</span>
-              <p className="mt-5 font-serif text-xl font-bold text-[#57212a]">Pães artesanais</p>
-              <p className="mt-2 max-w-[220px] text-sm leading-6 text-[#786b5c]">Ideias para deixar o café da manhã mais especial.</p>
-            </div>
+            <figure className="group relative mx-auto w-full max-w-[300px] overflow-hidden rounded-[1.6rem] border-[6px] border-white bg-white shadow-xl sm:max-w-none sm:rotate-[-2deg]">
+              <img src="https://www.heinens.com/content/uploads/2020/02/Artisan-Breads-600x400-1.png" alt="Cesta com pães artesanais variados" className="h-48 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-[300px]" />
+              <figcaption className="bg-white px-4 py-3 text-center font-serif text-lg font-bold text-[#57212a]">Pães artesanais</figcaption>
+            </figure>
             <div className="relative order-first mx-auto flex h-[330px] w-full max-w-[340px] items-end justify-center overflow-hidden rounded-[1.8rem] border-[5px] border-white bg-gradient-to-b from-[#f8dcb7] via-[#e9c59c] to-[#a86d4d] shadow-2xl sm:order-none sm:h-[420px] sm:max-w-[390px]">
               <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_20%,_#fff5df_0%,_transparent_45%)]" />
               <img src="/chef-marina.jpg.jpg" alt="Chef Marina" className="relative z-10 max-h-full max-w-full object-contain object-bottom drop-shadow-2xl" onError={(event) => { event.currentTarget.style.display = "none"; }} />
               <span className="absolute bottom-3 left-1/2 z-20 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#1d382e]/95 px-5 py-2.5 text-xs font-black text-white shadow-lg">Chef Marina ♥</span>
             </div>
-            <div className="flex min-h-[230px] flex-col items-center justify-center rounded-[1.6rem] border border-[#e8d7bb] bg-gradient-to-br from-[#f8e8d2] to-[#d9b991] p-6 text-center shadow-xl sm:min-h-[330px] sm:rotate-2">
-              <span className="text-5xl" aria-hidden="true">🥖</span>
-              <p className="mt-5 font-serif text-xl font-bold text-[#57212a]">Pães fresquinhos</p>
-              <p className="mt-2 max-w-[220px] text-sm leading-6 text-[#786b5c]">Mais variedade e inspiração para sua cozinha.</p>
-            </div>
+            <figure className="group relative mx-auto w-full max-w-[300px] overflow-hidden rounded-[1.6rem] border-[6px] border-white bg-white shadow-xl sm:max-w-none sm:rotate-[2deg]">
+              <img src="https://pandorcakes.com/cdn/shop/files/Thumbnail_Category_1400x1400px_-_Breads_3.jpg?v=1754273193&width=1400" alt="Seleção de baguetes e pães rústicos sobre a mesa" className="h-48 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-[300px]" />
+              <figcaption className="bg-white px-4 py-3 text-center font-serif text-lg font-bold text-[#57212a]">Pães fresquinhos</figcaption>
+            </figure>
           </div>
           <div className="mx-auto mt-10 max-w-3xl">
             <div className="relative overflow-hidden rounded-[1.7rem] bg-gradient-to-br from-[#17382f] via-[#245342] to-[#102b24] p-5 shadow-2xl sm:p-7">
