@@ -20,10 +20,9 @@ export const Route = createFileRoute("/")({
 const breads = [
   { name: "Pão artesanal", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" },
   { name: "Pão rústico", image: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pães para o café", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pães para o café", image: "https://images.unsplash.com/photo-1608198093002-ad4e005484f1?auto=format&fit=crop&w=900&q=85" },
   { name: "Pão caseiro", image: "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pão fresquinho", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" },
-
+  { name: "Pão fresquinho", image: "https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=900&q=85" },
 ];
 
 const testimonials = [
