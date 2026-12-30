@@ -81,7 +81,7 @@ function Index() {
           </div>
           <div className="relative mx-auto w-full max-w-md animate-[fadeUp_.9s_ease-out_both]">
             <div className="absolute -inset-2 rotate-2 rounded-[2rem] bg-[#e8c99e]" />
-            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85" alt="Pães artesanais dourados e recém-assados" className="relative h-[300px] w-full rounded-[1.5rem] object-cover shadow-2xl sm:h-[370px]" />
+            <img src="/chef-marina.jpg.jpg" alt="Chef Marina" className="relative h-[300px] w-full rounded-[1.5rem] object-cover shadow-2xl sm:h-[370px]" />
             <div className="absolute -bottom-4 -left-3 rounded-xl bg-white p-3 shadow-xl sm:-left-5 sm:p-4"><p className="font-serif text-xl font-black text-[#1d382e]">101 receitas</p><p className="mt-1 text-[11px] font-semibold text-[#8b7964]">Para inspirar sua cozinha</p></div>
             <div className="absolute right-3 top-3 rounded-full bg-[#1d382e] px-3 py-2 text-[10px] font-black text-white">PÃES SEM GLÚTEN ♥</div>
           </div>
