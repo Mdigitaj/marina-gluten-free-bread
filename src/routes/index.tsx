@@ -81,7 +81,7 @@ function Index() {
           </div>
           <div className="relative mx-auto w-full max-w-md animate-[fadeUp_.9s_ease-out_both]">
             <div className="absolute -inset-2 rotate-2 rounded-[2rem] bg-[#e8c99e]" />
-            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85" alt="Pães artesanais dourados e recém-assados" className="relative h-[300px] w-full rounded-[1.5rem] object-cover shadow-2xl sm:h-[370px]" />
+            <img src="/chef-marina.jpg" alt="Chef Marina em sua cozinha" className="relative h-[390px] w-full rounded-[1.5rem] object-cover object-top shadow-2xl sm:h-[500px]" />
             <div className="absolute -bottom-4 -left-3 rounded-xl bg-white p-3 shadow-xl sm:-left-5 sm:p-4"><p className="font-serif text-xl font-black text-[#1d382e]">101 receitas</p><p className="mt-1 text-[11px] font-semibold text-[#8b7964]">Para inspirar sua cozinha</p></div>
             <div className="absolute right-3 top-3 rounded-full bg-[#1d382e] px-3 py-2 text-[10px] font-black text-white">PÃES SEM GLÚTEN ♥</div>
           </div>
@@ -116,16 +116,47 @@ function Index() {
         </div>
       </section>
 
+      <section className="bg-white px-4 py-16 sm:py-20">
+        <div className="mx-auto max-w-6xl">
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="text-xs font-black uppercase tracking-[.22em] text-[#b96742]">Experiência de quem compra</p>
+            <h2 className="mt-3 font-serif text-3xl font-bold sm:text-5xl">Depoimentos de clientes</h2>
+            <p className="mt-4 text-sm leading-7 text-[#718075]">Esta área está preparada para receber avaliações verdadeiras de compradores. Substitua os exemplos abaixo por depoimentos autorizados antes de publicar.</p>
+          </div>
+          <div className="mt-9 grid gap-4 md:grid-cols-3">
+            {["O que mais gostou no material?","Como foi consultar as receitas?","Qual receita já experimentou?"].map((prompt, index) => (
+              <article key={prompt} className="rounded-3xl border border-dashed border-[#d8c7ad] bg-[#fffaf1] p-6">
+                <div className="text-xl tracking-widest text-[#d49a54]">★★★★★</div>
+                <p className="mt-4 font-serif text-lg font-bold text-[#1d382e]">{prompt}</p>
+                <p className="mt-3 text-sm leading-6 text-[#718075]">Espaço reservado para inserir a avaliação real de uma cliente, com autorização para divulgação.</p>
+                <p className="mt-5 text-xs font-black uppercase tracking-wider text-[#a65e3e]">Depoimento a inserir</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="px-4 py-14 sm:py-16">
+        <div className="mx-auto flex max-w-4xl flex-col items-center gap-5 rounded-[2rem] border border-[#d8e5d8] bg-[#f2f8ef] p-6 text-center sm:flex-row sm:p-9 sm:text-left">
+          <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full border-[5px] border-[#2f7656] bg-white text-3xl shadow-md">🛡️</div>
+          <div>
+            <p className="text-xs font-black uppercase tracking-[.2em] text-[#2f7656]">Compra com tranquilidade</p>
+            <h2 className="mt-2 font-serif text-2xl font-black sm:text-3xl">7 dias para exercer seu direito de arrependimento</h2>
+            <p className="mt-3 text-sm leading-7 text-[#647268]">Nas compras realizadas pela internet, o Código de Defesa do Consumidor prevê o prazo legal de 7 dias, contado conforme a legislação, para solicitar o cancelamento. Consulte as condições e o procedimento diretamente com a plataforma de pagamento.</p>
+          </div>
+        </div>
+      </section>
+
       <section id="planos" className="scroll-mt-20 bg-[#f1e8d8] px-4 py-16 sm:py-20">
         <div className="mx-auto max-w-5xl">
           <div className="mb-10 text-center"><p className="text-xs font-black uppercase tracking-[.22em] text-[#a65e3e]">Escolha sua coleção</p><h2 className="mt-3 font-serif text-3xl font-bold sm:text-5xl">Qual combina com você?</h2><p className="mt-4 text-sm text-[#718075]">Escolha o conteúdo que deseja levar para sua cozinha.</p></div>
-          <div className="grid grid-cols-2 items-stretch gap-3 sm:gap-6">
-            <article className="flex flex-col rounded-3xl border border-[#ded3c1] bg-white p-3 shadow-lg sm:p-7">
+          <div className="grid grid-cols-1 items-stretch gap-5 sm:grid-cols-2 sm:gap-6">
+            <article className="flex flex-col rounded-3xl border border-[#ded3c1] bg-white p-5 shadow-lg sm:p-7">
               <p className="text-center text-[10px] font-black uppercase tracking-widest text-[#a65e3e] sm:text-xs">Plano essencial</p><h3 className="mt-4 text-center text-lg font-black sm:text-2xl">101 Pães sem Glúten</h3><p className="mt-3 text-center text-xs leading-5 text-[#718075] sm:text-sm">O caderno principal para começar.</p>
               <ul className="my-6 space-y-3 text-xs leading-5 sm:text-sm"><li>✓ 101 receitas em PDF</li><li>✓ Acesso digital</li><li>✓ Celular e computador</li></ul>
               <div className="mt-auto text-center"><p className="text-2xl font-black sm:text-4xl">R$ 14,90</p><a href={basicCheckout} className="mt-4 flex justify-center rounded-xl bg-[#1d382e] px-2 py-3 text-[10px] font-black text-white transition hover:bg-[#345b49] sm:py-4 sm:text-sm">QUERO ESTE PLANO</a></div>
             </article>
-            <article className="relative flex flex-col rounded-3xl border-2 border-[#b96742] bg-[#fffaf1] p-3 shadow-xl shadow-[#b96742]/15 sm:p-7">
+            <article className="relative flex flex-col rounded-3xl border-2 border-[#b96742] bg-[#fffaf1] p-5 shadow-xl shadow-[#b96742]/15 sm:p-7">
               <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#b96742] px-3 py-1 text-[9px] font-black uppercase text-white sm:text-xs">Coleção completa</span><p className="mt-2 text-center text-[10px] font-black uppercase tracking-widest text-[#a65e3e] sm:text-xs">Plano premium</p><h3 className="mt-4 text-center text-lg font-black sm:text-2xl">Coleção Premium</h3><p className="mt-3 text-center text-xs leading-5 text-[#718075] sm:text-sm">Mais cadernos e guias para explorar.</p>
               <ul className="my-6 space-y-3 text-xs leading-5 sm:text-sm"><li>✓ 200 receitas premium</li><li>✓ Pães artesanais, doces e especiais</li><li>✓ Pães rápidos e de liquidificador</li></ul>
               <div className="mt-1 rounded-2xl border border-[#e9d7bf] bg-white p-3 sm:p-4">
@@ -150,6 +181,7 @@ function Index() {
         @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
         @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
         html { scroll-behavior: smooth; }
+        @media (max-width: 380px) { h1 { font-size: 2.15rem; } }
         @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; } }
       `}</style>
     </main>
