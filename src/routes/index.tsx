@@ -119,24 +119,20 @@ function Index() {
       <section className="bg-white px-4 py-16 sm:py-20">
         <div className="mx-auto max-w-6xl">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-xs font-black uppercase tracking-[.22em] text-[#b96742]">Conheça a proposta</p>
-            <h2 className="mt-3 font-serif text-3xl font-bold sm:text-5xl">Feito para facilitar sua cozinha</h2>
-            <p className="mt-4 text-sm leading-7 text-[#718075]">Veja alguns exemplos do tipo de experiência que o material foi pensado para oferecer.</p>
-            <span className="mt-3 inline-flex rounded-full bg-[#fff1df] px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-[#a65e3e]">Exemplos ilustrativos — não são avaliações de clientes</span>
+            <p className="text-xs font-black uppercase tracking-[.22em] text-[#b96742]">Conheça o material</p>
+            <h2 className="mt-3 font-serif text-3xl font-bold sm:text-5xl">Mais praticidade na hora de preparar</h2>
+            <p className="mt-4 text-sm leading-7 text-[#718075]">Uma coleção digital pensada para ajudar você a explorar novas receitas e organizar suas ideias na cozinha.</p>
           </div>
           <div className="mt-9 grid gap-4 md:grid-cols-3">
             {[
-              { name: "Lucia G.", text: "Receitas organizadas e explicadas de um jeito simples, para consultar durante o preparo.", initials: "LG" },
-              { name: "Mariana R.", text: "Uma coleção de ideias para variar o café da manhã e experimentar novos tipos de pão.", initials: "MR" },
-              { name: "Patrícia S.", text: "Gostei da proposta de ter tudo em PDF, para abrir no celular ou imprimir minhas receitas favoritas.", initials: "PS" },
+              { icon: "📖", title: "Receitas explicadas", text: "Conteúdo organizado em PDF para acompanhar o preparo com mais facilidade." },
+              { icon: "🥖", title: "Mais variedade", text: "Ideias de pães para experimentar em diferentes momentos do dia." },
+              { icon: "📱", title: "Acesso prático", text: "Consulte os materiais pelo celular, tablet ou computador." },
             ].map((item) => (
-              <article key={item.name} className="rounded-3xl border border-[#eee4d3] bg-[#fffaf1] p-6 shadow-sm">
-                <div className="text-xl tracking-widest text-[#d49a54]">★★★★★</div>
-                <p className="mt-4 text-sm leading-7 text-[#647268]">“{item.text}”</p>
-                <div className="mt-6 flex items-center gap-3 border-t border-[#eee4d3] pt-4">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#dce8d7] text-xs font-black text-[#1d382e]">{item.initials}</div>
-                  <div><p className="text-sm font-black text-[#1d382e]">{item.name}</p><p className="text-[10px] text-[#879187]">Texto ilustrativo</p></div>
-                </div>
+              <article key={item.title} className="rounded-3xl border border-[#eee4d3] bg-[#fffaf1] p-6 shadow-sm">
+                <span className="text-3xl">{item.icon}</span>
+                <h3 className="mt-4 font-serif text-xl font-bold text-[#1d382e]">{item.title}</h3>
+                <p className="mt-3 text-sm leading-7 text-[#647268]">{item.text}</p>
               </article>
             ))}
           </div>
