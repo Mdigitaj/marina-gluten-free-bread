@@ -30,6 +30,12 @@ const questions = [
   { q: "Posso abrir pelo celular?", a: "Sim. O material digital pode ser consultado em dispositivos compatíveis com leitura de PDF." },
   { q: "Qual é a diferença entre os planos?", a: "O plano de R$ 14,90 inclui o caderno com 101 receitas. O plano de R$ 21,90 reúne os materiais adicionais e guias descritos nesta página." },
   { q: "As receitas são adequadas para pessoas com doença celíaca?", a: "Confira sempre os rótulos e a certificação dos ingredientes. Para pessoas com doença celíaca, é essencial evitar contaminação cruzada durante o preparo." },
+  { q: "Como funciona o acesso depois da compra?", a: "Depois que o pagamento for confirmado, a plataforma apresenta as instruções para acessar os materiais digitais." },
+  { q: "Por quanto tempo posso acessar os arquivos?", a: "Os arquivos digitais ficam disponíveis conforme as condições de acesso informadas na área de membros e na plataforma de pagamento." },
+  { q: "Preciso ter experiência com panificação?", a: "Não é necessário ser profissional. Leia cada receita com atenção e siga as orientações e medidas indicadas no material." },
+  { q: "Posso imprimir as receitas?", a: "Sim. Como os materiais são disponibilizados em PDF, você pode imprimir as páginas que desejar para consultar durante o preparo." },
+  { q: "O que está incluído no plano premium?", a: "Além do caderno principal, o plano premium inclui 200 receitas premium, pães artesanais, doces e especiais, pães rápidos e os três guias bônus listados na oferta." },
+  { q: "Como solicito o reembolso?", a: "Você pode solicitar o cancelamento dentro do prazo legal de 7 dias, observando as orientações da plataforma onde realizou a compra. Guarde os dados do pedido para facilitar o atendimento." },
 ];
 
 function Index() {
@@ -54,7 +60,7 @@ function Index() {
 
   return (
     <main className="min-h-screen overflow-hidden bg-[#fffaf1] text-[#253b32]">
-      <div className="sticky top-0 z-50 bg-[#1d382e] px-3 py-2.5 text-center text-white shadow-lg">
+      <div className="sticky top-0 z-50 bg-[#6f2030] px-3 py-2.5 text-center text-white shadow-lg">
         <p className="text-[10px] font-extrabold uppercase tracking-[.18em] text-[#f5d6a5] sm:text-xs">Condição especial de hoje</p>
         <div className="mt-1 flex items-center justify-center gap-2 text-xs font-bold sm:gap-3 sm:text-sm">
           <span>Termina em</span>
@@ -81,7 +87,7 @@ function Index() {
           </div>
           <div className="relative mx-auto w-full max-w-md animate-[fadeUp_.9s_ease-out_both]">
             <div className="absolute -inset-2 rotate-2 rounded-[2rem] bg-[#e8c99e]" />
-            <img src="/chef-marina.jpg.jpg" alt="Chef Marina" className="relative h-[300px] w-full rounded-[1.5rem] object-cover shadow-2xl sm:h-[370px]" />
+            <img src="/chef-marina-vendas.jpg" alt="Chef Marina" className="relative h-[300px] w-full rounded-[1.5rem] object-cover shadow-2xl sm:h-[370px]" />
             <div className="absolute -bottom-4 -left-3 rounded-xl bg-white p-3 shadow-xl sm:-left-5 sm:p-4"><p className="font-serif text-xl font-black text-[#1d382e]">101 receitas</p><p className="mt-1 text-[11px] font-semibold text-[#8b7964]">Para inspirar sua cozinha</p></div>
             <div className="absolute right-3 top-3 rounded-full bg-[#1d382e] px-3 py-2 text-[10px] font-black text-white">PÃES SEM GLÚTEN ♥</div>
           </div>
@@ -139,6 +145,25 @@ function Index() {
         </div>
       </section>
 
+      <section className="bg-[#fff0df] px-4 py-16 sm:py-20">
+        <div className="mx-auto max-w-6xl">
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="text-xs font-black uppercase tracking-[.22em] text-[#a52d3b]">Conheça a Chef Marina</p>
+            <h2 className="mt-3 font-serif text-3xl font-bold text-[#57212a] sm:text-5xl">Receitas para deixar sua cozinha mais gostosa</h2>
+            <p className="mt-4 text-sm leading-7 text-[#795d54]">Um material digital para consultar no seu ritmo, descobrir novas combinações e preparar pães em casa.</p>
+          </div>
+          <div className="mt-9 grid gap-4 sm:grid-cols-3">
+            <article className="rounded-3xl border border-[#f0d2bd] bg-white p-6 text-center shadow-sm"><div className="text-4xl">🥖</div><h3 className="mt-3 font-black text-[#57212a]">101 receitas</h3><p className="mt-2 text-sm leading-6 text-[#795d54]">O caderno principal para variar seus pães sem glúten.</p></article>
+            <article className="rounded-3xl border border-[#f0d2bd] bg-white p-6 text-center shadow-sm"><div className="text-4xl">📚</div><h3 className="mt-3 font-black text-[#57212a]">Conteúdo organizado</h3><p className="mt-2 text-sm leading-6 text-[#795d54]">Materiais em PDF para consultar e imprimir quando quiser.</p></article>
+            <article className="rounded-3xl border border-[#f0d2bd] bg-white p-6 text-center shadow-sm"><div className="text-4xl">🎁</div><h3 className="mt-3 font-black text-[#57212a]">Mais no Premium</h3><p className="mt-2 text-sm leading-6 text-[#795d54]">Guias e coleções extras para ampliar suas opções.</p></article>
+          </div>
+          <div className="mt-8 rounded-3xl border border-dashed border-[#d9a98c] bg-white/70 p-5 text-center">
+            <p className="font-serif text-xl font-bold text-[#57212a]">Sua experiência também pode inspirar outras pessoas!</p>
+            <p className="mt-2 text-sm leading-6 text-[#795d54]">Estamos reunindo avaliações de clientes para publicar aqui. As opiniões serão exibidas com autorização e sem inventar relatos.</p>
+          </div>
+        </div>
+      </section>
+
       <section className="px-4 py-14 sm:py-16">
         <div className="mx-auto flex max-w-4xl flex-col items-center gap-5 rounded-[2rem] border border-[#d8e5d8] bg-[#f2f8ef] p-6 text-center sm:flex-row sm:p-9 sm:text-left">
           <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full border-[5px] border-[#2f7656] bg-white text-3xl shadow-md">🛡️</div>
@@ -179,7 +204,7 @@ function Index() {
       </section>
 
       <section className="px-4 py-16"><div className="mx-auto max-w-3xl"><div className="text-center"><p className="text-xs font-black uppercase tracking-widest text-[#b96742]">Dúvidas frequentes</p><h2 className="mt-3 font-serif text-3xl font-bold sm:text-4xl">Tudo o que você precisa saber</h2></div><div className="mt-8 space-y-3">{questions.map(item => <details key={item.q} className="group rounded-2xl border border-[#eee4d3] bg-white px-5 py-4 shadow-sm"><summary className="cursor-pointer list-none pr-5 font-bold">{item.q}<span className="float-right text-[#b96742] transition group-open:rotate-45">＋</span></summary><p className="mt-3 text-sm leading-7 text-[#718075]">{item.a}</p></details>)}</div></div></section>
-      <footer className="bg-[#1d382e] px-4 py-10 text-center text-white"><p className="font-serif text-2xl font-bold">Pão de Casa, Sem Glúten</p><p className="mt-2 text-xs text-white/60">Materiais digitais da Chef Marina</p><p className="mx-auto mt-5 max-w-2xl text-[11px] leading-5 text-white/50">Este produto é um material digital de receitas. Resultados podem variar conforme ingredientes, equipamentos e técnicas. Verifique rótulos e evite contaminação cruzada quando necessário.</p><p className="mt-5 text-[11px] text-white/40">© {new Date().getFullYear()} · Todos os direitos reservados.</p></footer>
+      <footer className="bg-[#4f1825] px-4 py-10 text-center text-white"><p className="font-serif text-2xl font-bold">Pão de Casa, Sem Glúten</p><p className="mt-2 text-xs text-white/60">Materiais digitais da Chef Marina</p><p className="mx-auto mt-5 max-w-2xl text-[11px] leading-5 text-white/50">Este produto é um material digital de receitas. Resultados podem variar conforme ingredientes, equipamentos e técnicas. Verifique rótulos e evite contaminação cruzada quando necessário.</p><p className="mt-5 text-[11px] text-white/40">© {new Date().getFullYear()} · Todos os direitos reservados.</p></footer>
       <style>{`
         @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
         @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
