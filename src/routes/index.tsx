@@ -115,13 +115,8 @@ function Index() {
               <div className="pointer-events-none absolute -right-12 -top-16 h-56 w-56 rounded-full border border-[#e8c99e]/20" />
               <div className="pointer-events-none absolute -right-5 -top-9 h-40 w-40 rounded-full border border-[#e8c99e]/20" />
               <div className="relative flex items-center gap-5 sm:gap-8">
-                <div className="w-[112px] shrink-0 -rotate-3 rounded-md border border-[#f4d9a8] bg-gradient-to-br from-[#fff3d8] via-[#f0d7ad] to-[#d5a96d] p-2 shadow-[8px_10px_18px_rgba(0,0,0,.35)] sm:w-[150px]">
-                  <div className="flex aspect-[3/4] flex-col items-center justify-between border border-[#9d6a38]/60 px-2 py-3 text-center">
-                    <span className="text-[7px] font-black uppercase tracking-[.22em] text-[#80502b] sm:text-[9px]">Coleção especial</span>
-                    <div><p className="font-serif text-4xl font-black leading-none text-[#61391f] sm:text-5xl">101</p><p className="mt-1 font-serif text-xl font-black leading-none text-[#61391f] sm:text-2xl">PÃES</p><p className="mt-1 text-[8px] font-black uppercase tracking-[.18em] text-[#80502b] sm:text-[9px]">sem glúten</p></div>
-                    <div className="h-px w-10 bg-[#a77a48]" />
-                    <span className="font-serif text-[8px] italic text-[#80502b] sm:text-[10px]">Receitas para sua casa</span>
-                  </div>
+                <div className="w-[112px] shrink-0 -rotate-3 overflow-hidden rounded-md border-2 border-[#f4d9a8] bg-[#fff8e9] shadow-[8px_10px_18px_rgba(0,0,0,.35)] sm:w-[150px]">
+                  <img src="/capa-101-paes.jpg" alt="Capa do livro 101 Pães Sem Glúten" className="block h-auto w-full object-contain" />
                 </div>
                 <div className="min-w-0 text-left text-white">
                   <p className="text-[9px] font-black uppercase tracking-[.24em] text-[#edc98e] sm:text-xs">Seu novo caderno de receitas</p>
