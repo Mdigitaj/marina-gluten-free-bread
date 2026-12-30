@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useEffect, useState } from "react";
 
 const basicCheckout = "https://pay.cakto.com.br/utfb3vi_1573580";
 const completeCheckout = "https://pay.cakto.com.br/ssiwyxg";
@@ -6,239 +7,142 @@ const completeCheckout = "https://pay.cakto.com.br/ssiwyxg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Pão de Casa, Sem Glúten | Receitas da Chef Marina" },
-      {
-        name: "description",
-        content:
-          "Conheça os cadernos digitais de receitas de pães sem glúten da Chef Marina. Escolha seu material e acesse pelo celular ou computador.",
-      },
+      { title: "Pão de Casa, Sem Glúten | Chef Marina" },
+      { name: "description", content: "Receitas e materiais digitais de pães sem glúten da Chef Marina." },
       { property: "og:title", content: "Pão de Casa, Sem Glúten" },
-      {
-        property: "og:description",
-        content: "Cadernos digitais de receitas para preparar pães sem glúten em casa.",
-      },
+      { property: "og:description", content: "Descubra novas ideias para preparar pães sem glúten em casa." },
       { property: "og:type", content: "website" },
     ],
   }),
   component: Index,
 });
 
-const benefits = [
-  { icon: "📚", title: "Receitas organizadas", text: "Consulte as receitas em formato digital, sempre que quiser." },
-  { icon: "🥣", title: "Ingredientes do dia a dia", text: "Opções variadas para explorar diferentes combinações na cozinha." },
-  { icon: "🏡", title: "Feito para sua rotina", text: "Abra o material no celular, tablet ou computador." },
-  { icon: "🖨️", title: "Formato para imprimir", text: "Se preferir, você também pode imprimir suas receitas." },
+const breads = [
+  { name: "Pão artesanal", image: "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão rústico", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pães para o café", image: "https://images.unsplash.com/photo-1608198093002-ad4e005484f5?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão caseiro", image: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pães fresquinhos", image: "https://images.unsplash.com/photo-1534620808146-d33bb39128b2?auto=format&fit=crop&w=900&q=85" },
 ];
 
 const questions = [
-  {
-    q: "Como recebo o material?",
-    a: "Após a confirmação do pagamento, as instruções de acesso são enviadas pela plataforma de compra.",
-  },
-  {
-    q: "Posso abrir pelo celular?",
-    a: "Sim. O material digital pode ser consultado em dispositivos compatíveis com leitura de PDF.",
-  },
-  {
-    q: "Qual é a diferença entre os planos?",
-    a: "O plano de R$ 14,90 inclui o caderno com 101 receitas. O plano de R$ 21,90 reúne os materiais adicionais e os três guias bônus descritos nesta página.",
-  },
-  {
-    q: "As receitas são adequadas para pessoas com doença celíaca?",
-    a: "Confira sempre os rótulos e a certificação dos ingredientes. Para pessoas com doença celíaca, é essencial evitar contaminação cruzada durante o preparo e seguir as orientações de um profissional de saúde.",
-  },
+  { q: "Como recebo o material?", a: "Após a confirmação do pagamento, as instruções de acesso são enviadas pela plataforma de compra." },
+  { q: "Posso abrir pelo celular?", a: "Sim. O material digital pode ser consultado em dispositivos compatíveis com leitura de PDF." },
+  { q: "Qual é a diferença entre os planos?", a: "O plano de R$ 14,90 inclui o caderno com 101 receitas. O plano de R$ 21,90 reúne os materiais adicionais e guias descritos nesta página." },
+  { q: "As receitas são adequadas para pessoas com doença celíaca?", a: "Confira sempre os rótulos e a certificação dos ingredientes. Para pessoas com doença celíaca, é essencial evitar contaminação cruzada durante o preparo." },
 ];
 
 function Index() {
+  const [remaining, setRemaining] = useState({ hours: "00", minutes: "00", seconds: "00" });
+
+  useEffect(() => {
+    const update = () => {
+      const now = new Date();
+      const end = new Date(now);
+      end.setHours(23, 59, 59, 999);
+      const ms = Math.max(0, end.getTime() - now.getTime());
+      setRemaining({
+        hours: String(Math.floor(ms / 3600000)).padStart(2, "0"),
+        minutes: String(Math.floor((ms % 3600000) / 60000)).padStart(2, "0"),
+        seconds: String(Math.floor((ms % 60000) / 1000)).padStart(2, "0"),
+      });
+    };
+    update();
+    const timer = window.setInterval(update, 1000);
+    return () => window.clearInterval(timer);
+  }, []);
+
   return (
-    <main className="min-h-screen bg-[#f7f4ec] text-[#203b35]">
-      <div className="bg-[#203b35] px-4 py-3 text-center text-xs font-semibold tracking-[0.12em] text-[#f8ead1] sm:text-sm">
-        CADERNOS DIGITAIS DE RECEITAS · CHEF MARINA
+    <main className="min-h-screen overflow-hidden bg-[#fffaf1] text-[#253b32]">
+      <div className="sticky top-0 z-50 bg-[#1d382e] px-3 py-2.5 text-center text-white shadow-lg">
+        <p className="text-[10px] font-extrabold uppercase tracking-[.18em] text-[#f5d6a5] sm:text-xs">Condição especial de hoje</p>
+        <div className="mt-1 flex items-center justify-center gap-2 text-xs font-bold sm:gap-3 sm:text-sm">
+          <span>Termina em</span>
+          {[remaining.hours, remaining.minutes, remaining.seconds].map((value, i) => (
+            <span key={i} className="rounded-md bg-white/15 px-2 py-1 font-mono text-base tabular-nums sm:text-lg">{value}</span>
+          ))}
+          <span className="text-[10px] text-[#f5d6a5]">H : M : S</span>
+        </div>
       </div>
 
-      <section className="relative overflow-hidden px-4 pb-16 pt-14 sm:pb-20 sm:pt-20">
-        <div className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-[#e9b77f]/30 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-24 -left-16 h-72 w-72 rounded-full bg-[#a8b9a2]/35 blur-3xl" />
-        <div className="relative mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-[1.15fr_0.85fr]">
-          <div>
-            <p className="mb-5 inline-flex rounded-full border border-[#b7c2ae] bg-white/70 px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-[#597366]">
-              Um novo jeito de variar o pão de cada dia
-            </p>
-            <h1 className="max-w-3xl text-4xl font-black leading-[1.05] tracking-tight sm:text-6xl">
-              Pão de casa,
-              <span className="mt-2 block font-serif font-normal italic text-[#b66d45]">
-                sem glúten.
-              </span>
-            </h1>
-            <p className="mt-6 max-w-xl text-base leading-8 text-[#52645b] sm:text-lg">
-              Uma coleção digital de receitas para quem quer preparar pães em casa,
-              descobrir novas combinações e ter ideias diferentes para a mesa.
-              Conheça os materiais da Chef Marina.
-            </p>
-            <div className="mt-8 flex flex-wrap items-center gap-3">
-              <a
-                href="#planos"
-                className="inline-flex rounded-full bg-[#b66d45] px-7 py-4 text-sm font-extrabold uppercase tracking-wide text-white shadow-lg shadow-[#b66d45]/20 transition hover:-translate-y-0.5 hover:bg-[#985638]"
-              >
-                Conhecer os planos
-              </a>
-              <span className="text-sm text-[#65766b]">A partir de R$ 14,90</span>
+      <section className="relative isolate overflow-hidden px-4 pb-16 pt-12 sm:pb-24 sm:pt-20">
+        <div className="absolute -left-24 top-0 -z-10 h-80 w-80 rounded-full bg-[#f1d6ad]/60 blur-3xl" />
+        <div className="absolute -right-24 bottom-0 -z-10 h-96 w-96 rounded-full bg-[#c9d8b9]/60 blur-3xl" />
+        <div className="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-[1.05fr_.95fr]">
+          <div className="animate-[fadeUp_.7s_ease-out_both]">
+            <span className="inline-flex rounded-full border border-[#d6c39e] bg-white/80 px-4 py-2 text-[10px] font-black uppercase tracking-[.2em] text-[#a65e3e] sm:text-xs">Receitas para fazer em casa</span>
+            <h1 className="mt-6 text-4xl font-black leading-[1.04] tracking-tight sm:text-6xl lg:text-7xl">Seu pão favorito, <span className="font-serif italic text-[#b96742]">sem glúten.</span></h1>
+            <p className="mt-6 max-w-xl text-base leading-8 text-[#647268] sm:text-lg">Descubra novas possibilidades para o café da manhã e para todos os momentos. Uma coleção digital de receitas da Chef Marina para consultar quando quiser.</p>
+            <div className="mt-8 flex flex-wrap items-center gap-4">
+              <a href="#planos" className="rounded-full bg-[#b96742] px-7 py-4 text-sm font-black text-white shadow-xl shadow-[#b96742]/25 transition hover:-translate-y-1 hover:bg-[#985338]">QUERO CONHECER</a>
+              <span className="text-sm font-bold text-[#647268]">A partir de R$ 14,90</span>
             </div>
-            <div className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-[#65766b]">
-              <span>✓ Material digital</span>
-              <span>✓ Acesso após a confirmação</span>
-              <span>✓ Consulte em seus dispositivos</span>
-            </div>
+            <div className="mt-8 flex flex-wrap gap-4 text-xs font-semibold text-[#65766b]"><span>✓ Material digital</span><span>✓ Consulte no celular</span><span>✓ Receitas em PDF</span></div>
           </div>
-
-          <div className="mx-auto w-full max-w-sm">
-            <div className="relative rounded-[2rem] bg-[#203b35] p-5 shadow-2xl shadow-[#203b35]/20">
-              <div className="rounded-[1.5rem] border border-white/20 bg-[#f0dfc4] px-6 py-9 text-center">
-                <p className="text-xs font-bold uppercase tracking-[0.3em] text-[#597366]">
-                  Caderno de receitas
-                </p>
-                <div className="my-7 text-7xl" aria-hidden="true">🍞</div>
-                <h2 className="font-serif text-3xl font-bold leading-tight text-[#203b35]">
-                  Pães sem glúten
-                </h2>
-                <div className="mx-auto my-5 h-px w-16 bg-[#b66d45]" />
-                <p className="text-sm font-semibold tracking-wide text-[#597366]">
-                  COLEÇÃO DA CHEF MARINA
-                </p>
-                <p className="mt-6 text-xs leading-6 text-[#65766b]">
-                  Ideias para preparar, compartilhar e aproveitar em casa.
-                </p>
-              </div>
-              <div className="absolute -bottom-4 -right-3 rounded-full bg-[#d9a66f] px-5 py-3 text-sm font-black text-[#203b35] shadow-lg">
-                101 receitas
-              </div>
-            </div>
+          <div className="relative mx-auto w-full max-w-md animate-[fadeUp_.9s_ease-out_both]">
+            <div className="absolute -inset-3 rotate-3 rounded-[2.5rem] bg-[#e8c99e]" />
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Cozinha acolhedora" className="relative h-[430px] w-full rounded-[2rem] object-cover shadow-2xl sm:h-[520px]" />
+            <div className="absolute -bottom-5 -left-4 rounded-2xl bg-white p-4 shadow-xl sm:-left-8 sm:p-5"><p className="font-serif text-2xl font-black text-[#1d382e]">101 receitas</p><p className="mt-1 text-xs font-semibold text-[#8b7964]">Para inspirar sua cozinha</p></div>
+            <div className="absolute right-3 top-4 rounded-full bg-[#1d382e] px-4 py-2 text-xs font-black text-white">CHEF MARINA ♥</div>
           </div>
         </div>
       </section>
 
-      <section className="border-y border-[#e4dfd3] bg-white px-4 py-14 sm:py-16">
-        <div className="mx-auto max-w-6xl">
-          <div className="mx-auto mb-10 max-w-2xl text-center">
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#b66d45]">Dentro dos cadernos</p>
-            <h2 className="mt-3 font-serif text-3xl font-bold sm:text-4xl">Mais possibilidades na sua cozinha</h2>
-            <p className="mt-4 leading-7 text-[#65766b]">
-              Materiais digitais pensados para deixar suas ideias de preparo reunidas em um só lugar.
-            </p>
-          </div>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {benefits.map((item) => (
-              <article key={item.title} className="rounded-2xl border border-[#e8e3d8] bg-[#fbfaf6] p-6">
-                <span className="text-3xl" aria-hidden="true">{item.icon}</span>
-                <h3 className="mt-4 text-lg font-extrabold">{item.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-[#65766b]">{item.text}</p>
+      <section className="bg-[#1d382e] py-12 text-white sm:py-16">
+        <div className="mx-auto max-w-6xl px-4 text-center">
+          <p className="text-xs font-black uppercase tracking-[.25em] text-[#e9bd83]">Um mundo de possibilidades</p>
+          <h2 className="mt-3 font-serif text-3xl font-bold sm:text-5xl">Inspire-se para o próximo pão</h2>
+          <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-white/70">Explore ideias, formatos e combinações para deixar sua mesa ainda mais especial.</p>
+        </div>
+        <div className="mt-9 overflow-hidden">
+          <div className="flex w-max animate-[marquee_34s_linear_infinite] gap-4 px-4 hover:[animation-play-state:paused]">
+            {[...breads, ...breads].map((bread, i) => (
+              <article key={i} className="w-64 shrink-0 overflow-hidden rounded-2xl bg-white text-[#253b32] shadow-xl sm:w-80">
+                <img src={bread.image} alt={bread.name} loading="lazy" className="h-48 w-full object-cover transition duration-500 hover:scale-105 sm:h-56" />
+                <p className="px-4 py-3 font-serif text-lg font-bold">{bread.name}</p>
               </article>
             ))}
           </div>
         </div>
+        <p className="mt-5 text-center text-[11px] text-white/50">Passe o cursor sobre as imagens para pausar a galeria.</p>
       </section>
 
-      <section id="planos" className="scroll-mt-6 px-4 py-16 sm:py-20">
+      <section className="px-4 py-16 sm:py-20">
+        <div className="mx-auto max-w-6xl">
+          <div className="mx-auto mb-10 max-w-2xl text-center"><p className="text-xs font-black uppercase tracking-[.22em] text-[#b96742]">Feito para sua rotina</p><h2 className="mt-3 font-serif text-3xl font-bold sm:text-5xl">Mais praticidade na cozinha</h2></div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[["📖","Tudo organizado","Consulte suas receitas em PDF sempre que quiser."],["🥣","Novas combinações","Explore ideias diferentes para variar o cardápio."],["🏡","Na sua rotina","Abra o material no celular, tablet ou computador."],["🖨️","Para imprimir","Escolha suas receitas favoritas e imprima se desejar."]].map(([icon,title,desc]) => <article key={title} className="rounded-3xl border border-[#eee4d3] bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-xl"><span className="text-4xl">{icon}</span><h3 className="mt-4 text-lg font-black">{title}</h3><p className="mt-2 text-sm leading-6 text-[#718075]">{desc}</p></article>)}
+          </div>
+        </div>
+      </section>
+
+      <section id="planos" className="scroll-mt-20 bg-[#f1e8d8] px-4 py-16 sm:py-20">
         <div className="mx-auto max-w-5xl">
-          <div className="mx-auto mb-10 max-w-2xl text-center">
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#b66d45]">Escolha seu material</p>
-            <h2 className="mt-3 font-serif text-3xl font-bold sm:text-4xl">Do essencial à coleção completa</h2>
-            <p className="mt-4 text-sm leading-7 text-[#65766b]">
-              Selecione a opção que combina com o conteúdo que deseja receber.
-            </p>
-          </div>
-
+          <div className="mb-10 text-center"><p className="text-xs font-black uppercase tracking-[.22em] text-[#a65e3e]">Escolha sua coleção</p><h2 className="mt-3 font-serif text-3xl font-bold sm:text-5xl">Qual combina com você?</h2><p className="mt-4 text-sm text-[#718075]">Escolha o conteúdo que deseja levar para sua cozinha.</p></div>
           <div className="grid grid-cols-2 items-stretch gap-3 sm:gap-6">
-            <article className="flex flex-col rounded-2xl border border-[#d9d4c8] bg-white p-3 shadow-sm sm:rounded-3xl sm:p-7">
-              <p className="text-center text-[10px] font-extrabold uppercase tracking-[0.12em] text-[#b66d45] sm:text-xs sm:tracking-[0.2em]">
-                Plano essencial
-              </p>
-              <h3 className="mt-4 text-center text-lg font-black leading-tight sm:text-2xl">101 Pães sem Glúten</h3>
-              <p className="mt-3 text-center text-xs leading-5 text-[#65766b] sm:text-sm sm:leading-6">
-                O caderno principal para começar sua coleção.
-              </p>
-              <ul className="my-6 space-y-3 text-xs leading-5 sm:text-sm">
-                <li>✓ 101 receitas em PDF</li>
-                <li>✓ Acesso digital</li>
-                <li>✓ Consulta em celular ou computador</li>
-              </ul>
-              <div className="mt-auto text-center">
-                <p className="text-2xl font-black text-[#203b35] sm:text-4xl">R$ 14,90</p>
-                <a
-                  href={basicCheckout}
-                  className="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-[#203b35] px-2 py-3 text-xs font-extrabold uppercase text-white transition hover:bg-[#34584d] sm:py-4 sm:text-sm"
-                  aria-label="Comprar o plano essencial por R$ 14,90"
-                >
-                  Quero este plano
-                </a>
-              </div>
+            <article className="flex flex-col rounded-3xl border border-[#ded3c1] bg-white p-3 shadow-lg sm:p-7">
+              <p className="text-center text-[10px] font-black uppercase tracking-widest text-[#a65e3e] sm:text-xs">Plano essencial</p><h3 className="mt-4 text-center text-lg font-black sm:text-2xl">101 Pães sem Glúten</h3><p className="mt-3 text-center text-xs leading-5 text-[#718075] sm:text-sm">O caderno principal para começar.</p>
+              <ul className="my-6 space-y-3 text-xs leading-5 sm:text-sm"><li>✓ 101 receitas em PDF</li><li>✓ Acesso digital</li><li>✓ Celular e computador</li></ul>
+              <div className="mt-auto text-center"><p className="text-2xl font-black sm:text-4xl">R$ 14,90</p><a href={basicCheckout} className="mt-4 flex justify-center rounded-xl bg-[#1d382e] px-2 py-3 text-[10px] font-black text-white transition hover:bg-[#345b49] sm:py-4 sm:text-sm">QUERO ESTE PLANO</a></div>
             </article>
-
-            <article className="relative flex flex-col rounded-2xl border-2 border-[#b66d45] bg-[#fffaf2] p-3 shadow-xl shadow-[#b66d45]/10 sm:rounded-3xl sm:p-7">
-              <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#b66d45] px-3 py-1 text-[9px] font-black uppercase tracking-wide text-white sm:text-xs">
-                Coleção completa
-              </span>
-              <p className="mt-2 text-center text-[10px] font-extrabold uppercase tracking-[0.12em] text-[#b66d45] sm:text-xs sm:tracking-[0.2em]">
-                Plano ampliado
-              </p>
-              <h3 className="mt-4 text-center text-lg font-black leading-tight sm:text-2xl">Coleção Premium</h3>
-              <p className="mt-3 text-center text-xs leading-5 text-[#65766b] sm:text-sm sm:leading-6">
-                Mais cadernos e guias para ampliar suas opções.
-              </p>
-              <ul className="my-6 space-y-3 text-xs leading-5 sm:text-sm">
-                <li>✓ 200 receitas premium adicionais</li>
-                <li>✓ Pães artesanais, doces e especiais</li>
-                <li>✓ Pães rápidos e de liquidificador</li>
-                <li>✓ Cardápio de 30 dias</li>
-                <li>✓ Guia de substituições</li>
-                <li>✓ Lista de compras essenciais</li>
-              </ul>
-              <div className="mt-auto text-center">
-                <p className="text-2xl font-black text-[#203b35] sm:text-4xl">R$ 21,90</p>
-                <a
-                  href={completeCheckout}
-                  className="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-[#b66d45] px-2 py-3 text-xs font-extrabold uppercase text-white transition hover:bg-[#985638] sm:py-4 sm:text-sm"
-                  aria-label="Comprar a coleção completa por R$ 21,90"
-                >
-                  Quero a coleção
-                </a>
-              </div>
+            <article className="relative flex flex-col rounded-3xl border-2 border-[#b96742] bg-[#fffaf1] p-3 shadow-xl shadow-[#b96742]/15 sm:p-7">
+              <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#b96742] px-3 py-1 text-[9px] font-black uppercase text-white sm:text-xs">Coleção completa</span><p className="mt-2 text-center text-[10px] font-black uppercase tracking-widest text-[#a65e3e] sm:text-xs">Plano premium</p><h3 className="mt-4 text-center text-lg font-black sm:text-2xl">Coleção Premium</h3><p className="mt-3 text-center text-xs leading-5 text-[#718075] sm:text-sm">Mais cadernos e guias para explorar.</p>
+              <ul className="my-6 space-y-3 text-xs leading-5 sm:text-sm"><li>✓ 200 receitas premium</li><li>✓ Pães artesanais, doces e especiais</li><li>✓ Pães rápidos e de liquidificador</li><li>✓ Cardápio de 30 dias</li><li>✓ Guia de substituições</li><li>✓ Lista de compras</li></ul>
+              <div className="mt-auto text-center"><p className="text-2xl font-black sm:text-4xl">R$ 21,90</p><a href={completeCheckout} className="mt-4 flex justify-center rounded-xl bg-[#b96742] px-2 py-3 text-[10px] font-black text-white transition hover:bg-[#985338] sm:py-4 sm:text-sm">QUERO A COLEÇÃO</a></div>
             </article>
           </div>
-          <p className="mt-6 text-center text-xs leading-6 text-[#7a847b]">
-            Pagamento processado pela Cakto. Confira as condições e os detalhes da oferta na página de pagamento.
-          </p>
+          <p className="mt-6 text-center text-xs text-[#7c8479]">Pagamento processado pela Cakto. Confira os detalhes na página de pagamento.</p>
         </div>
       </section>
 
-      <section className="bg-[#e9e5d9] px-4 py-14 sm:py-16">
-        <div className="mx-auto max-w-3xl">
-          <div className="text-center">
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#b66d45]">Antes de comprar</p>
-            <h2 className="mt-3 font-serif text-3xl font-bold sm:text-4xl">Dúvidas frequentes</h2>
-          </div>
-          <div className="mt-8 space-y-3">
-            {questions.map((item) => (
-              <details key={item.q} className="group rounded-xl border border-[#d7d2c5] bg-white px-5 py-4">
-                <summary className="cursor-pointer list-none pr-5 font-bold marker:hidden">
-                  {item.q}
-                  <span className="float-right text-[#b66d45] transition group-open:rotate-45">＋</span>
-                </summary>
-                <p className="mt-3 text-sm leading-7 text-[#65766b]">{item.a}</p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <footer className="bg-[#203b35] px-4 py-9 text-center text-[#e9e5d9]">
-        <p className="font-serif text-2xl font-bold">Pão de Casa, Sem Glúten</p>
-        <p className="mt-2 text-xs tracking-wide text-[#c5d0c4]">Materiais digitais da Chef Marina</p>
-        <p className="mx-auto mt-5 max-w-2xl text-[11px] leading-5 text-[#c5d0c4]">
-          Este produto é um material digital de receitas. A experiência e o resultado de cada preparo podem variar conforme os ingredientes, equipamentos e técnicas utilizados. Verifique sempre os rótulos e evite contaminação cruzada quando necessário.
-        </p>
-        <p className="mt-5 text-[11px] text-[#aebdb0]">© {new Date().getFullYear()} · Todos os direitos reservados.</p>
-      </footer>
+      <section className="px-4 py-16"><div className="mx-auto max-w-3xl"><div className="text-center"><p className="text-xs font-black uppercase tracking-widest text-[#b96742]">Dúvidas frequentes</p><h2 className="mt-3 font-serif text-3xl font-bold sm:text-4xl">Tudo o que você precisa saber</h2></div><div className="mt-8 space-y-3">{questions.map(item => <details key={item.q} className="group rounded-2xl border border-[#eee4d3] bg-white px-5 py-4 shadow-sm"><summary className="cursor-pointer list-none pr-5 font-bold">{item.q}<span className="float-right text-[#b96742] transition group-open:rotate-45">＋</span></summary><p className="mt-3 text-sm leading-7 text-[#718075]">{item.a}</p></details>)}</div></div></section>
+      <footer className="bg-[#1d382e] px-4 py-10 text-center text-white"><p className="font-serif text-2xl font-bold">Pão de Casa, Sem Glúten</p><p className="mt-2 text-xs text-white/60">Materiais digitais da Chef Marina</p><p className="mx-auto mt-5 max-w-2xl text-[11px] leading-5 text-white/50">Este produto é um material digital de receitas. Resultados podem variar conforme ingredientes, equipamentos e técnicas. Verifique rótulos e evite contaminação cruzada quando necessário.</p><p className="mt-5 text-[11px] text-white/40">© {new Date().getFullYear()} · Todos os direitos reservados.</p></footer>
+      <style>{`
+        @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+        html { scroll-behavior: smooth; }
+        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; } }
+      `}</style>
     </main>
   );
 }
