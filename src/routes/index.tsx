@@ -18,11 +18,11 @@ export const Route = createFileRoute("/")({
 });
 
 const breads = [
-  { name: "Pão artesanal", image: "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pão rústico", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão artesanal", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão rústico", image: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85" },
   { name: "Pães para o café", image: "https://images.unsplash.com/photo-1608198093002-ad4e005484f5?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pão caseiro", image: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pães fresquinhos", image: "https://images.unsplash.com/photo-1534620808146-d33bb39128b2?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão caseiro", image: "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pães fresquinhos", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" },
 ];
 
 const questions = [
@@ -80,10 +80,10 @@ function Index() {
             <div className="mt-8 flex flex-wrap gap-4 text-xs font-semibold text-[#65766b]"><span>✓ Material digital</span><span>✓ Consulte no celular</span><span>✓ Receitas em PDF</span></div>
           </div>
           <div className="relative mx-auto w-full max-w-md animate-[fadeUp_.9s_ease-out_both]">
-            <div className="absolute -inset-3 rotate-3 rounded-[2.5rem] bg-[#e8c99e]" />
-            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=90" alt="Pães artesanais dourados e recém-assados" className="relative h-[430px] w-full rounded-[2rem] object-cover shadow-2xl sm:h-[520px]" />
-            <div className="absolute -bottom-5 -left-4 rounded-2xl bg-white p-4 shadow-xl sm:-left-8 sm:p-5"><p className="font-serif text-2xl font-black text-[#1d382e]">101 receitas</p><p className="mt-1 text-xs font-semibold text-[#8b7964]">Para inspirar sua cozinha</p></div>
-            <div className="absolute right-3 top-4 rounded-full bg-[#1d382e] px-4 py-2 text-xs font-black text-white">PÃES SEM GLÚTEN ♥</div>
+            <div className="absolute -inset-2 rotate-2 rounded-[2rem] bg-[#e8c99e]" />
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85" alt="Pães artesanais dourados e recém-assados" className="relative h-[300px] w-full rounded-[1.5rem] object-cover shadow-2xl sm:h-[370px]" />
+            <div className="absolute -bottom-4 -left-3 rounded-xl bg-white p-3 shadow-xl sm:-left-5 sm:p-4"><p className="font-serif text-xl font-black text-[#1d382e]">101 receitas</p><p className="mt-1 text-[11px] font-semibold text-[#8b7964]">Para inspirar sua cozinha</p></div>
+            <div className="absolute right-3 top-3 rounded-full bg-[#1d382e] px-3 py-2 text-[10px] font-black text-white">PÃES SEM GLÚTEN ♥</div>
           </div>
         </div>
       </section>
@@ -98,7 +98,7 @@ function Index() {
           <div className="flex w-max animate-[marquee_34s_linear_infinite] gap-4 px-4 hover:[animation-play-state:paused]">
             {[...breads, ...breads].map((bread, i) => (
               <article key={i} className="w-64 shrink-0 overflow-hidden rounded-2xl bg-white text-[#253b32] shadow-xl sm:w-80">
-                <img src={bread.image} alt={bread.name} loading="lazy" className="h-48 w-full object-cover transition duration-500 hover:scale-105 sm:h-56" />
+                <img src={bread.image} alt={bread.name} loading="lazy" onError={(event) => { event.currentTarget.src = "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85"; }} className="h-48 w-full object-cover transition duration-500 hover:scale-105 sm:h-56" />
                 <p className="px-4 py-3 font-serif text-lg font-bold">{bread.name}</p>
               </article>
             ))}
