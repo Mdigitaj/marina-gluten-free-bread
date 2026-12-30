@@ -51,20 +51,37 @@ function Index() {
   const breadTrack = useRef<HTMLDivElement>(null);
   const reviewTrack = useRef<HTMLDivElement>(null);
   const scrollTrack = (track: React.RefObject<HTMLDivElement | null>, direction: number) => {
-    track.current?.scrollBy({ left: direction * Math.min(track.current.clientWidth * 0.8, 520), behavior: "smooth" });
+    const el = track.current;
+    if (!el) return;
+    const firstCard = el.firstElementChild as HTMLElement | null;
+    const gap = Number.parseFloat(getComputedStyle(el).columnGap || "0") || 0;
+    const step = firstCard ? firstCard.offsetWidth + gap : el.clientWidth * 0.75;
+    el.scrollBy({ left: direction * step, behavior: "smooth" });
   };
 
   useEffect(() => {
-    const timer = window.setInterval(() => {
-      [breadTrack, reviewTrack].forEach((track) => {
-        const el = track.current;
-        if (!el) return;
-        const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 12;
-        const step = Math.max(260, el.clientWidth * 0.72);
-        el.scrollTo({ left: atEnd ? 0 : Math.min(el.scrollLeft + step, el.scrollWidth - el.clientWidth), behavior: "smooth" });
-      });
-    }, 2800);
-    return () => window.clearInterval(timer);
+    let frame = 0;
+    let previousTime = 0;
+    const tracks = [breadTrack, reviewTrack];
+    const speed = 22; // pixels per second: slow, continuous movement
+
+    const animate = (time: number) => {
+      if (previousTime) {
+        const delta = Math.min((time - previousTime) / 1000, 0.05);
+        tracks.forEach((track) => {
+          const el = track.current;
+          if (!el || el.scrollWidth <= el.clientWidth) return;
+          const halfway = el.scrollWidth / 2;
+          el.scrollLeft += speed * delta;
+          if (el.scrollLeft >= halfway) el.scrollLeft -= halfway;
+        });
+      }
+      previousTime = time;
+      frame = window.requestAnimationFrame(animate);
+    };
+
+    frame = window.requestAnimationFrame(animate);
+    return () => window.cancelAnimationFrame(frame);
   }, []);
 
 
@@ -138,9 +155,9 @@ function Index() {
         </div>
         <div className="relative mx-auto mt-9 max-w-6xl px-12">
           <button type="button" aria-label="Ver pães anteriores" onClick={() => scrollTrack(breadTrack, -1)} className="absolute left-1 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-[#e9bd83] text-xl font-black text-[#1d382e] shadow-lg transition hover:scale-110 sm:h-11 sm:w-11">‹</button>
-          <div ref={breadTrack} className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-            {breads.map((bread) => (
-              <article key={bread.name} className="w-[78vw] max-w-80 shrink-0 snap-start overflow-hidden rounded-2xl bg-white text-[#253b32] shadow-xl">
+          <div ref={breadTrack} className="flex gap-4 overflow-x-auto overflow-y-hidden pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {[...breads, ...breads].map((bread, index) => (
+              <article key={`${bread.name}-${index}`} className="w-[78vw] max-w-80 shrink-0 overflow-hidden rounded-2xl bg-white text-[#253b32] shadow-xl">
                 <img src={bread.image} alt={bread.name} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = bread.fallback; }} className="h-48 w-full object-cover sm:h-56" />
                 <p className="px-4 py-3 font-serif text-lg font-bold">{bread.name}</p>
               </article>
@@ -170,8 +187,8 @@ function Index() {
         <div className="relative mx-auto mt-9 max-w-6xl px-12">
           <button type="button" aria-label="Ver depoimentos anteriores" onClick={() => scrollTrack(reviewTrack, -1)} className="absolute left-1 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-[#b96742] text-xl font-black text-white shadow-lg transition hover:scale-110 sm:h-11 sm:w-11">‹</button>
           <div ref={reviewTrack} className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-            {testimonials.map((review) => (
-              <article key={review.name} className="flex w-[78vw] max-w-[340px] shrink-0 snap-start flex-col rounded-3xl border border-[#f0d2bd] bg-white p-6 shadow-lg">
+            {[...testimonials, ...testimonials].map((review, index) => (
+              <article key={`${review.name}-${index}`} className="flex w-[78vw] max-w-[340px] shrink-0 flex-col rounded-3xl border border-[#f0d2bd] bg-white p-6 shadow-lg">
                 <div className="text-xl tracking-[.15em] text-[#e6a23c]" aria-label="5 de 5 estrelas">★★★★★</div>
                 <p className="mt-4 flex-1 text-sm leading-7 text-[#654d47]">“{review.text}”</p>
                 <div className="mt-5 border-t border-[#f3e7dc] pt-4">
