@@ -18,11 +18,11 @@ export const Route = createFileRoute("/")({
 });
 
 const breads = [
-  { name: "Pão artesanal", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1598373182133-52452f7691ef?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pão rústico", image: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pães para o café", image: "https://images.unsplash.com/photo-1608198093002-ad4e005484f1?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1534620808146-d33bb39128b2?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pão caseiro", image: "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pão fresquinho", image: "https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão artesanal", image: "https://images.unsplash.com/photo-1691862331504-827800118165?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" },
+  { name: "Cesta de pães frescos", image: "https://images.unsplash.com/photo-1698793070057-0b5bc7ef021c?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85" },
+  { name: "Baguetes tradicionais", image: "https://images.unsplash.com/photo-1705680827676-ea4a49bc6ecb?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1608198093002-ad4e005484f1?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão rústico de fermentação natural", image: "https://images.unsplash.com/photo-1767065888075-59d3bf3f02d1?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão artesanal decorado", image: "https://images.unsplash.com/photo-1780644804493-6ac6238e7ecf?auto=format&fit=crop&w=900&q=85", fallback: "https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=900&q=85" },
 ];
 
 const testimonials = [
