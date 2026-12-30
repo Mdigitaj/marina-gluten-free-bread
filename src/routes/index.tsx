@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const basicCheckout = "https://pay.cakto.com.br/utfb3vi_1573580";
 const completeCheckout = "https://pay.cakto.com.br/ssiwyxg";
@@ -50,6 +50,11 @@ const questions = [
 
 function Index() {
   const [remaining, setRemaining] = useState({ hours: "00", minutes: "00", seconds: "00" });
+  const breadTrack = useRef<HTMLDivElement>(null);
+  const reviewTrack = useRef<HTMLDivElement>(null);
+  const scrollTrack = (track: React.RefObject<HTMLDivElement | null>, direction: number) => {
+    track.current?.scrollBy({ left: direction * Math.min(track.current.clientWidth * 0.8, 520), behavior: "smooth" });
+  };
 
   useEffect(() => {
     const update = () => {
@@ -110,17 +115,18 @@ function Index() {
           <h2 className="mt-3 font-serif text-3xl font-bold sm:text-5xl">Inspire-se para o próximo pão</h2>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-white/70">Explore ideias, formatos e combinações para deixar sua mesa ainda mais especial.</p>
         </div>
-        <div className="mt-9 overflow-hidden">
-          <div className="flex w-max animate-[marquee_34s_linear_infinite] gap-4 px-4 hover:[animation-play-state:paused]">
-            {[...breads, ...breads].map((bread, i) => (
-              <article key={i} className="w-64 shrink-0 overflow-hidden rounded-2xl bg-white text-[#253b32] shadow-xl sm:w-80">
-                <img src={bread.image} alt={bread.name} loading="lazy" onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85"; }} className="h-48 w-full object-cover transition duration-500 hover:scale-105 sm:h-56" />
+        <div className="relative mx-auto mt-9 max-w-6xl px-12">
+          <button type="button" aria-label="Ver pães anteriores" onClick={() => scrollTrack(breadTrack, -1)} className="absolute left-1 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-[#e9bd83] text-xl font-black text-[#1d382e] shadow-lg transition hover:scale-110 sm:h-11 sm:w-11">‹</button>
+          <div ref={breadTrack} className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {breads.map((bread) => (
+              <article key={bread.name} className="w-[78vw] max-w-80 shrink-0 snap-start overflow-hidden rounded-2xl bg-white text-[#253b32] shadow-xl">
+                <img src={bread.image} alt={bread.name} loading="lazy" onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85"; }} className="h-48 w-full object-cover sm:h-56" />
                 <p className="px-4 py-3 font-serif text-lg font-bold">{bread.name}</p>
               </article>
             ))}
           </div>
+          <button type="button" aria-label="Ver próximos pães" onClick={() => scrollTrack(breadTrack, 1)} className="absolute right-1 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-[#e9bd83] text-xl font-black text-[#1d382e] shadow-lg transition hover:scale-110 sm:h-11 sm:w-11">›</button>
         </div>
-        <p className="mt-5 text-center text-[11px] text-white/50">Passe o cursor sobre as imagens para pausar a galeria.</p>
       </section>
 
       <section className="px-4 py-16 sm:py-20">
@@ -140,10 +146,11 @@ function Index() {
             <p className="mt-4 text-sm leading-7 text-[#795d54]">Veja algumas experiências compartilhadas por quem já adquiriu o material da Chef Marina.</p>
           </div>
         </div>
-        <div className="mt-9 overflow-hidden">
-          <div className="flex w-max animate-[marquee_65s_linear_infinite] gap-4 px-4 hover:[animation-play-state:paused]">
-            {[...testimonials, ...testimonials].map((review, i) => (
-              <article key={i} className="flex w-[290px] shrink-0 flex-col rounded-3xl border border-[#f0d2bd] bg-white p-6 shadow-lg sm:w-[340px]">
+        <div className="relative mx-auto mt-9 max-w-6xl px-12">
+          <button type="button" aria-label="Ver depoimentos anteriores" onClick={() => scrollTrack(reviewTrack, -1)} className="absolute left-1 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-[#b96742] text-xl font-black text-white shadow-lg transition hover:scale-110 sm:h-11 sm:w-11">‹</button>
+          <div ref={reviewTrack} className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {testimonials.map((review) => (
+              <article key={review.name} className="flex w-[78vw] max-w-[340px] shrink-0 snap-start flex-col rounded-3xl border border-[#f0d2bd] bg-white p-6 shadow-lg">
                 <div className="text-xl tracking-[.15em] text-[#e6a23c]" aria-label="5 de 5 estrelas">★★★★★</div>
                 <p className="mt-4 flex-1 text-sm leading-7 text-[#654d47]">“{review.text}”</p>
                 <div className="mt-5 border-t border-[#f3e7dc] pt-4">
@@ -153,8 +160,8 @@ function Index() {
               </article>
             ))}
           </div>
+          <button type="button" aria-label="Ver próximos depoimentos" onClick={() => scrollTrack(reviewTrack, 1)} className="absolute right-1 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-[#b96742] text-xl font-black text-white shadow-lg transition hover:scale-110 sm:h-11 sm:w-11">›</button>
         </div>
-        <p className="mt-5 text-center text-[11px] text-[#987c70]">Passe o cursor sobre os cartões para pausar a rolagem.</p>
       </section>
 
       <section className="bg-white px-4 py-16 sm:py-20">
@@ -202,25 +209,25 @@ function Index() {
       <section id="planos" className="scroll-mt-20 bg-[#f1e8d8] px-4 py-16 sm:py-20">
         <div className="mx-auto max-w-5xl">
           <div className="mb-10 text-center"><p className="text-xs font-black uppercase tracking-[.22em] text-[#a65e3e]">Escolha sua coleção</p><h2 className="mt-3 font-serif text-3xl font-bold sm:text-5xl">Qual combina com você?</h2><p className="mt-4 text-sm text-[#718075]">Escolha o conteúdo que deseja levar para sua cozinha.</p></div>
-          <div className="grid grid-cols-1 items-stretch gap-5 sm:grid-cols-2 sm:gap-6">
-            <article className="flex flex-col rounded-3xl border border-[#ded3c1] bg-white p-5 shadow-lg sm:p-7">
-              <p className="text-center text-[10px] font-black uppercase tracking-widest text-[#a65e3e] sm:text-xs">Plano essencial</p><h3 className="mt-4 text-center text-lg font-black sm:text-2xl">101 Pães sem Glúten</h3><p className="mt-3 text-center text-xs leading-5 text-[#718075] sm:text-sm">O caderno principal para começar.</p>
-              <ul className="my-6 space-y-3 text-xs leading-5 sm:text-sm"><li>✓ 101 receitas em PDF</li><li>✓ Acesso digital</li><li>✓ Celular e computador</li></ul>
-              <div className="mt-auto text-center"><p className="text-2xl font-black sm:text-4xl">R$ 14,90</p><a href={basicCheckout} className="mt-4 flex justify-center rounded-xl bg-[#1d382e] px-2 py-3 text-[10px] font-black text-white transition hover:bg-[#345b49] sm:py-4 sm:text-sm">QUERO ESTE PLANO</a></div>
+          <div className="grid grid-cols-2 items-stretch gap-2 sm:gap-6">
+            <article className="flex min-w-0 flex-col rounded-2xl border border-[#ded3c1] bg-white p-2.5 shadow-lg sm:rounded-3xl sm:p-7">
+              <p className="text-center text-[10px] font-black uppercase tracking-widest text-[#a65e3e] sm:text-xs">Plano essencial</p><h3 className="mt-4 text-center text-sm font-black leading-tight sm:text-2xl">101 Pães sem Glúten</h3><p className="mt-3 text-center text-[10px] leading-4 text-[#718075] sm:text-sm">O caderno principal para começar.</p>
+              <ul className="my-4 space-y-2 text-[10px] leading-4 sm:my-6 sm:space-y-3 sm:text-sm sm:leading-5"><li>✓ 101 receitas em PDF</li><li>✓ Acesso digital</li><li>✓ Celular e computador</li></ul>
+              <div className="mt-auto text-center"><p className="text-2xl font-black sm:text-4xl">R$ 14,90</p><a href={basicCheckout} className="mt-3 flex justify-center rounded-xl bg-[#1d382e] px-1 py-3 text-[9px] font-black text-white transition hover:bg-[#345b49] sm:mt-4 sm:px-2 sm:py-4 sm:text-sm">QUERO ESTE PLANO</a></div>
             </article>
-            <article className="relative flex flex-col rounded-3xl border-2 border-[#b96742] bg-[#fffaf1] p-5 shadow-xl shadow-[#b96742]/15 sm:p-7">
+            <article className="relative flex min-w-0 flex-col rounded-2xl border-2 border-[#b96742] bg-[#fffaf1] p-2.5 shadow-xl shadow-[#b96742]/15 sm:rounded-3xl sm:p-7">
               <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#b96742] px-3 py-1 text-[9px] font-black uppercase text-white sm:text-xs">Coleção completa</span><p className="mt-2 text-center text-[10px] font-black uppercase tracking-widest text-[#a65e3e] sm:text-xs">Plano premium</p><h3 className="mt-4 text-center text-lg font-black sm:text-2xl">Coleção Premium</h3><p className="mt-3 text-center text-xs leading-5 text-[#718075] sm:text-sm">Mais cadernos e guias para explorar.</p>
               <ul className="my-6 space-y-3 text-xs leading-5 sm:text-sm"><li>✓ 200 receitas premium</li><li>✓ Pães artesanais, doces e especiais</li><li>✓ Pães rápidos e de liquidificador</li></ul>
-              <div className="mt-1 rounded-2xl border border-[#e9d7bf] bg-white p-3 sm:p-4">
+              <div className="mt-1 rounded-xl border border-[#e9d7bf] bg-white p-2 sm:rounded-2xl sm:p-4">
                 <p className="mb-3 text-center text-[10px] font-black uppercase tracking-wider text-[#b96742] sm:text-xs">🎁 Bônus exclusivos inclusos</p>
-                <ul className="space-y-2 text-[11px] font-semibold leading-5 sm:text-sm">
+                <ul className="space-y-2 text-[9px] font-semibold leading-4 sm:text-sm sm:leading-5">
                   <li className="flex gap-2"><span>🎁</span><span>Cardápio de 30 Dias com Refeições Leves</span></li>
                   <li className="flex gap-2"><span>🎁</span><span>Guia de Substituições Inteligentes</span></li>
                   <li className="flex gap-2"><span>🎁</span><span>Lista de Compras Essenciais</span></li>
                 </ul>
                 <p className="mt-3 text-center text-[10px] font-extrabold text-[#287454] sm:text-xs">✓ GRÁTIS AO ESCOLHER A COLEÇÃO PREMIUM</p>
               </div>
-              <div className="mt-auto text-center"><p className="text-2xl font-black sm:text-4xl">R$ 21,90</p><a href={completeCheckout} className="mt-4 flex justify-center rounded-xl bg-[#b96742] px-2 py-3 text-[10px] font-black text-white transition hover:bg-[#985338] sm:py-4 sm:text-sm">QUERO A COLEÇÃO</a></div>
+              <div className="mt-auto text-center"><p className="text-2xl font-black sm:text-4xl">R$ 21,90</p><a href={completeCheckout} className="mt-3 flex justify-center rounded-xl bg-[#b96742] px-1 py-3 text-[9px] font-black text-white transition hover:bg-[#985338] sm:mt-4 sm:px-2 sm:py-4 sm:text-sm">QUERO A COLEÇÃO</a></div>
             </article>
           </div>
           <p className="mt-6 text-center text-xs text-[#7c8479]">Pagamento processado pela Cakto. Confira os detalhes na página de pagamento.</p>
