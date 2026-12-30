@@ -1,26 +1,28 @@
-# Marina Gluten Free Bread
+# Pão de Casa, Sem Glúten
 
-tenho uma página de receitas pão sem glúten, gostaria que você clonasse e me mandasse, mas o primeiro valor de 10 reais queria que vocÊ colocasse 14,90 e o segundo , 21,90 https://paesemglutenchefluana.lovable.app/    e trocasse onde estiver escrito chef luana e colocasse chef marina, com a foto que te mandei acima, pode personalizar para mim
+Projeto de página de apresentação e venda de materiais digitais de receitas de pães sem glúten, com identidade editorial própria da Chef Marina.
 
-This project was built with [Lovable](https://lovable.dev).
+## Conteúdo
 
-**Live app**: https://marina-gluten-free-bread.lovable.app
+- Plano essencial: caderno digital com 101 receitas.
+- Plano ampliado: coleção premium com materiais adicionais e guias bônus.
+- Pagamentos processados pela Cakto.
 
-## Build with Lovable
+## Desenvolvimento
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/1ae80d10-dbdb-4c95-8edb-262a27a1c704).
+Este projeto utiliza React, TypeScript, TanStack Start, Vite e Tailwind CSS.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
+npm install
 npm run dev
 ```
+
+Para validar a versão de produção:
+
+```bash
+npm run build
+```
+
+## Observações de conteúdo
+
+A página deve utilizar apenas textos, imagens, marcas, depoimentos e materiais que o responsável pelo projeto tenha criado ou esteja autorizado a utilizar. Não reproduzir páginas comerciais de terceiros nem publicar avaliações fictícias.
