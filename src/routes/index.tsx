@@ -25,6 +25,15 @@ const breads = [
   { name: "Pães fresquinhos", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" },
 ];
 
+const testimonials = [
+  { name: "Maria Eduarda Santos", text: "Meninas, estou apaixonada! 😍 As receitas são muito bem explicadas e consegui fazer meu primeiro pão sem glúten sem dificuldade. Ficou uma delícia!" },
+  { name: "Juliana Oliveira", text: "Recebi tudo certinho! ❤️ O material é muito completo, tem receitas para vários momentos e estou adorando testar uma diferente a cada semana." },
+  { name: "Fernanda Costa", text: "Eu sempre tinha dificuldade para encontrar receitas de pães sem glúten que realmente dessem certo. Estou muito satisfeita com o conteúdo! 🥰" },
+  { name: "Camila Rodrigues", text: "Valeu muito a pena! Tem bastante variedade de receitas e as explicações são fáceis de acompanhar. Já fiz duas e minha família adorou! 😍" },
+  { name: "Patrícia Almeida", text: "Adorei a organização do material! Tudo separadinho e muito fácil de encontrar. Já estou colocando várias receitas em prática. ❤️" },
+  { name: "Renata Ferreira", text: "Simplesmente maravilhoso! 😍 Finalmente encontrei um material com tantas opções de pães sem glúten. Estou muito feliz com minha compra!" },
+];
+
 const questions = [
   { q: "Como recebo o material?", a: "Após a confirmação do pagamento, as instruções de acesso são enviadas pela plataforma de compra." },
   { q: "Posso abrir pelo celular?", a: "Sim. O material digital pode ser consultado em dispositivos compatíveis com leitura de PDF." },
@@ -122,6 +131,31 @@ function Index() {
         </div>
       </section>
 
+      <section className="overflow-hidden bg-[#fff0df] px-4 py-16 sm:py-20">
+        <div className="mx-auto max-w-6xl">
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="text-xs font-black uppercase tracking-[.22em] text-[#a52d3b]">❤️ Opiniões de quem já recebeu</p>
+            <h2 className="mt-3 font-serif text-3xl font-bold text-[#57212a] sm:text-5xl">O que nossas clientes estão dizendo</h2>
+            <p className="mt-4 text-sm leading-7 text-[#795d54]">Veja algumas experiências compartilhadas por quem já adquiriu o material da Chef Marina.</p>
+          </div>
+        </div>
+        <div className="mt-9 overflow-hidden">
+          <div className="flex w-max animate-[marquee_65s_linear_infinite] gap-4 px-4 hover:[animation-play-state:paused]">
+            {[...testimonials, ...testimonials].map((review, i) => (
+              <article key={i} className="flex w-[290px] shrink-0 flex-col rounded-3xl border border-[#f0d2bd] bg-white p-6 shadow-lg sm:w-[340px]">
+                <div className="text-xl tracking-[.15em] text-[#e6a23c]" aria-label="5 de 5 estrelas">★★★★★</div>
+                <p className="mt-4 flex-1 text-sm leading-7 text-[#654d47]">“{review.text}”</p>
+                <div className="mt-5 border-t border-[#f3e7dc] pt-4">
+                  <p className="font-black text-[#57212a]">{review.name}</p>
+                  <p className="mt-1 text-xs font-semibold text-[#b96742]">Cliente · ★★★★★</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+        <p className="mt-5 text-center text-[11px] text-[#987c70]">Passe o cursor sobre os cartões para pausar a rolagem.</p>
+      </section>
+
       <section className="bg-white px-4 py-16 sm:py-20">
         <div className="mx-auto max-w-6xl">
           <div className="mx-auto max-w-2xl text-center">
@@ -199,19 +233,6 @@ function Index() {
             <p className="text-xs font-black uppercase tracking-[.2em] text-[#2f7656]">Compra com tranquilidade</p>
             <h2 className="mt-2 font-serif text-2xl font-black sm:text-3xl">7 dias para exercer seu direito de arrependimento</h2>
             <p className="mt-3 text-sm leading-7 text-[#647268]">Nas compras realizadas pela internet, o Código de Defesa do Consumidor prevê o prazo legal de 7 dias, contado conforme a legislação, para solicitar o cancelamento. Consulte as condições e o procedimento diretamente com a plataforma de pagamento.</p>
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-[#fff0df] px-4 py-16 sm:py-20">
-        <div className="mx-auto max-w-5xl text-center">
-          <p className="text-xs font-black uppercase tracking-[.22em] text-[#a52d3b]">Experiências reais</p>
-          <h2 className="mt-3 font-serif text-3xl font-bold text-[#57212a] sm:text-5xl">O que as clientes estão dizendo</h2>
-          <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-[#795d54]">Queremos compartilhar opiniões verdadeiras de quem já adquiriu o material. Esta seção será preenchida com avaliações reais, publicadas com autorização.</p>
-          <div className="mt-8 rounded-3xl border border-[#f0d2bd] bg-white p-7 shadow-sm">
-            <div className="text-3xl text-[#e6a23c]">★★★★★</div>
-            <p className="mt-3 font-serif text-xl font-bold text-[#57212a]">Sua opinião pode aparecer aqui!</p>
-            <p className="mt-2 text-sm leading-6 text-[#795d54]">Se você já comprou, envie sua avaliação para que possamos compartilhar sua experiência com outras pessoas.</p>
           </div>
         </div>
       </section>
