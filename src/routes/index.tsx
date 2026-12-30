@@ -87,7 +87,7 @@ function Index() {
           </div>
           <div className="relative mx-auto w-full max-w-md animate-[fadeUp_.9s_ease-out_both]">
             <div className="absolute -inset-2 rotate-2 rounded-[2rem] bg-[#e8c99e]" />
-            <img src="/chef-marina-vendas.jpg" alt="Chef Marina" className="relative h-[300px] w-full rounded-[1.5rem] object-cover shadow-2xl sm:h-[370px]" />
+            <img src="/chef-marina.jpg.jpg" alt="Chef Marina" className="relative h-[300px] w-full rounded-[1.5rem] object-cover shadow-2xl sm:h-[370px]" />
             <div className="absolute -bottom-4 -left-3 rounded-xl bg-white p-3 shadow-xl sm:-left-5 sm:p-4"><p className="font-serif text-xl font-black text-[#1d382e]">101 receitas</p><p className="mt-1 text-[11px] font-semibold text-[#8b7964]">Para inspirar sua cozinha</p></div>
             <div className="absolute right-3 top-3 rounded-full bg-[#1d382e] px-3 py-2 text-[10px] font-black text-white">PÃES SEM GLÚTEN ♥</div>
           </div>
@@ -164,17 +164,6 @@ function Index() {
         </div>
       </section>
 
-      <section className="px-4 py-14 sm:py-16">
-        <div className="mx-auto flex max-w-4xl flex-col items-center gap-5 rounded-[2rem] border border-[#d8e5d8] bg-[#f2f8ef] p-6 text-center sm:flex-row sm:p-9 sm:text-left">
-          <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full border-[5px] border-[#2f7656] bg-white text-3xl shadow-md">🛡️</div>
-          <div>
-            <p className="text-xs font-black uppercase tracking-[.2em] text-[#2f7656]">Compra com tranquilidade</p>
-            <h2 className="mt-2 font-serif text-2xl font-black sm:text-3xl">7 dias para exercer seu direito de arrependimento</h2>
-            <p className="mt-3 text-sm leading-7 text-[#647268]">Nas compras realizadas pela internet, o Código de Defesa do Consumidor prevê o prazo legal de 7 dias, contado conforme a legislação, para solicitar o cancelamento. Consulte as condições e o procedimento diretamente com a plataforma de pagamento.</p>
-          </div>
-        </div>
-      </section>
-
       <section id="planos" className="scroll-mt-20 bg-[#f1e8d8] px-4 py-16 sm:py-20">
         <div className="mx-auto max-w-5xl">
           <div className="mb-10 text-center"><p className="text-xs font-black uppercase tracking-[.22em] text-[#a65e3e]">Escolha sua coleção</p><h2 className="mt-3 font-serif text-3xl font-bold sm:text-5xl">Qual combina com você?</h2><p className="mt-4 text-sm text-[#718075]">Escolha o conteúdo que deseja levar para sua cozinha.</p></div>
@@ -200,6 +189,30 @@ function Index() {
             </article>
           </div>
           <p className="mt-6 text-center text-xs text-[#7c8479]">Pagamento processado pela Cakto. Confira os detalhes na página de pagamento.</p>
+        </div>
+      </section>
+
+      <section className="px-4 py-14 sm:py-16">
+        <div className="mx-auto flex max-w-4xl flex-col items-center gap-5 rounded-[2rem] border border-[#d8e5d8] bg-[#f2f8ef] p-6 text-center sm:flex-row sm:p-9 sm:text-left">
+          <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full border-[5px] border-[#2f7656] bg-white text-3xl shadow-md">🛡️</div>
+          <div>
+            <p className="text-xs font-black uppercase tracking-[.2em] text-[#2f7656]">Compra com tranquilidade</p>
+            <h2 className="mt-2 font-serif text-2xl font-black sm:text-3xl">7 dias para exercer seu direito de arrependimento</h2>
+            <p className="mt-3 text-sm leading-7 text-[#647268]">Nas compras realizadas pela internet, o Código de Defesa do Consumidor prevê o prazo legal de 7 dias, contado conforme a legislação, para solicitar o cancelamento. Consulte as condições e o procedimento diretamente com a plataforma de pagamento.</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#fff0df] px-4 py-16 sm:py-20">
+        <div className="mx-auto max-w-5xl text-center">
+          <p className="text-xs font-black uppercase tracking-[.22em] text-[#a52d3b]">Experiências reais</p>
+          <h2 className="mt-3 font-serif text-3xl font-bold text-[#57212a] sm:text-5xl">O que as clientes estão dizendo</h2>
+          <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-[#795d54]">Queremos compartilhar opiniões verdadeiras de quem já adquiriu o material. Esta seção será preenchida com avaliações reais, publicadas com autorização.</p>
+          <div className="mt-8 rounded-3xl border border-[#f0d2bd] bg-white p-7 shadow-sm">
+            <div className="text-3xl text-[#e6a23c]">★★★★★</div>
+            <p className="mt-3 font-serif text-xl font-bold text-[#57212a]">Sua opinião pode aparecer aqui!</p>
+            <p className="mt-2 text-sm leading-6 text-[#795d54]">Se você já comprou, envie sua avaliação para que possamos compartilhar sua experiência com outras pessoas.</p>
+          </div>
         </div>
       </section>
 
