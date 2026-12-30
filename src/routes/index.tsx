@@ -48,7 +48,6 @@ const questions = [
 ];
 
 function Index() {
-  const [remaining, setRemaining] = useState({ hours: "00", minutes: "00", seconds: "00" });
   const breadTrack = useRef<HTMLDivElement>(null);
   const reviewTrack = useRef<HTMLDivElement>(null);
   const scrollTrack = (track: React.RefObject<HTMLDivElement | null>, direction: number) => {
@@ -68,34 +67,11 @@ function Index() {
     return () => window.clearInterval(timer);
   }, []);
 
-  useEffect(() => {
-    const update = () => {
-      const now = new Date();
-      const end = new Date(now);
-      end.setHours(23, 59, 59, 999);
-      const ms = Math.max(0, end.getTime() - now.getTime());
-      setRemaining({
-        hours: String(Math.floor(ms / 3600000)).padStart(2, "0"),
-        minutes: String(Math.floor((ms % 3600000) / 60000)).padStart(2, "0"),
-        seconds: String(Math.floor((ms % 60000) / 1000)).padStart(2, "0"),
-      });
-    };
-    update();
-    const timer = window.setInterval(update, 1000);
-    return () => window.clearInterval(timer);
-  }, []);
 
   return (
     <main className="min-h-screen overflow-hidden bg-[#fffaf1] text-[#253b32]">
       <div className="sticky top-0 z-50 bg-[#6f2030] px-3 py-2.5 text-center text-white shadow-lg">
         <p className="text-[10px] font-extrabold uppercase tracking-[.18em] text-[#ffeded] sm:text-xs">CONDIÇÃO ESPECIAL — TERMINA HOJE, {new Date().toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" })}</p>
-        <div className="mt-1 flex items-center justify-center gap-2 text-xs font-bold sm:gap-3 sm:text-sm">
-          <span>Termina em</span>
-          {[remaining.hours, remaining.minutes, remaining.seconds].map((value, i) => (
-            <span key={i} className="rounded-md bg-white/15 px-2 py-1 font-mono text-base tabular-nums sm:text-lg">{value}</span>
-          ))}
-          <span className="text-[10px] text-[#f5d6a5]">H : M : S</span>
-        </div>
       </div>
 
       <section className="relative isolate overflow-hidden px-4 pb-14 pt-12 sm:pb-20 sm:pt-16">
