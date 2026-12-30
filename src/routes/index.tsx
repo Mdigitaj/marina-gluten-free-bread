@@ -61,7 +61,7 @@ function Index() {
   return (
     <main className="min-h-screen overflow-hidden bg-[#fffaf1] text-[#253b32]">
       <div className="sticky top-0 z-50 bg-[#6f2030] px-3 py-2.5 text-center text-white shadow-lg">
-        <p className="text-[10px] font-extrabold uppercase tracking-[.18em] text-[#f5d6a5] sm:text-xs">Condição especial de hoje</p>
+        <p className="text-[10px] font-extrabold uppercase tracking-[.18em] text-[#ffeded] sm:text-xs">CONDIÇÃO ESPECIAL — TERMINA HOJE, {new Date().toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" })}</p>
         <div className="mt-1 flex items-center justify-center gap-2 text-xs font-bold sm:gap-3 sm:text-sm">
           <span>Termina em</span>
           {[remaining.hours, remaining.minutes, remaining.seconds].map((value, i) => (
