@@ -1,12 +1,5 @@
 [
   {
-    "capability": "Página pública e seções",
-    "source": "https://paesemglutenchefluana.lovable.app/",
-    "outcome": "Reproduzir e personalizar para Chef Marina",
-    "status": "verified",
-    "next_action": "Nenhuma; página conferida em computador e celular"
-  },
-  {
     "capability": "Pagamento",
     "source": "Links públicos da página original",
     "outcome": "Links Cakto da proprietária configurados para R$ 14,90 e R$ 21,90",
