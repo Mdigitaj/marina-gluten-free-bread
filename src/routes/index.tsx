@@ -18,9 +18,9 @@ export const Route = createFileRoute("/")({
 });
 
 const breads = [
-  { name: "Pão artesanal", image: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pão rústico", image: "https://images.unsplash.com/photo-1608198093002-ad4e005484f1?auto=format&fit=crop&w=900&q=85" },
-  { name: "Pães para o café", image: "https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão artesanal", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pão rústico", image: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85" },
+  { name: "Pães para o café", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" },
   { name: "Pão caseiro", image: "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=900&q=85" },
   { name: "Pão fresquinho", image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" },
 
@@ -57,6 +57,18 @@ function Index() {
   };
 
   useEffect(() => {
+    const timer = window.setInterval(() => {
+      [breadTrack, reviewTrack].forEach((track) => {
+        const el = track.current;
+        if (!el || el.matches(":hover")) return;
+        const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 8;
+        el.scrollTo({ left: atEnd ? 0 : Math.min(el.scrollLeft + el.clientWidth * 0.72, el.scrollWidth), behavior: "smooth" });
+      });
+    }, 3600);
+    return () => window.clearInterval(timer);
+  }, []);
+
+  useEffect(() => {
     const update = () => {
       const now = new Date();
       const end = new Date(now);
@@ -89,22 +101,45 @@ function Index() {
       <section className="relative isolate overflow-hidden px-4 pb-16 pt-12 sm:pb-24 sm:pt-20">
         <div className="absolute -left-24 top-0 -z-10 h-80 w-80 rounded-full bg-[#f1d6ad]/60 blur-3xl" />
         <div className="absolute -right-24 bottom-0 -z-10 h-96 w-96 rounded-full bg-[#c9d8b9]/60 blur-3xl" />
-        <div className="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-[1.05fr_.95fr]">
+        <div className="mx-auto grid max-w-4xl items-center gap-10 text-center">
           <div className="animate-[fadeUp_.7s_ease-out_both]">
             <span className="inline-flex rounded-full border border-[#d6c39e] bg-white/80 px-4 py-2 text-[10px] font-black uppercase tracking-[.2em] text-[#a65e3e] sm:text-xs">Receitas para fazer em casa</span>
             <h1 className="mt-6 text-4xl font-black leading-[1.04] tracking-tight sm:text-6xl lg:text-7xl">Seu pão favorito, <span className="font-serif italic text-[#b96742]">sem glúten.</span></h1>
             <p className="mt-6 max-w-xl text-base leading-8 text-[#647268] sm:text-lg">Descubra novas possibilidades para o café da manhã e para todos os momentos. Uma coleção digital de receitas da Chef Marina para consultar quando quiser.</p>
-            <div className="mt-8 flex flex-wrap items-center gap-4">
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <a href="#planos" className="rounded-full bg-[#b96742] px-7 py-4 text-sm font-black text-white shadow-xl shadow-[#b96742]/25 transition hover:-translate-y-1 hover:bg-[#985338]">QUERO CONHECER</a>
               <span className="text-sm font-bold text-[#647268]">A partir de R$ 14,90</span>
             </div>
-            <div className="mt-8 flex flex-wrap gap-4 text-xs font-semibold text-[#65766b]"><span>✓ Material digital</span><span>✓ Consulte no celular</span><span>✓ Receitas em PDF</span></div>
+            <div className="mt-8 flex flex-wrap justify-center gap-4 text-xs font-semibold text-[#65766b]"><span>✓ Material digital</span><span>✓ Consulte no celular</span><span>✓ Receitas em PDF</span></div>
           </div>
-          <div className="relative mx-auto w-full max-w-md animate-[fadeUp_.9s_ease-out_both]">
-            <div className="absolute -inset-2 rotate-2 rounded-[2rem] bg-[#e8c99e]" />
-            <img src="/chef-marina.jpg.jpg" alt="Chef Marina" className="relative h-[300px] w-full rounded-[1.5rem] object-cover shadow-2xl sm:h-[370px]" />
-            <div className="absolute -bottom-4 -left-3 rounded-xl bg-white p-3 shadow-xl sm:-left-5 sm:p-4"><p className="font-serif text-xl font-black text-[#1d382e]">101 receitas</p><p className="mt-1 text-[11px] font-semibold text-[#8b7964]">Para inspirar sua cozinha</p></div>
-            <div className="absolute right-3 top-3 rounded-full bg-[#1d382e] px-3 py-2 text-[10px] font-black text-white">PÃES SEM GLÚTEN ♥</div>
+
+        </div>
+      </section>
+
+      <section className="relative overflow-hidden bg-[#f5e5ce] px-4 py-12 sm:py-16">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-8 text-center">
+            <p className="text-xs font-black uppercase tracking-[.22em] text-[#a65e3e]">Conheça quem inspira suas receitas</p>
+            <h2 className="mt-2 font-serif text-3xl font-bold text-[#57212a] sm:text-4xl">Um carinho especial em cada receita</h2>
+          </div>
+          <div className="relative grid items-center gap-5 rounded-[2rem] border border-[#e7cda9] bg-gradient-to-br from-[#fffaf1] via-[#f7e8d3] to-[#e7cda9] p-5 shadow-xl sm:grid-cols-[.8fr_1.2fr_.8fr] sm:gap-7 sm:p-8">
+            <div className="order-2 mx-auto w-full max-w-[190px] -rotate-2 rounded-lg bg-[#6f3827] p-2 shadow-2xl sm:order-1 sm:max-w-[210px]">
+              <div className="flex aspect-[3/4] flex-col items-center justify-between border border-[#e8c99e]/70 bg-[#fff4df] p-3 text-center">
+                <span className="text-[9px] font-black uppercase tracking-[.2em] text-[#9b633c]">Coleção especial</span>
+                <div><p className="font-serif text-4xl font-black leading-none text-[#6f3827]">101</p><p className="mt-1 font-serif text-2xl font-black leading-none text-[#6f3827]">PÃES</p><p className="text-[10px] font-bold uppercase tracking-widest text-[#9b633c]">sem glúten</p></div>
+                <div className="grid grid-cols-2 gap-1 text-2xl"><span>🥖</span><span>🍞</span><span>🥐</span><span>🥯</span></div>
+                <span className="text-[9px] font-semibold text-[#8b7964]">Receitas para todos os momentos</span>
+              </div>
+            </div>
+            <div className="relative order-1 mx-auto flex h-[300px] w-full max-w-[320px] items-end justify-center overflow-hidden rounded-[1.5rem] bg-[#e8c99e] shadow-2xl sm:order-2 sm:h-[390px] sm:max-w-[360px]">
+              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,_#b8794e_0%,_#e8c99e_70%)]" />
+              <img src="/chef-marina.jpg.jpg" alt="Chef Marina" className="relative z-10 max-h-full max-w-full object-contain object-bottom drop-shadow-xl" onError={(event) => { event.currentTarget.style.display = "none"; }} />
+              <span className="absolute bottom-3 left-1/2 z-20 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#1d382e]/90 px-4 py-2 text-xs font-black text-white shadow-lg">Chef Marina ♥</span>
+            </div>
+            <div className="order-3 grid grid-cols-2 gap-3 sm:grid-cols-1">
+              <div className="overflow-hidden rounded-2xl border-4 border-white bg-white shadow-lg"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=85" alt="Pães artesanais sobre a mesa" className="h-28 w-full object-cover sm:h-36" onError={(event) => { event.currentTarget.src = "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=700&q=85"; }} /></div>
+              <div className="overflow-hidden rounded-2xl border-4 border-white bg-white shadow-lg"><img src="https://images.unsplash.com/photo-1608198093002-ad4e005484f1?auto=format&fit=crop&w=700&q=85" alt="Pão caseiro fatiado" className="h-28 w-full object-cover sm:h-36" onError={(event) => { event.currentTarget.src = "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=85"; }} /></div>
+            </div>
           </div>
         </div>
       </section>
@@ -120,7 +155,7 @@ function Index() {
           <div ref={breadTrack} className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {breads.map((bread) => (
               <article key={bread.name} className="w-[78vw] max-w-80 shrink-0 snap-start overflow-hidden rounded-2xl bg-white text-[#253b32] shadow-xl">
-                <img src={bread.image} alt={bread.name} loading="lazy" onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85"; }} className="h-48 w-full object-cover sm:h-56" />
+                <img src={bread.image} alt={bread.name} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85"; }} className="h-48 w-full object-cover sm:h-56" />
                 <p className="px-4 py-3 font-serif text-lg font-bold">{bread.name}</p>
               </article>
             ))}
@@ -198,10 +233,6 @@ function Index() {
             <article className="rounded-3xl border border-[#f0d2bd] bg-white p-6 text-center shadow-sm"><div className="text-4xl">🥖</div><h3 className="mt-3 font-black text-[#57212a]">101 receitas</h3><p className="mt-2 text-sm leading-6 text-[#795d54]">O caderno principal para variar seus pães sem glúten.</p></article>
             <article className="rounded-3xl border border-[#f0d2bd] bg-white p-6 text-center shadow-sm"><div className="text-4xl">📚</div><h3 className="mt-3 font-black text-[#57212a]">Conteúdo organizado</h3><p className="mt-2 text-sm leading-6 text-[#795d54]">Materiais em PDF para consultar e imprimir quando quiser.</p></article>
             <article className="rounded-3xl border border-[#f0d2bd] bg-white p-6 text-center shadow-sm"><div className="text-4xl">🎁</div><h3 className="mt-3 font-black text-[#57212a]">Mais no Premium</h3><p className="mt-2 text-sm leading-6 text-[#795d54]">Guias e coleções extras para ampliar suas opções.</p></article>
-          </div>
-          <div className="mt-8 rounded-3xl border border-dashed border-[#d9a98c] bg-white/70 p-5 text-center">
-            <p className="font-serif text-xl font-bold text-[#57212a]">Sua experiência também pode inspirar outras pessoas!</p>
-            <p className="mt-2 text-sm leading-6 text-[#795d54]">Estamos reunindo avaliações de clientes para publicar aqui. As opiniões serão exibidas com autorização e sem inventar relatos.</p>
           </div>
         </div>
       </section>
