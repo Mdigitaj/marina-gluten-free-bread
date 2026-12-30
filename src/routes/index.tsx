@@ -81,9 +81,9 @@ function Index() {
           </div>
           <div className="relative mx-auto w-full max-w-md animate-[fadeUp_.9s_ease-out_both]">
             <div className="absolute -inset-3 rotate-3 rounded-[2.5rem] bg-[#e8c99e]" />
-            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Cozinha acolhedora" className="relative h-[430px] w-full rounded-[2rem] object-cover shadow-2xl sm:h-[520px]" />
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=90" alt="Pães artesanais dourados e recém-assados" className="relative h-[430px] w-full rounded-[2rem] object-cover shadow-2xl sm:h-[520px]" />
             <div className="absolute -bottom-5 -left-4 rounded-2xl bg-white p-4 shadow-xl sm:-left-8 sm:p-5"><p className="font-serif text-2xl font-black text-[#1d382e]">101 receitas</p><p className="mt-1 text-xs font-semibold text-[#8b7964]">Para inspirar sua cozinha</p></div>
-            <div className="absolute right-3 top-4 rounded-full bg-[#1d382e] px-4 py-2 text-xs font-black text-white">CHEF MARINA ♥</div>
+            <div className="absolute right-3 top-4 rounded-full bg-[#1d382e] px-4 py-2 text-xs font-black text-white">PÃES SEM GLÚTEN ♥</div>
           </div>
         </div>
       </section>
