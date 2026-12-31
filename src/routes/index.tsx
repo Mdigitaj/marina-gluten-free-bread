@@ -225,21 +225,6 @@ function Index() {
         </div>
       </section>
 
-      <section className="bg-[#fff0df] px-4 py-16 sm:py-20">
-        <div className="mx-auto max-w-6xl">
-          <div className="mx-auto max-w-2xl text-center">
-            <p className="text-xs font-black uppercase tracking-[.22em] text-[#a52d3b]">Conheça a Chef Marina</p>
-            <h2 className="mt-3 font-serif text-3xl font-bold text-[#57212a] sm:text-5xl">Receitas para deixar sua cozinha mais gostosa</h2>
-            <p className="mt-4 text-sm leading-7 text-[#795d54]">Um material digital para consultar no seu ritmo, descobrir novas combinações e preparar pães em casa.</p>
-          </div>
-          <div className="mt-9 grid gap-4 sm:grid-cols-3">
-            <article className="rounded-3xl border border-[#f0d2bd] bg-white p-6 text-center shadow-sm"><div className="text-4xl">🥖</div><h3 className="mt-3 font-black text-[#57212a]">101 receitas</h3><p className="mt-2 text-sm leading-6 text-[#795d54]">O caderno principal para variar seus pães sem glúten.</p></article>
-            <article className="rounded-3xl border border-[#f0d2bd] bg-white p-6 text-center shadow-sm"><div className="text-4xl">📚</div><h3 className="mt-3 font-black text-[#57212a]">Conteúdo organizado</h3><p className="mt-2 text-sm leading-6 text-[#795d54]">Materiais em PDF para consultar e imprimir quando quiser.</p></article>
-            <article className="rounded-3xl border border-[#f0d2bd] bg-white p-6 text-center shadow-sm"><div className="text-4xl">🎁</div><h3 className="mt-3 font-black text-[#57212a]">Mais no Premium</h3><p className="mt-2 text-sm leading-6 text-[#795d54]">Guias e coleções extras para ampliar suas opções.</p></article>
-          </div>
-        </div>
-      </section>
-
       <section id="planos" className="scroll-mt-20 bg-[#f1e8d8] px-4 py-16 sm:py-20">
         <div className="mx-auto max-w-5xl">
           <div className="mb-10 text-center"><p className="text-xs font-black uppercase tracking-[.22em] text-[#a65e3e]">Escolha sua coleção</p><h2 className="mt-3 font-serif text-3xl font-bold sm:text-5xl">Qual combina com você?</h2><p className="mt-4 text-sm text-[#718075]">Escolha o conteúdo que deseja levar para sua cozinha.</p></div>
